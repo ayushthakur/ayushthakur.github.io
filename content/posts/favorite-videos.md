@@ -1,5 +1,6 @@
 ---
 title: "favorite videos"
+kind: life
 date: 2024-06-21T21:23:10+05:30
 draft: false
 ---

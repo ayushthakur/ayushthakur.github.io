@@ -1,5 +1,6 @@
 ---
 title: "Learn Coding (resources and guides)"
+kind: tech
 date: 2023-04-19T17:17:30+05:30
 draft: true
 ---

@@ -1,5 +1,6 @@
 ---
 title: "your career is gonna be long"
+kind: life
 date: 2022-01-06
 categories:
   - personal

@@ -1,0 +1,13 @@
+/* tech / life labels */
+.kind-label { display: inline-block; font-size: .68rem; line-height: 1.5; text-transform: uppercase; letter-spacing: .06em; padding: 0 .45rem; border-radius: 4px; margin-left: .5rem; vertical-align: middle; border: 1px solid currentColor; text-decoration: none !important; background-image: none !important; }
+.kind-tech { color: #1971c2; }
+.kind-life { color: #c2255c; }
+a.kind-label:hover { color: #fff; background: currentColor; }
+a.kind-tech:hover { background: #1971c2; color: #fff; }
+a.kind-life:hover { background: #c2255c; color: #fff; }
+.stream-head { margin: 1.5rem 0 1rem; }
+.stream-title { margin: 0; }
+.stream-title .kind-label { font-size: 1.6rem; margin-left: 0; padding: .1rem .7rem; letter-spacing: .08em; }
+.stream-intro { margin: .8rem 0 .3rem; }
+.stream-switch { font-size: .85rem; color: #777; margin: 0 0 1.5rem; }
+.stream-empty { color: #777; font-style: italic; }

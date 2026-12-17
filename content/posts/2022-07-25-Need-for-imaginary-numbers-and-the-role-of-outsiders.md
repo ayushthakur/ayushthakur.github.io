@@ -1,5 +1,6 @@
 ---
 title: "need for imaginary numbers and the role of outsiders"
+kind: tech
 date: 2022-07-25
 categories:
   - personal

@@ -1,5 +1,6 @@
 ---
 title: "on communication - structure matters more than vocabulary"
+kind: life
 date: 2023-02-04T16:01:28+05:30
 draft: false
 categories:

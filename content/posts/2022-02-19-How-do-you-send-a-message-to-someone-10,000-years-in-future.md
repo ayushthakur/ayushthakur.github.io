@@ -1,5 +1,6 @@
 ---
 title: "how do you send a message to someone 10,000 years in future"
+kind: life
 date: 2022-02-19
 categories:
   - personal

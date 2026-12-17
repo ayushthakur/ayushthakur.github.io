@@ -1,5 +1,6 @@
 ---
 title: "bangalore diaries"
+kind: life
 date: 2023-09-22T12:55:23+05:30
 categories:
   - blog

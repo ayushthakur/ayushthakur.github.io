@@ -1,5 +1,6 @@
 ---
 title: "youtube channel recommendations"
+kind: life
 date: 2022-08-03
 categories:
   - curation

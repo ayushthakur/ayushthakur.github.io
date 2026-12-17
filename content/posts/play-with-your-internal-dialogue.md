@@ -1,5 +1,6 @@
 ---
 title: "play with your internal dialogue"
+kind: life
 date: 2023-03-10T00:23:29+05:30
 draft: false
 categories:

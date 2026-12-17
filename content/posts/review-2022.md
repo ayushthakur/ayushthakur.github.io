@@ -1,5 +1,6 @@
 ---
 title: "review 2022"
+kind: life
 date: 2023-01-31T18:19:19+05:30
 draft: false
 categories:

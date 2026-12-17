@@ -1,0 +1,28 @@
+{{ define "main" }}
+{{- $kind := .Params.kind -}}
+{{- $posts := sort (where (where site.RegularPages "Section" "posts") "Params.kind" $kind) "Date" "desc" -}}
+{{- $dataFormat := .Site.Params.dateFormat | default "2006-01-02" -}}
+<div id="archive" class="stream stream-{{ $kind }}">
+  <header class="stream-head">
+    <h1 class="stream-title"><span class="kind-label kind-{{ $kind }}">{{ $kind }}</span></h1>
+    <p class="stream-intro">{{ .Params.intro }}</p>
+    <p class="stream-switch">
+      {{ range (slice "tech" "life") }}{{ if ne . $kind }}also: <a href="{{ printf "/%s/" . | relURL }}">{{ . }}</a> · {{ end }}{{ end }}<a href="{{ "/eats/" | relURL }}">where i eat</a> · <a href="{{ "/posts/" | relURL }}">all posts</a>
+    </p>
+  </header>
+  {{ if $posts }}
+  <ul class="post-list">
+    {{ range $posts }}
+    {{ $year := .Date.Format "2006" }}
+    {{ if ne $year ($.Scratch.Get "year") }}{{ $.Scratch.Set "year" $year }}<h2>{{ $year }}</h2>{{ end }}
+    <li class="post-item">
+      <div class="meta"><time datetime="{{ time .Date }}" itemprop="datePublished">{{ .Date.Format $dataFormat }}</time></div>
+      <span><a href="{{ .Permalink }}">{{ .Title }}</a></span>
+    </li>
+    {{ end }}
+  </ul>
+  {{ else }}
+  <p class="stream-empty">Nothing here yet. The first posts are on the way.</p>
+  {{ end }}
+</div>
+{{ end }}

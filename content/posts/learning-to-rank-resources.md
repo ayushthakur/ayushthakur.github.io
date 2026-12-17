@@ -1,5 +1,6 @@
 ---
 title: "Learning to Rank Resources"
+kind: tech
 date: 2023-09-15T10:17:33+05:30
 draft: true
 ---

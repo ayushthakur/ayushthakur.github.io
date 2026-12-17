@@ -1,5 +1,6 @@
 ---
 title: "how to start reading more"
+kind: life
 date: 2024-03-29T14:07:13+05:30
 draft: False
 ---

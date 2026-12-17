@@ -1,5 +1,6 @@
 ---
 title: "why this blog"
+kind: life
 date: 2021-12-29
 categories:
   - personal

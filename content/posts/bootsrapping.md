@@ -1,5 +1,6 @@
 ---
 title: "bootstrapping"
+kind: tech
 date: 2024-06-20T12:29:38+05:30
 draft: true
 ---

@@ -1,5 +1,6 @@
 ---
 title: "books in 2023"
+kind: life
 date: 2024-01-08T12:09:06+05:30
 draft: false
 categories:

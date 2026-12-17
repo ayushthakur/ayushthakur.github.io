@@ -1,5 +1,6 @@
 ---
 title: "goa travel diaries"
+kind: life
 date: 2023-03-27T14:43:36+05:30
 draft: false
 categories:

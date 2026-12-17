@@ -1,0 +1,1 @@
+{{- with .Params.kind -}}<a class="kind-label kind-{{ . }}" href="{{ printf "/%s/" . | relURL }}">{{ . }}</a>{{- end -}}

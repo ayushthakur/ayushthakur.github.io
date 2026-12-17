@@ -1,5 +1,6 @@
 ---
 title: "review 2024"
+kind: life
 date: 2024-06-17T00:34:53+05:30
 draft: true
 categories:

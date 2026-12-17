@@ -1,5 +1,6 @@
 ---
 title: "Free Resources"
+kind: life
 date: 2024-04-23T14:40:25+05:30
 draft: true
 ---

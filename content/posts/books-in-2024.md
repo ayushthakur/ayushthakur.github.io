@@ -1,5 +1,6 @@
 ---
 title: "Books in 2024"
+kind: life
 date: 2024-06-17T00:43:13+05:30
 draft: true
 categories:

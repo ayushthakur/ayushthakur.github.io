@@ -1,5 +1,6 @@
 ---
 title: "favourite blogs & newsletters"
+kind: tech
 date: 2023-08-28T11:25:44+05:30
 draft: False
 categories:
