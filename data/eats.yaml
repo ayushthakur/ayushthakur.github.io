@@ -1,0 +1,130 @@
+# Ayush's restaurant picks. Verdict scale, best first:
+#   banger > love > good > okay > vibes (go for the place, not the food)
+# "from_blog: true" = taken from older blog posts (2022-23), not re-checked lately.
+places:
+  # ---------- Bangalore ----------
+  - name: Nagarjuna
+    city: Bangalore
+    area: Residency Road and other branches
+    cuisine: Andhra meals
+    verdict: banger
+    note: "Banger. I love it."
+  - name: Dhaba Estd 1986 Delhi
+    city: Bangalore
+    area: Indiranagar, Koramangala and more
+    cuisine: North Indian
+    verdict: banger
+    note: "The best North Indian in the city. Love it."
+  - name: Mangalore Pearl
+    city: Bangalore
+    area: Frazer Town
+    cuisine: Mangalorean seafood
+    verdict: banger
+    note: "One of the best."
+  - name: Nasi and Mee
+    city: Bangalore
+    area: Koramangala
+    cuisine: Malaysian, pan-Asian
+    verdict: love
+    regular: true
+    note: "Our default comfort place. Get the xoxo noodles and the Hainanese chicken rice."
+  - name: Baan Phadthai
+    city: Bangalore
+    area: Indiranagar
+    cuisine: Thai
+    verdict: good
+    note: "Good."
+  - name: Kopitiam Lah
+    city: Bangalore
+    area: Indiranagar
+    cuisine: Malaysian cafe
+    verdict: okay
+    note: "Fine, only."
+  - name: Naru Noodle Bar
+    city: Bangalore
+    area: Reservation only
+    cuisine: Japanese ramen
+    verdict: okay
+    note: "Okay. Do it once, it's not worth the effort of getting a table."
+  - name: Sharon Tea Stall
+    city: Bangalore
+    area: Thippasandra
+    cuisine: Chai and biscuits
+    verdict: love
+    from_blog: true
+    note: "My favourite tea stall in the world. Get the biscuits too."
+  - name: Burger Seigneur
+    city: Bangalore
+    area: Indiranagar
+    cuisine: Burgers
+    verdict: love
+    from_blog: true
+    note: "Best burgers. Pair it with chai at Sharon Tea Stall."
+  - name: Kunafa Story
+    city: Bangalore
+    area: Koramangala 5th Block
+    cuisine: Desserts
+    verdict: love
+    from_blog: true
+    note: "My favourite dessert place, and I don't even have a sweet tooth. Dine in."
+  - name: Go Native
+    city: Bangalore
+    area: Lavelle Road
+    cuisine: Cafe, salads
+    verdict: good
+    from_blog: true
+    note: "Beautiful cafe with good wifi. Try the cumin feta beetroot salad."
+  - name: Thom's Bakery
+    city: Bangalore
+    area: Frazer Town
+    cuisine: Bakery
+    verdict: good
+    from_blog: true
+    note: "Legendary bakery. Great bread, puffs and dry cakes."
+  - name: Navu Project
+    city: Bangalore
+    area: Domlur
+    cuisine: Modern cafe
+    verdict: okay
+    from_blog: true
+    note: "Great aesthetic, average mains. I'd go back for the baklava."
+
+  # ---------- Goa ----------
+  - name: Konkan Canteen
+    city: Goa
+    area: ""
+    cuisine: Goan
+    verdict: banger
+    note: "Banger."
+  - name: The Black Sheep Bistro
+    city: Goa
+    area: Panjim
+    cuisine: Goan meets global, cocktails
+    verdict: love
+    note: "Love it."
+  - name: Bomra's
+    city: Goa
+    area: North Goa
+    cuisine: Burmese
+    verdict: okay
+    note: "Okay-ish."
+  - name: Artjuna
+    city: Goa
+    area: Anjuna
+    cuisine: Cafe
+    verdict: vibes
+    note: "Go for the vibe and the setting. Not a big fan of the food."
+  - name: Cafe Continga
+    city: Goa
+    area: Anjuna
+    cuisine: Cafe, late-night food
+    verdict: love
+    from_blog: true
+    note: "Open till 4am. Chicken curry rice with the onion and chilli salad."
+  - name: Bean Me Up
+    city: Goa
+    area: Vagator
+    cuisine: Vegan
+    verdict: love
+    from_blog: true
+    note: "Food, setting and service all top notch. Great drinks."

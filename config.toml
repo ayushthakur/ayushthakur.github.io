@@ -20,6 +20,11 @@ name = "writings"
 url = "/posts"
 weight = 2
 
+[[menu.main]]
+name = "eats"
+url = "/eats"
+weight = 3
+
 
 [markup]
   [markup.tableOfContents]

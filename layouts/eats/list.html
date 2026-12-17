@@ -1,0 +1,267 @@
+{{ define "main" }}
+{{- $places := .Site.Data.eats.places -}}
+{{- $order := slice "banger" "love" "good" "okay" "vibes" -}}
+{{- $labels := dict "banger" "banger" "love" "love it" "good" "good" "okay" "once is enough" "vibes" "vibes only" -}}
+{{- $cities := slice -}}
+{{- range $places }}{{ $cities = $cities | append .city }}{{ end -}}
+{{- $cities = uniq $cities -}}
+
+<article class="eats">
+
+  <header class="eats-hero">
+    <p class="eats-kicker">a field guide to my plate</p>
+    <h1 class="eats-title">where i eat</h1>
+    <p class="eats-lede">Places I keep going back to, and a few I won't. Honest verdicts, no ads, nobody paid for a meal.</p>
+    <ul class="eats-stats">
+      <li><strong>{{ len $places }}</strong> places</li>
+      <li><strong>{{ len $cities }}</strong> cities</li>
+      <li><strong>{{ len (where $places "verdict" "banger") }}</strong> bangers</li>
+    </ul>
+  </header>
+
+  <section class="eats-pick" aria-labelledby="pick-heading">
+    <h2 id="pick-heading" class="eats-h2">can't decide? let me pick.</h2>
+    <div class="pick-controls">
+      <label>I'm in
+        <select id="pick-city">
+          {{ range $cities }}<option value="{{ . }}">{{ . }}</option>{{ end }}
+        </select>
+      </label>
+      <label>and I want
+        <select id="pick-mood">
+          <option value="banger">a sure thing</option>
+          <option value="love">something I love</option>
+          <option value="any">a surprise</option>
+        </select>
+      </label>
+      <button type="button" id="pick-go" class="pick-go">pick for me</button>
+    </div>
+
+    <div id="receipt" class="receipt" hidden aria-live="polite">
+      <div class="receipt-top">
+        <span>AYUSH EATS</span>
+        <span id="r-no">No. 001</span>
+      </div>
+      <p class="receipt-line">--------------------------------</p>
+      <p class="receipt-name" id="r-name"></p>
+      <p class="receipt-meta" id="r-meta"></p>
+      <p class="receipt-line">--------------------------------</p>
+      <div class="receipt-row"><span>VERDICT</span><span id="r-verdict"></span></div>
+      <p class="receipt-note" id="r-note"></p>
+      <p class="receipt-line">--------------------------------</p>
+      <div class="receipt-row receipt-total"><span>TOTAL HUNGER</span><span>SOLVED</span></div>
+      <div class="receipt-barcode" aria-hidden="true"></div>
+      <div class="receipt-actions">
+        <a id="r-map" href="#" target="_blank" rel="noopener">open in maps &rarr;</a>
+        <button type="button" id="pick-again" class="pick-again">another one</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="eats-browse" aria-labelledby="browse-heading">
+    <h2 id="browse-heading" class="eats-h2">the full list</h2>
+
+    <div class="eats-filters">
+      <div class="chip-row" role="group" aria-label="Filter by city">
+        <button type="button" class="chip is-on" data-city="all" aria-pressed="true">all cities</button>
+        {{ range $cities }}
+        <button type="button" class="chip" data-city="{{ . }}" aria-pressed="false">{{ lower . }} <span class="chip-count">{{ len (where $places "city" .) }}</span></button>
+        {{ end }}
+      </div>
+      <div class="chip-row" role="group" aria-label="Filter by verdict">
+        <button type="button" class="chip is-on" data-verdict="all" aria-pressed="true">every verdict</button>
+        {{ range $order }}
+        <button type="button" class="chip chip-v v-{{ . }}" data-verdict="{{ . }}" aria-pressed="false"><span class="dot"></span>{{ index $labels . }}</button>
+        {{ end }}
+      </div>
+      <input type="search" id="eats-search" class="eats-search" placeholder="search a place, dish or area" aria-label="Search places">
+    </div>
+
+    {{ range $cities }}
+    {{- $city := . -}}
+    <div class="city-block" data-city-block="{{ $city }}">
+      <h3 class="city-name">{{ lower $city }}</h3>
+      <div class="eats-grid">
+        {{ range $v := $order }}
+        {{ range where (where $places "city" $city) "verdict" $v }}
+        <div class="eat-card v-{{ .verdict }}" data-city="{{ .city }}" data-verdict="{{ .verdict }}"
+             data-text="{{ lower (printf "%s %s %s %s" .name .cuisine (.area | default "") .note) }}">
+          <div class="eat-top">
+            <span class="badge v-{{ .verdict }}">{{ index $labels .verdict }}</span>
+            {{ if .regular }}<span class="tag tag-regular">a regular</span>{{ end }}
+          </div>
+          <h4 class="eat-name">{{ .name }}</h4>
+          <p class="eat-meta">{{ .cuisine }}{{ with .area }} · {{ . }}{{ end }}</p>
+          <p class="eat-note">{{ .note }}</p>
+          <div class="eat-foot">
+            <a href="https://www.google.com/maps/search/?api=1&query={{ printf "%s %s" .name .city | urlquery }}" target="_blank" rel="noopener">maps &rarr;</a>
+            {{ if .from_blog }}<span class="tag">from my 2023 notes</span>{{ end }}
+          </div>
+        </div>
+        {{ end }}
+        {{ end }}
+      </div>
+    </div>
+    {{ end }}
+    <p id="eats-empty" class="eats-empty" hidden>Nothing matches that. Try another filter.</p>
+  </section>
+
+  <section class="eats-scale" aria-labelledby="scale-heading">
+    <h2 id="scale-heading" class="eats-h2">how to read the verdicts</h2>
+    <ul>
+      <li><span class="badge v-banger">banger</span> drop everything and go.</li>
+      <li><span class="badge v-love">love it</span> I keep going back.</li>
+      <li><span class="badge v-good">good</span> a solid meal, no regrets.</li>
+      <li><span class="badge v-okay">once is enough</span> fine, but I won't make the trip again.</li>
+      <li><span class="badge v-vibes">vibes only</span> go for the place, not the plate.</li>
+    </ul>
+    <p class="eats-small">Places marked "from my 2023 notes" come from older posts, so check they're still open before you go.</p>
+  </section>
+
+  <script id="eats-data" type="application/json">{{ $places | jsonify | safeJS }}</script>
+</article>
+
+<style>
+.eats [hidden] { display: none !important; }
+.eats { --banger:#d9480f; --love:#c2255c; --good:#2b8a6e; --okay:#6b6b6b; --vibes:#6741d9; --paper:#fffdf7; --ink:#383838; }
+.eats-hero { margin: 1.5rem 0 2rem; }
+.eats-kicker { text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; color: #8c8c8c; margin: 0; }
+.eats-title { font-size: 2.4rem; line-height: 1.1; margin: .3rem 0 .6rem; }
+.eats-title::after { content: ""; display: block; width: 3.5rem; height: 4px; background: #2bbc8a; margin-top: .6rem; border-radius: 2px; }
+.eats-lede { margin: 0 0 1rem; max-width: 34rem; }
+.eats-stats { list-style: none; padding: 0; margin: 0; display: flex; gap: 1.25rem; flex-wrap: wrap; font-size: .85rem; color: #666; }
+.eats-stats strong { font-size: 1.3rem; color: var(--ink); margin-right: .2rem; }
+.eats-h2 { font-size: 1.1rem; margin: 2.5rem 0 1rem; }
+
+/* pick for me */
+.eats-pick { border: 1px dashed #bbb; border-radius: 10px; padding: 1rem 1.1rem 1.2rem; background: #fafafa; }
+.eats-pick .eats-h2 { margin-top: 0; }
+.pick-controls { display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: center; font-size: .9rem; }
+.pick-controls select { font: inherit; padding: .3rem .4rem; border: 1px solid #ccc; border-radius: 6px; background: #fff; margin-left: .35rem; }
+.pick-go, .pick-again { font: inherit; cursor: pointer; border-radius: 6px; padding: .45rem .9rem; }
+.pick-go { background: var(--ink); color: #fff; border: 1px solid var(--ink); }
+.pick-go:hover { background: #2bbc8a; border-color: #2bbc8a; }
+.pick-again { background: transparent; border: 1px solid #ccc; color: var(--ink); }
+.receipt { margin: 1.2rem auto 0; max-width: 20rem; background: var(--paper); padding: 1.1rem 1.1rem .9rem; font-size: .85rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,.08); position: relative; animation: print .45s ease-out;
+  -webkit-mask: radial-gradient(circle 6px at 50% 100%, transparent 98%, #000) 0 0/14px 100% repeat-x;
+          mask: radial-gradient(circle 6px at 50% 100%, transparent 98%, #000) 0 0/14px 100% repeat-x; padding-bottom: 1.4rem; }
+@keyframes print { from { transform: translateY(-12px); opacity: 0; } to { transform: none; opacity: 1; } }
+.receipt-top, .receipt-row { display: flex; justify-content: space-between; gap: 1rem; }
+.receipt-top { font-weight: bold; letter-spacing: .08em; }
+.receipt-line { margin: .4rem 0; color: #aaa; overflow: hidden; white-space: nowrap; }
+.receipt-name { font-size: 1.25rem; font-weight: bold; margin: .2rem 0; }
+.receipt-meta { margin: 0; color: #666; }
+.receipt-note { margin: .5rem 0 0; font-style: italic; }
+.receipt-total { font-weight: bold; }
+.receipt-barcode { height: 34px; margin: .8rem 0 .6rem;
+  background: repeating-linear-gradient(90deg, #333 0 2px, transparent 2px 4px, #333 4px 5px, transparent 5px 8px, #333 8px 11px, transparent 11px 13px); }
+.receipt-actions { display: flex; justify-content: space-between; align-items: center; }
+
+/* filters */
+.eats-filters { display: grid; gap: .6rem; margin-bottom: 1.2rem; }
+.chip-row { display: flex; flex-wrap: wrap; gap: .4rem; }
+.chip { font: inherit; font-size: .8rem; cursor: pointer; border: 1px solid #ccc; background: #fff; color: var(--ink); border-radius: 999px; padding: .25rem .7rem; display: inline-flex; align-items: center; gap: .35rem; }
+.chip:hover { border-color: #888; }
+.chip.is-on { background: var(--ink); color: #fff; border-color: var(--ink); }
+.chip-count { opacity: .6; }
+.dot { width: .55rem; height: .55rem; border-radius: 50%; display: inline-block; background: currentColor; }
+.chip-v.v-banger .dot { background: var(--banger); } .chip-v.v-love .dot { background: var(--love); }
+.chip-v.v-good .dot { background: var(--good); } .chip-v.v-okay .dot { background: var(--okay); } .chip-v.v-vibes .dot { background: var(--vibes); }
+.eats-search { font: inherit; font-size: .85rem; padding: .45rem .6rem; border: 1px solid #ccc; border-radius: 6px; max-width: 22rem; }
+
+/* cards */
+.city-name { font-size: 1rem; text-transform: uppercase; letter-spacing: .1em; color: #8c8c8c; margin: 1.6rem 0 .7rem; }
+.eats-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: .8rem; }
+.eat-card { border: 1px solid #e6e6e6; border-left: 4px solid var(--okay); border-radius: 8px; padding: .8rem .9rem; background: #fff; display: flex; flex-direction: column; transition: transform .15s, box-shadow .15s; }
+.eat-card:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,.06); }
+.eat-card.v-banger { border-left-color: var(--banger); } .eat-card.v-love { border-left-color: var(--love); }
+.eat-card.v-good { border-left-color: var(--good); } .eat-card.v-vibes { border-left-color: var(--vibes); }
+.eat-top { display: flex; gap: .4rem; flex-wrap: wrap; }
+.eat-name { margin: .5rem 0 .15rem; font-size: 1.05rem; }
+.eat-meta { margin: 0; font-size: .78rem; color: #777; }
+.eat-note { margin: .55rem 0 .7rem; font-size: .85rem; flex: 1; }
+.eat-foot { display: flex; justify-content: space-between; align-items: center; gap: .5rem; font-size: .78rem; }
+.badge { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; padding: .12rem .5rem; border-radius: 4px; color: #fff; background: var(--okay); white-space: nowrap; }
+.badge.v-banger { background: var(--banger); } .badge.v-love { background: var(--love); }
+.badge.v-good { background: var(--good); } .badge.v-vibes { background: var(--vibes); }
+.tag { font-size: .7rem; color: #777; border: 1px solid #ddd; border-radius: 4px; padding: .1rem .4rem; }
+.tag-regular { color: var(--love); border-color: var(--love); }
+.eats-empty { color: #777; font-style: italic; }
+
+/* scale */
+.eats-scale ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .5rem; font-size: .88rem; }
+.eats-scale .badge { display: inline-block; min-width: 7.5rem; text-align: center; margin-right: .6rem; }
+.eats-small { font-size: .78rem; color: #777; margin-top: 1rem; }
+
+@media (max-width: 480px) {
+  .eats-title { font-size: 1.9rem; }
+  .eats-scale .badge { min-width: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .receipt { animation: none; } .eat-card { transition: none; } }
+</style>
+
+<script>
+(function () {
+  var places = JSON.parse(document.getElementById('eats-data').textContent);
+  var labels = { banger: 'banger', love: 'love it', good: 'good', okay: 'once is enough', vibes: 'vibes only' };
+  var state = { city: 'all', verdict: 'all', q: '' };
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.eat-card'));
+  var blocks = Array.prototype.slice.call(document.querySelectorAll('.city-block'));
+  var empty = document.getElementById('eats-empty');
+
+  function apply() {
+    var shown = 0;
+    cards.forEach(function (c) {
+      var ok = (state.city === 'all' || c.dataset.city === state.city) &&
+               (state.verdict === 'all' || c.dataset.verdict === state.verdict) &&
+               (!state.q || c.dataset.text.indexOf(state.q) !== -1);
+      c.hidden = !ok; if (ok) shown++;
+    });
+    blocks.forEach(function (b) { b.hidden = !b.querySelector('.eat-card:not([hidden])'); });
+    empty.hidden = shown !== 0;
+  }
+
+  function wireChips(attr) {
+    var chips = document.querySelectorAll('.chip[data-' + attr + ']');
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        chips.forEach(function (o) { o.classList.remove('is-on'); o.setAttribute('aria-pressed', 'false'); });
+        chip.classList.add('is-on'); chip.setAttribute('aria-pressed', 'true');
+        state[attr] = chip.dataset[attr]; apply();
+      });
+    });
+  }
+  wireChips('city'); wireChips('verdict');
+  document.getElementById('eats-search').addEventListener('input', function (e) {
+    state.q = e.target.value.trim().toLowerCase(); apply();
+  });
+
+  var receipt = document.getElementById('receipt'), last = null, count = 0;
+  function pick() {
+    var city = document.getElementById('pick-city').value;
+    var mood = document.getElementById('pick-mood').value;
+    var pool = places.filter(function (p) {
+      if (p.city !== city) return false;
+      if (mood === 'banger') return p.verdict === 'banger';
+      if (mood === 'love') return p.verdict === 'banger' || p.verdict === 'love';
+      return p.verdict !== 'okay';
+    });
+    if (pool.length > 1 && last) pool = pool.filter(function (p) { return p.name !== last; });
+    if (!pool.length) return;
+    var p = pool[Math.floor(Math.random() * pool.length)];
+    last = p.name; count++;
+    document.getElementById('r-no').textContent = 'No. ' + String(count).padStart(3, '0');
+    document.getElementById('r-name').textContent = p.name;
+    document.getElementById('r-meta').textContent = p.cuisine + (p.area ? ' · ' + p.area : '') + ' · ' + p.city;
+    document.getElementById('r-verdict').textContent = labels[p.verdict].toUpperCase();
+    document.getElementById('r-note').textContent = '"' + p.note + '"';
+    document.getElementById('r-map').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(p.name + ' ' + p.city);
+    receipt.hidden = false;
+    receipt.style.animation = 'none'; void receipt.offsetWidth; receipt.style.animation = '';
+  }
+  document.getElementById('pick-go').addEventListener('click', pick);
+  document.getElementById('pick-again').addEventListener('click', pick);
+})();
+</script>
+{{ end }}
