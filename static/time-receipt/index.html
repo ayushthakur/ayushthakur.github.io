@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time receipt · Ayush Thakur</title>
+<meta name="claude:search" content="A playful maker that turns your day into a printed shop receipt. You tap the things you did, set how long each took and how it felt, and a thermal-paper style receipt prints with timestamps, a fulfillment graph, a joy score, a verdict, a coupon for tomorrow and a barcode. It runs in the browser and can be saved as an image or shared as a link. Also called a life log receipt or day receipt generator.">
+<meta name="description" content="Log your day and print it as a receipt, with a fulfillment graph, a verdict and a barcode. Runs fully in your browser.">
+<meta property="og:title" content="Time receipt: print your day">
+<meta property="og:description" content="Log your day, get a receipt. Fulfillment graph, verdict and barcode included. No account, nothing uploaded.">
+<meta property="og:type" content="website">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141414);--ink:light-dark(#2b2b2b,#eeeae2);--mute:light-dark(#727272,#a6a29a);
+--line:light-dark(#e6e3dc,#2f2d2a);--panel:light-dark(#f6f4ef,#1d1c1a);--card:light-dark(#ffffff,#1a1918);
+--hot:#ff5436;--hotd:light-dark(#d93a1d,#ff7a62);--desk:light-dark(#ece7dc,#262421)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:var(--hotd)}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+[hidden]{display:none!important}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px max(4vw,16px);font-size:14px;border-bottom:1px solid var(--line)}
+.top a{color:var(--ink);text-decoration:none}
+.top a:hover{color:var(--hotd)}
+.shell{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px) 64px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:900px){.shell{grid-template-columns:minmax(0,1fr)}}
+.hero{padding:28px 0 6px}
+.hero h1{font:800 clamp(34px,5vw,52px)/1.05 ui-monospace,"SF Mono",Menlo,Consolas,monospace;margin:0 0 10px;letter-spacing:-.02em}
+.hero h1 span{background:var(--hot);color:#fff;padding:0 .18em;border-radius:4px}
+.lede{font-size:18px;max-width:40ch;margin:0 0 6px}
+.priv{font-size:14px;color:var(--mute);margin:0}
+h2{font-size:17px;margin:30px 0 10px;display:flex;align-items:baseline;gap:10px}
+h2 b{font:700 13px ui-monospace,Menlo,monospace;background:var(--ink);color:var(--bg);border-radius:50%;width:24px;height:24px;display:inline-grid;place-items:center;flex:none}
+.basics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media(max-width:560px){.basics{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.basics label:first-child{grid-column:1/-1}}
+label.f{display:grid;gap:4px;font-size:13px;color:var(--mute)}
+label.f input{font-size:16px;color:var(--ink);padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);min-height:44px;width:100%}
+.meter{margin:14px 0 8px}
+.meter-bar{height:10px;border-radius:99px;background:var(--panel);overflow:hidden;display:flex}
+.meter-bar i{display:block;height:100%}
+.meter p{margin:6px 0 0;font-size:14px;color:var(--mute)}
+.meter p b{color:var(--ink)}
+.meter.over p b{color:var(--hotd)}
+.heads{display:grid;grid-template-columns:38px minmax(0,1.2fr) minmax(0,1fr) 46px 26px;gap:6px;padding:0 8px;font-size:12px;color:var(--mute)}
+.list{display:grid;gap:6px;margin:4px 0 0;padding:0;list-style:none}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 8px;display:grid;grid-template-columns:38px minmax(0,1.2fr) minmax(0,1fr) 46px 26px;gap:6px;align-items:center}
+.fixed{font-size:15px;padding:0 8px;min-height:42px;display:flex;align-items:center;border:1px solid transparent;white-space:nowrap}
+.sleeprow{background:var(--panel)}
+.item .clock{font:600 12px ui-monospace,Menlo,monospace;color:var(--mute)}
+.item select{appearance:none;-webkit-appearance:none;font-size:15px;color:var(--ink);border:1px solid var(--line);border-radius:9px;background:var(--panel);min-height:42px;padding:0 8px;width:100%;text-overflow:ellipsis}
+.item select.feel{font-size:20px;text-align:center;text-align-last:center;padding:0}
+.dur{display:grid;gap:0}
+.dur output{font:700 12px ui-monospace,Menlo,monospace;text-align:center;line-height:1}
+.dur input{width:100%;margin:6px 0 2px;accent-color:var(--hot);height:22px}
+.ico{border:0;background:transparent;width:26px;height:42px;border-radius:8px;color:var(--mute);font-size:15px;padding:0}
+.ico:hover{background:var(--panel);color:var(--ink)}
+.addslot{width:100%;margin-top:6px;border:1px dashed var(--line);background:transparent;border-radius:12px;min-height:44px;font-weight:600;font-size:15px;color:var(--ink)}
+.addslot:hover{border-color:var(--ink)}
+.empty{border:2px dashed var(--line);border-radius:14px;padding:22px;text-align:center;color:var(--mute)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 16px;min-height:44px;font-weight:600;font-size:15px}
+.btn:hover{border-color:var(--ink)}
+.btn.main{background:var(--hot);border-color:var(--hot);color:#fff}
+.btn.main:hover{background:var(--hotd);border-color:var(--hotd)}
+.side{position:sticky;top:12px;padding-top:28px}
+@media(max-width:900px){.side{position:static;padding-top:0}}
+.desk{background:var(--desk);border-radius:20px;padding:22px 16px 18px;display:grid;justify-items:center;gap:14px;overflow:hidden}
+.slot{width:100%;max-width:380px;height:12px;border-radius:99px;background:light-dark(#1e1e1e,#060606);box-shadow:inset 0 3px 4px rgba(0,0,0,.5)}
+.paperwrap{width:100%;max-width:360px;margin-top:-20px;overflow:hidden;padding:0 4px 10px}
+#rc{display:block;width:100%;height:auto;filter:drop-shadow(0 8px 14px rgba(0,0,0,.18))}
+.printing #rc{animation:feed 1.5s steps(14,end)}
+@keyframes feed{from{transform:translateY(-100%)}to{transform:none}}
+@media(prefers-reduced-motion:reduce){.printing #rc{animation:none}.chip,.joy button{transition:none}}
+.papers{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.papers button{width:34px;height:34px;border-radius:50%;border:2px solid var(--line)}
+.papers button[aria-pressed=true]{outline:3px solid var(--hot);outline-offset:2px}
+.out{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;width:100%;max-width:380px}
+.out .btn{width:100%}
+.out .main{grid-column:auto}
+.seg{grid-column:1/-1;display:flex;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+.seg button{flex:1;min-height:40px;border:0;background:transparent;font-weight:600;font-size:14px;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--card)}
+.note{font-size:13px;color:var(--mute);text-align:center;margin:0;max-width:36ch}
+.copybox{width:100%;max-width:380px;display:flex;gap:6px}
+.copybox input{flex:1;font-size:14px;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.banner{background:var(--hot);color:#fff;padding:10px max(4vw,16px);font-size:15px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:center}
+.banner button{background:#fff;color:#c2301a;border:0;border-radius:8px;padding:6px 12px;font-weight:700;min-height:36px}
+.sampletag{font-size:13px;color:var(--hotd);font-weight:600}
+/* embed mode */
+.embed .top,.embed .main-col,.embed .papers,.embed .out,.embed .seg,.embed .note,.embed .banner,.embed .copybox{display:none!important}
+.embed .shell{display:block;padding:0}
+.embed .side{padding:0;position:static}
+.embed .desk{background:transparent;padding:6px 0}
+.embed .slot{display:none}.embed .paperwrap{margin-top:0}
+.embedlink{display:none;font-weight:600}
+.embed .embedlink{display:inline-block}
+@media print{body *{visibility:hidden}#printimg,#printimg *{visibility:visible}#printimg{position:absolute;left:0;top:0;width:80mm}}
+#printimg{display:none}
+@media print{#printimg{display:block}}
+</style>
+</head>
+<body>
+<div class="banner" id="banner" hidden><span id="bannerText">Someone sent you their day.</span><button type="button" id="mine">Make my own</button></div>
+<header class="top">
+  <a href="https://www.ayushthakur.dev/life/">&larr; Ayush Thakur</a>
+  <span>nothing leaves your browser</span>
+</header>
+
+<div class="shell">
+  <main class="main-col">
+    <section class="hero">
+      <h1>time <span>receipt</span></h1>
+      <p class="lede">Put in your day, get a receipt.</p>
+      <p class="priv">Runs in your browser. Nothing is saved anywhere else.</p>
+    </section>
+
+    <h2><b>1</b> the basics</h2>
+    <div class="basics">
+      <label class="f">Name on the receipt <input id="name" maxlength="24" placeholder="A human being" autocomplete="off"></label>
+      <label class="f">Date <input id="date" type="date"></label>
+      <label class="f">Day started at <input id="start" type="time" value="07:00"></label>
+    </div>
+
+    <h2><b>2</b> your day, slot by slot <span class="sampletag" id="sampletag" hidden>sample day loaded · change anything to start yours</span></h2>
+    <div class="heads" aria-hidden="true"><span>from</span><span>doing</span><span>how long</span><span>felt</span><span></span></div>
+    <ol class="list" id="list"></ol>
+    <button type="button" class="addslot" id="addslot">+ add a slot</button>
+    <div class="meter" id="meter"><div class="meter-bar" id="meterbar"></div><p id="metertext"></p></div>
+    <div class="acts">
+      <button type="button" class="btn" id="fresh">Start my own day</button>
+      <button type="button" class="btn" id="sample">Load the sample day</button>
+      <button type="button" class="btn" id="random">Random day</button>
+      <button type="button" class="btn" id="undo" hidden>Undo</button>
+    </div>
+  </main>
+
+  <aside class="side" aria-label="Your receipt">
+    <h2 class="main-col"><b>3</b> your receipt</h2>
+    <div class="desk" id="desk">
+      <div class="slot" aria-hidden="true"></div>
+      <div class="paperwrap"><canvas id="rc" role="img" aria-label="Your time receipt"></canvas></div>
+      <a class="embedlink" id="embedlink" href="https://www.ayushthakur.dev/time-receipt/" target="_top">Print your own day &rarr;</a>
+      <div class="papers" id="papers" role="group" aria-label="Paper colour"></div>
+      <div class="out">
+        <button type="button" class="btn" id="paperprint">Print</button>
+        <button type="button" class="btn main" id="save">Insta story</button>
+      </div>
+      <p class="note" id="note">Runs in your browser. Nothing is saved anywhere else.</p>
+    </div>
+  </aside>
+</div>
+<div id="printimg"></div>
+
+<script>
+{
+const MONO = 'ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace';
+const EMOJI = '"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif';
+const CATS = [
+  {id:'sleep', e:'😴', n:'Sleep', j:4, m:420},
+  {id:'work', e:'💼', n:'Work', j:3, m:240},
+  {id:'deep', e:'🧠', n:'Deep work', j:4, m:120},
+  {id:'meet', e:'📞', n:'Meetings', j:2, m:60},
+  {id:'commute', e:'🚗', n:'Commute', j:2, m:45},
+  {id:'food', e:'🍛', n:'Eating', j:4, m:45},
+  {id:'cook', e:'🍳', n:'Cooking', j:3, m:30},
+  {id:'move', e:'🏀', n:'Exercise', j:5, m:60},
+  {id:'people', e:'🫂', n:'People I love', j:5, m:90},
+  {id:'scroll', e:'📱', n:'Scrolling', j:1, m:60},
+  {id:'learn', e:'📚', n:'Reading', j:4, m:45},
+  {id:'chores', e:'🧺', n:'Chores', j:2, m:30},
+  {id:'play', e:'🎮', n:'Play', j:4, m:60},
+  {id:'nap', e:'💤', n:'Nap', j:5, m:20},
+  {id:'void', e:'🌀', n:'Doing nothing', j:3, m:30},
+  {id:'other', e:'✨', n:'Something else', j:3, m:30}
+];
+const CAT = Object.fromEntries(CATS.map(c => [c.id, c]));
+const JOY = [{f:'😩', t:'drained'}, {f:'😕', t:'meh'}, {f:'😐', t:'fine'}, {f:'🙂', t:'good'}, {f:'🤩', t:'alive'}];
+const PAPERS = [
+  {id:'thermal', n:'Thermal white', bg:'#fbfaf4', ink:'#1d1d1b'},
+  {id:'pink', n:'Carbon pink', bg:'#ffd6df', ink:'#3b0f1e'},
+  {id:'mint', n:'Mint', bg:'#d3f2e2', ink:'#0e2f22'},
+  {id:'butter', n:'Butter', bg:'#ffefaa', ink:'#2c2400'},
+  {id:'night', n:'Night shift', bg:'#1e1e20', ink:'#f3efe4'}
+];
+const SAMPLE = [
+  ['scroll','Phone in bed, five more mins',30,1],
+  ['cook','Chai and poha',30,4],
+  ['commute','Traffic, again',60,1],
+  ['deep','Deep work, phone in a drawer',150,5],
+  ['meet','A meeting that was an email',90,2],
+  ['food','Lunch with the team',60,4],
+  ['work','The rest of work',210,3],
+  ['commute','Traffic, the sequel',60,1],
+  ['move','Basketball',75,5],
+  ['people','Dinner and gossip at home',90,5],
+  ['learn','Two chapters of a novel',45,4],
+  ['scroll','One more reel',60,1]
+];
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad = n => String(n).padStart(2, '0');
+const today = () => { const d = new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); };
+const toMin = t => { const [h, m] = String(t || '07:00').split(':').map(Number); return ((h || 0) * 60 + (m || 0)) % 1440; };
+const clock = m => pad(Math.floor(((m % 1440) + 1440) % 1440 / 60)) + ':' + pad(((m % 60) + 60) % 60);
+const hm = m => Math.floor(m / 60) + ':' + pad(m % 60);
+const human = m => { const h = Math.floor(m / 60), r = m % 60; return h && r ? h + 'h ' + r + 'm' : h ? h + 'h' : r + 'm'; };
+const framed = (() => { try { return window.self !== window.top; } catch (e) { return true; } })();
+
+let state = null, undoState = null, shared = false;
+const embed = location.hash === '#embed-sample';
+
+function sampleState() {
+  return {name:'', date:today(), start:'07:00', paper:'thermal', sample:true, sleep:{m:480, j:4},
+    items: SAMPLE.map(([c, l, m, j]) => ({c, l, m, j}))};
+}
+function blankState(prev) {
+  return {name: prev ? prev.name : '', date: today(), start: prev ? prev.start : '07:00', paper: prev ? prev.paper : 'thermal', sample:false, sleep: prev && prev.sleep ? {m:prev.sleep.m, j:prev.sleep.j} : {m:420, j:3}, items: []};
+}
+function clean(s) {
+  const out = blankState();
+  if (!s || typeof s !== 'object') return null;
+  out.name = String(s.name || '').slice(0, 24);
+  out.date = /^\d{4}-\d{2}-\d{2}$/.test(s.date) ? s.date : today();
+  out.start = /^\d{2}:\d{2}$/.test(s.start) ? s.start : '07:00';
+  out.paper = PAPERS.some(p => p.id === s.paper) ? s.paper : 'thermal';
+  out.sample = !!s.sample;
+  const sl = s.sleep || {};
+  out.sleep = {m: Math.max(0, Math.min(720, Math.round(+sl.m / 15) * 15)), j: Math.max(1, Math.min(5, Math.round(+sl.j) || 3))};
+  if (!isFinite(out.sleep.m) || sl.m == null) out.sleep.m = 420;
+  out.items = (Array.isArray(s.items) ? s.items : []).slice(0, 40).map(it => ({
+    c: CAT[it.c] ? it.c : 'other',
+    l: String(it.l || '').slice(0, 40),
+    m: Math.max(5, Math.min(1440, Math.round(+it.m / 5) * 5 || 30)),
+    j: Math.max(1, Math.min(5, Math.round(+it.j) || 3))
+  }));
+  return out;
+}
+
+/* ---------- sharing through the link itself ---------- */
+function encode(s) {
+  const c = {n:s.name, d:s.date, s:s.start, p:s.paper, x:s.sample ? 1 : 0, z:[s.sleep.m, s.sleep.j], i:s.items.map(it => [it.c, it.l, it.m, it.j])};
+  const bytes = new TextEncoder().encode(JSON.stringify(c));
+  let bin = ''; bytes.forEach(b => { bin += String.fromCharCode(b); });
+  return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+function decode(str) {
+  try {
+    const bin = atob(str.replace(/-/g, '+').replace(/_/g, '/'));
+    const c = JSON.parse(new TextDecoder().decode(Uint8Array.from(bin, ch => ch.charCodeAt(0))));
+    return clean({name:c.n, date:c.d, start:c.s, paper:c.p, sample:c.x, sleep:c.z ? {m:c.z[0], j:c.z[1]} : null, items:(c.i || []).map(a => ({c:a[0], l:a[1], m:a[2], j:a[3]}))});
+  } catch (e) { return null; }
+}
+const shareUrl = () => 'https://www.ayushthakur.dev/time-receipt/#r=' + encode(state);
+
+/* last night's sleep goes before the day start */
+function full(s) {
+  if (!s.sleep || !s.sleep.m) return s;
+  return Object.assign({}, s, {start: clock(toMin(s.start) - s.sleep.m), items: [{c:'sleep', l:'Slept', m:s.sleep.m, j:s.sleep.j}].concat(s.items)});
+}
+
+/* ---------- maths ---------- */
+function hash(str) { let h = 2166136261; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+const labelOf = it => it.l.trim() || CAT[it.c].n;
+
+function stats(s) {
+  const items = s.items, total = items.reduce((a, b) => a + b.m, 0);
+  if (!items.length) return {total:0, left:1440, over:0, score:0, well:0, screen:0, peak:null, low:null, verdict:'NOTHING TO BILL. YET.', coupon:'ADD ONE THING YOU DID TODAY'};
+  const joyMin = items.reduce((a, b) => a + b.j * b.m, 0);
+  const avg = joyMin / total, score = Math.round((avg - 1) / 4 * 100);
+  const well = Math.round(items.filter(i => i.j >= 4).reduce((a, b) => a + b.m, 0) / total * 100);
+  const by = id => items.filter(i => i.c === id).reduce((a, b) => a + b.m, 0);
+  const screen = by('scroll'), sleep = by('sleep') + by('nap');
+  const work = by('work') + by('deep') + by('meet');
+  const good = by('people') + by('move') + by('play');
+  const sorted = items.slice().sort((a, b) => b.j - a.j || b.m - a.m);
+  const peak = sorted[0], low = items.slice().sort((a, b) => a.j - b.j || b.m - a.m)[0];
+  let verdict;
+  if (total > 1440) verdict = 'TIME TRAVELLER. YOU BORROWED FROM TOMORROW.';
+  else if (screen >= 180) verdict = 'THE ALGORITHM THANKS YOU FOR YOUR BUSINESS.';
+  else if (sleep && sleep < 300) verdict = 'RUNNING ON FUMES AND CHAI.';
+  else if (good >= 150 && score >= 65) verdict = 'MAIN CHARACTER DAY.';
+  else if (work >= 600) verdict = 'GRINDSET. PLEASE REST.';
+  else if (score >= 80) verdict = 'A KEEPER. FRAME THIS ONE.';
+  else if (score >= 60) verdict = 'A GOOD, HONEST DAY.';
+  else if (score >= 40) verdict = 'PERFECTLY ORDINARY. THAT IS ALLOWED.';
+  else verdict = 'ROUGH ONE. TOMORROW IS ON THE HOUSE.';
+  const catJoy = {};
+  items.forEach(i => { const k = catJoy[i.c] || (catJoy[i.c] = {m:0, jm:0}); k.m += i.m; k.jm += i.j * i.m; });
+  const ranked = Object.entries(catJoy).filter(([c]) => c !== 'sleep').map(([c, v]) => [c, v.jm / v.m]).sort((a, b) => b[1] - a[1]);
+  let coupon = 'SAME AGAIN TOMORROW, PLEASE';
+  if (ranked.length) {
+    const worst = ranked[ranked.length - 1], best = ranked[0];
+    coupon = worst[1] <= 2 ? '30 MIN LESS ' + CAT[worst[0]].n.toUpperCase() : '30 MIN MORE ' + CAT[best[0]].n.toUpperCase();
+  }
+  return {total, left:Math.max(0, 1440 - total), over:Math.max(0, total - 1440), score, well, screen, peak, low, verdict, coupon};
+}
+
+/* ---------- the receipt, drawn on a canvas ---------- */
+const W = 360, P = 22;
+function paint(ctx, dry, s, st) {
+  const paper = PAPERS.find(p => p.id === s.paper) || PAPERS[0];
+  const ink = paper.ink, inner = W - P * 2;
+  let y = 0;
+  const font = (px, w) => { ctx.font = (w || '') + ' ' + px + 'px ' + MONO; };
+  const text = (t, x, yy, align, color) => { if (dry) return; ctx.fillStyle = color || ink; ctx.textAlign = align || 'left'; ctx.fillText(t, x, yy); };
+  const fit = (t, max) => { if (ctx.measureText(t).width <= max) return t; let s2 = t; while (s2.length > 1 && ctx.measureText(s2 + '…').width > max) s2 = s2.slice(0, -1); return s2 + '…'; };
+  const dash = () => { y += 10; if (!dry) { ctx.save(); ctx.strokeStyle = ink; ctx.globalAlpha = .55; ctx.setLineDash([4, 4]); ctx.beginPath(); ctx.moveTo(P, y); ctx.lineTo(W - P, y); ctx.stroke(); ctx.restore(); } y += 14; };
+  const center = (t, px, w, gap) => { font(px, w); y += gap || px + 4; text(fit(t, inner), W / 2, y, 'center'); };
+  const leader = (l, v, bold) => {
+    font(12.5, bold ? 'bold' : ''); y += 18;
+    const vw = ctx.measureText(v).width; const lab = fit(l, inner - vw - 30);
+    text(lab, P, y); text(v, W - P, y, 'right');
+    if (!dry) { const a = P + ctx.measureText(lab).width + 6, b = W - P - vw - 6; let dots = ''; while (ctx.measureText(dots + '.').width < b - a) dots += '.'; ctx.save(); ctx.globalAlpha = .5; text(dots, a, y); ctx.restore(); }
+  };
+  const wrap = (t, px, w, maxW) => { font(px, w); const words = t.split(' '); const lines = []; let line = ''; words.forEach(wd => { const tst = line ? line + ' ' + wd : wd; if (ctx.measureText(tst).width > maxW && line) { lines.push(line); line = wd; } else line = tst; }); if (line) lines.push(line); return lines; };
+
+  y = 14;
+  center('* THE DAY STORE *', 11, 'bold', 22);
+  center('TIME RECEIPT', 31, 'bold', 38);
+  center('OPEN 24 HRS · 1,440 MIN IN STOCK', 10.5, '', 18);
+  dash();
+  const d = new Date(s.date + 'T12:00:00');
+  const dstr = isNaN(d) ? s.date : d.toLocaleDateString('en-GB', {weekday:'short', day:'2-digit', month:'short', year:'numeric'}).toUpperCase().replace(/,/g, '');
+  const no = String(hash(JSON.stringify(s.items) + s.date) % 100000).padStart(5, '0');
+  font(11.5); y += 4;
+  text('DATE ' + dstr, P, y); text('NO.' + no, W - P, y, 'right');
+  y += 17; text(fit('CUSTOMER ' + (s.name.trim() || 'A HUMAN BEING').toUpperCase(), inner - 120), P, y); text('CASHIER THE SUN', W - P, y, 'right');
+  dash();
+  font(10.5, 'bold'); y += 2;
+  text('TIME', P, y); text('ITEM', P + 50, y); text('HRS', W - P - 62, y, 'right'); text('JOY', W - P, y, 'right');
+  y += 4;
+  let t = toMin(s.start);
+  s.items.forEach(it => {
+    y += 21;
+    font(11); text(clock(t), P, y, 'left', ink);
+    ctx.font = '13px ' + EMOJI; text(CAT[it.c].e, P + 50, y);
+    font(12.5); text(fit(labelOf(it).toUpperCase(), W - P - 62 - 40 - (P + 72)), P + 72, y);
+    font(12.5, 'bold'); text(hm(it.m), W - P - 62, y, 'right');
+    if (!dry) for (let k = 0; k < 5; k++) { ctx.beginPath(); ctx.arc(W - P - 44 + k * 10 + 4, y - 4, 3.6, 0, Math.PI * 2); ctx.fillStyle = ink; ctx.strokeStyle = ink; ctx.lineWidth = 1.2; if (k < it.j) ctx.fill(); else ctx.stroke(); }
+    t += it.m;
+  });
+  if (!s.items.length) { y += 22; font(12); text('(NOTHING LOGGED YET)', W / 2, y, 'center'); }
+  if (st.left && s.items.length) {
+    y += 21; ctx.save(); if (!dry) ctx.globalAlpha = .55;
+    font(11); text(clock(t), P, y); font(12.5, 'italic'); text('LOST TO THE VOID', P + 72, y); font(12.5, 'bold'); text(hm(st.left), W - P - 62, y, 'right');
+    ctx.restore();
+  }
+  dash();
+  leader('SUBTOTAL', hm(Math.min(st.total, 1440)));
+  if (st.left && s.items.length) leader('UNACCOUNTED', hm(st.left));
+  if (st.over) leader('OVERDRAFT (BORROWED)', '+' + hm(st.over));
+  font(20, 'bold'); y += 30; text('TOTAL', P, y); text(hm(st.total > 1440 ? st.total : 1440), W - P, y, 'right');
+  dash();
+
+  /* fulfillment graph */
+  font(11, 'bold'); y += 2; text('FULFILLMENT GRAPH', P, y);
+  font(9.5); text('HIGH = FELT ALIVE', W - P, y, 'right');
+  const gx = P, gw = inner, gh = 86, gy = y + 10, span = Math.max(st.total, 1440);
+  if (!dry) {
+    ctx.save();
+    ctx.strokeStyle = ink; ctx.lineWidth = 1; ctx.globalAlpha = .25;
+    for (let k = 0; k <= 4; k++) { const yy = gy + gh - k * gh / 4; ctx.beginPath(); ctx.setLineDash([2, 3]); ctx.moveTo(gx, yy); ctx.lineTo(gx + gw, yy); ctx.stroke(); }
+    ctx.restore();
+    const pts = []; let acc = 0;
+    s.items.forEach(it => { const x0 = gx + acc / span * gw; acc += it.m; const x1 = gx + acc / span * gw; const yy = gy + gh - (it.j - 1) / 4 * gh; pts.push([x0, x1, yy, it]); });
+    if (pts.length) {
+      ctx.save();
+      ctx.beginPath(); ctx.moveTo(pts[0][0], gy + gh);
+      pts.forEach(p => { ctx.lineTo(p[0], p[2]); ctx.lineTo(p[1], p[2]); });
+      ctx.lineTo(pts[pts.length - 1][1], gy + gh); ctx.closePath(); ctx.clip();
+      ctx.strokeStyle = ink; ctx.globalAlpha = .45; ctx.lineWidth = 1;
+      for (let x = gx - gh; x < gx + gw; x += 5) { ctx.beginPath(); ctx.moveTo(x, gy + gh); ctx.lineTo(x + gh, gy); ctx.stroke(); }
+      ctx.restore();
+      ctx.save(); ctx.strokeStyle = ink; ctx.lineWidth = 2.4; ctx.lineJoin = 'round'; ctx.beginPath();
+      pts.forEach((p, i) => { if (i) ctx.lineTo(p[0], p[2]); else ctx.moveTo(p[0], p[2]); ctx.lineTo(p[1], p[2]); });
+      ctx.stroke(); ctx.restore();
+      const pk = pts.find(p => p[3] === st.peak);
+      if (pk) { const cx = (pk[0] + pk[1]) / 2; ctx.font = 'bold 13px ' + MONO; ctx.textAlign = 'center'; ctx.fillStyle = ink; ctx.fillText('★', Math.min(Math.max(cx, gx + 6), gx + gw - 6), pk[2] - 6); }
+    }
+    ctx.save(); ctx.strokeStyle = ink; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(gx, gy + gh); ctx.lineTo(gx + gw, gy + gh); ctx.stroke(); ctx.restore();
+  }
+  y = gy + gh + 14;
+  font(9.5); const s0 = toMin(s.start);
+  text(clock(s0), gx, y); text(clock(s0 + span / 2), gx + gw / 2, y, 'center'); text(clock(s0 + span), gx + gw, y, 'right');
+  dash();
+
+  leader('JOY SCORE', st.score + '/100', true);
+  leader('TIME WELL SPENT', st.well + '%');
+  leader('SCREEN TAX', st.screen ? hm(st.screen) : 'TAX FREE');
+  if (st.peak) leader('★ PEAK', labelOf(st.peak).toUpperCase());
+  if (st.low && st.low !== st.peak) leader('LOW POINT', labelOf(st.low).toUpperCase());
+
+  /* verdict */
+  y += 16;
+  const vl = wrap(st.verdict, 14, 'bold', inner - 28);
+  const vh = vl.length * 19 + 34;
+  if (!dry) { ctx.fillStyle = ink; ctx.fillRect(P, y, inner, vh); }
+  font(9.5); text('VERDICT', W / 2, y + 15, 'center', paper.bg);
+  font(14, 'bold'); vl.forEach((ln, i) => text(ln, W / 2, y + 36 + i * 19, 'center', paper.bg));
+  y += vh;
+  dash();
+  font(11.5); y += 2;
+  text('PAID WITH', P, y); text('1 DAY OF YOUR LIFE', W - P, y, 'right');
+  y += 17; text('CHANGE DUE', P, y); text('0:00', W - P, y, 'right');
+  y += 17; text('NO REFUNDS · NO EXCHANGES', W / 2, y, 'center');
+
+  /* coupon */
+  y += 18;
+  const cl = wrap(st.coupon, 12.5, 'bold', inner - 36);
+  const ch = cl.length * 17 + 40;
+  if (!dry) { ctx.save(); ctx.strokeStyle = ink; ctx.setLineDash([5, 4]); ctx.lineWidth = 1.4; ctx.strokeRect(P + 4, y, inner - 8, ch); ctx.restore(); ctx.fillStyle = paper.bg; ctx.fillRect(P + 14, y - 8, 22, 14); }
+  font(13); text('✂', P + 25, y + 4, 'center');
+  font(9.5); text("TOMORROW'S COUPON", W / 2, y + 17, 'center');
+  font(12.5, 'bold'); cl.forEach((ln, i) => text(ln, W / 2, y + 35 + i * 17, 'center'));
+  y += ch + 18;
+
+  /* barcode */
+  const seed = hash(JSON.stringify(s)); const r = rng(seed);
+  const bw = 250, bh = 46, bx = (W - bw) / 2;
+  if (!dry) {
+    ctx.fillStyle = ink;
+    const guard = x => { ctx.fillRect(x, y, 2, bh + 6); ctx.fillRect(x + 4, y, 2, bh + 6); };
+    guard(bx); guard(bx + bw - 6);
+    let x = bx + 10, bar = true;
+    while (x < bx + bw - 14) { const w = 1 + Math.floor(r() * 3); if (bar) ctx.fillRect(x, y, w, bh); x += w + (bar ? 0 : 0.5); bar = !bar; }
+  }
+  y += bh + 20;
+  const r2 = rng(seed ^ 0x9e3779b9); let digits = ''; for (let k = 0; k < 13; k++) digits += Math.floor(r2() * 10);
+  font(11.5); text(digits[0] + ' ' + digits.slice(1, 7) + ' ' + digits.slice(7), W / 2, y, 'center');
+  font(9); y += 14; text('(NOT SCANNABLE. LIKE THE PAST.)', W / 2, y, 'center');
+  y += 10;
+  dash();
+  center('THANK YOU FOR SPENDING', 12, 'bold', 6);
+  center('YOUR TIME WITH US', 12, 'bold', 17);
+  center('COME AGAIN TOMORROW', 11, '', 20);
+  center('print yours · ayushthakur.dev/time-receipt', 9.5, '', 22);
+  y += 26;
+
+  if (s.sample && !dry) {
+    ctx.save(); ctx.translate(W / 2, 240); ctx.rotate(-0.28);
+    ctx.strokeStyle = '#e03131'; ctx.fillStyle = '#e03131'; ctx.globalAlpha = .78; ctx.lineWidth = 3;
+    ctx.strokeRect(-104, -26, 208, 52); ctx.font = 'bold 30px ' + MONO; ctx.textAlign = 'center'; ctx.fillText('SAMPLE DAY', 0, 11);
+    ctx.restore();
+  }
+  return y;
+}
+
+function paperPath(ctx, h, bg) {
+  const z = 7, step = 12;
+  ctx.beginPath(); ctx.moveTo(0, z);
+  for (let x = 0; x < W; x += step) { ctx.lineTo(x + step / 2, 0); ctx.lineTo(Math.min(x + step, W), z); }
+  ctx.lineTo(W, h - z);
+  for (let x = W; x > 0; x -= step) { ctx.lineTo(x - step / 2, h); ctx.lineTo(Math.max(x - step, 0), h - z); }
+  ctx.closePath(); ctx.fillStyle = bg; ctx.fill();
+}
+
+function drawTo(canvas, scale, backdrop) {
+  const fs = full(state), st = stats(fs);
+  const m = document.createElement('canvas').getContext('2d');
+  const h = Math.ceil(paint(m, true, fs, st));
+  const margin = backdrop ? 40 : 0;
+  canvas.width = (W + margin * 2) * scale; canvas.height = (h + margin * 2) * scale;
+  const ctx = canvas.getContext('2d');
+  ctx.setTransform(scale, 0, 0, scale, 0, 0);
+  ctx.textBaseline = 'alphabetic';
+  if (backdrop) { ctx.fillStyle = backdrop; ctx.fillRect(0, 0, W + margin * 2, h + margin * 2); ctx.translate(margin, margin); ctx.shadowColor = 'rgba(0,0,0,.22)'; ctx.shadowBlur = 18; ctx.shadowOffsetY = 6; }
+  const paper = PAPERS.find(p => p.id === state.paper) || PAPERS[0];
+  paperPath(ctx, h, paper.bg);
+  ctx.shadowColor = 'transparent';
+  paint(ctx, false, fs, st);
+  return st;
+}
+
+/* ---------- the builder ---------- */
+function renderChips() {
+  $('papers').innerHTML = PAPERS.map(p => '<button type="button" data-paper="' + p.id + '" title="' + esc(p.n) + '" aria-label="' + esc(p.n) + ' paper" style="background:' + p.bg + '"></button>').join('');
+}
+const MAXM = 720;
+const feelSel = (j, attr, label) => '<select class="feel" ' + attr + ' aria-label="' + label + '">' + JOY.map((f, k) => '<option value="' + (k + 1) + '"' + (j === k + 1 ? ' selected' : '') + ' title="' + f.t + '">' + f.f + '</option>').join('') + '</select>';
+function renderList() {
+  let t = toMin(state.start);
+  const sl = state.sleep;
+  $('list').innerHTML = '<li class="item sleeprow"><span class="clock">' + (sl.m ? clock(t - sl.m) : '--:--') + '</span>' +
+    '<span class="fixed">😴 Slept</span>' +
+    '<label class="dur"><output>' + (sl.m ? human(sl.m) : 'none') + '</output><input type="range" min="0" max="720" step="15" value="' + sl.m + '" data-f="sm" aria-label="How long you slept last night"></label>' +
+    feelSel(sl.j, 'data-f="sj"', 'How rested you felt') + '<span></span></li>' +
+    (state.items.length ? state.items.map((it, i) => {
+    const row = '<li class="item">' +
+      '<span class="clock">' + clock(t) + '</span>' +
+      '<select data-i="' + i + '" data-f="c" aria-label="What you were doing">' + CATS.filter(c => c.id !== 'sleep').map(c => '<option value="' + c.id + '"' + (c.id === it.c ? ' selected' : '') + '>' + c.e + ' ' + esc(c.n) + '</option>').join('') + '</select>' +
+      '<label class="dur"><output>' + human(it.m) + '</output><input type="range" min="15" max="' + MAXM + '" step="15" value="' + Math.min(MAXM, Math.max(15, it.m)) + '" data-i="' + i + '" data-f="m" aria-label="How long"></label>' +
+      feelSel(it.j, 'data-i="' + i + '" data-f="j"', 'How it felt') +
+      '<button type="button" class="ico" data-i="' + i + '" data-act="del" aria-label="Remove slot">✕</button>' +
+      '</li>';
+    t += it.m; return row;
+  }).join('') : '<li class="empty">No slots yet. Add the first thing you did after your day started.</li>');
+  renderMeter();
+}
+function renderMeter() {
+  const fs = full(state), st = stats(fs);
+  const pct = m => Math.min(100, m / Math.max(1440, st.total) * 100);
+  $('meterbar').innerHTML = fs.items.map(it => '<i style="width:' + pct(it.m) + '%;background:' + ['#e8e3d8', '#ffb3a3', '#ffd28a', '#c7e6a3', '#ff5436'][it.j - 1] + '"></i>').join('');
+  $('meter').classList.toggle('over', st.over > 0);
+  $('metertext').innerHTML = st.over ? '<b>' + human(st.total) + '</b> logged. That is <b>' + human(st.over) + '</b> more than a day has, so the receipt will show an overdraft.'
+    : st.total ? '<b>' + human(st.total) + '</b> of 24h logged.' + (st.left ? ' The other ' + human(st.left) + ' prints as lost to the void.' : ' Every minute accounted for.')
+    : 'Nothing logged yet. A day has 24 hours.';
+  $('sampletag').hidden = !state.sample;
+  [...$('papers').children].forEach(b => b.setAttribute('aria-pressed', String(b.dataset.paper === state.paper)));
+}
+function refreshClocks() {
+  let t = toMin(state.start);
+  const sr = $('list').querySelector('.sleeprow');
+  if (sr) { sr.querySelector('.clock').textContent = state.sleep.m ? clock(t - state.sleep.m) : '--:--'; sr.querySelector('output').textContent = state.sleep.m ? human(state.sleep.m) : 'none'; }
+  $('list').querySelectorAll('.item:not(.sleeprow)').forEach((li, i) => { const it = state.items[i]; if (!it) return; li.querySelector('.clock').textContent = clock(t); li.querySelector('output').textContent = human(it.m); t += it.m; });
+}
+let raf = 0;
+function render() {
+  renderList();
+  cancelAnimationFrame(raf);
+  raf = requestAnimationFrame(() => {
+    const st = drawTo($('rc'), Math.min(3, Math.max(2, window.devicePixelRatio || 1)), null);
+    $('rc').setAttribute('aria-label', 'Time receipt for ' + (state.name || 'a human being') + ': ' + state.items.length + ' items, joy score ' + st.score + ' out of 100, verdict: ' + st.verdict.toLowerCase());
+  });
+  save();
+}
+function save() {
+  if (shared || embed) return;
+  try { localStorage.setItem('time-receipt-v3', JSON.stringify(state)); } catch (e) {}
+  window.claude?.hot?.snapshot?.(() => state);
+}
+function syncBasics() { $('name').value = state.name; $('date').value = state.date; $('start').value = state.start; }
+function mutate(fn, keepSample) {
+  undoState = JSON.parse(JSON.stringify(state));
+  fn();
+  if (!keepSample) state.sample = false;
+  $('undo').hidden = false;
+  render();
+}
+
+function paintOnly() { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => drawTo($('rc'), Math.min(3, Math.max(2, window.devicePixelRatio || 1)), null)); save(); }
+$('addslot').addEventListener('click', () => {
+  mutate(() => { if (state.sample) state.items = []; state.items.push({c:'work', l:'', m:60, j:3}); });
+  const sels = $('list').querySelectorAll('select[data-f="c"]'); const last = sels[sels.length - 1];
+  if (last) { last.focus(); try { last.showPicker(); } catch (e) {} }
+});
+$('list').addEventListener('click', e => {
+  const b = e.target.closest('button[data-act]'); if (!b) return;
+  const i = +b.dataset.i; if (!state.items[i]) return;
+  mutate(() => { state.items.splice(i, 1); });
+});
+let dragFrom = null;
+$('list').addEventListener('input', e => {
+  const el = e.target;
+  if (el.dataset.f === 'sm') { if (!dragFrom) dragFrom = JSON.parse(JSON.stringify(state)); state.sleep.m = +el.value; state.sample = false; refreshClocks(); renderMeter(); paintOnly(); return; }
+  if (el.dataset.f !== 'm') return;
+  const it = state.items[+el.dataset.i]; if (!it) return;
+  if (!dragFrom) dragFrom = JSON.parse(JSON.stringify(state));
+  it.m = +el.value; state.sample = false;
+  refreshClocks(); renderMeter(); paintOnly();
+});
+$('list').addEventListener('change', e => {
+  const el = e.target;
+  if (el.dataset.f === 'sj') { mutate(() => { state.sleep.j = +el.value; }); return; }
+  const i = +el.dataset.i, it = state.items[i];
+  if (el.dataset.f === 'm' || el.dataset.f === 'sm') { if (dragFrom) { undoState = dragFrom; dragFrom = null; $('undo').hidden = false; } return; }
+  if (!it) return;
+  if (el.dataset.f === 'c') mutate(() => { it.c = el.value; it.l = ''; });
+  else if (el.dataset.f === 'j') mutate(() => { it.j = +el.value; });
+});
+$('name').addEventListener('input', e => { state.name = e.target.value.slice(0, 24); render(); });
+$('date').addEventListener('change', e => { if (e.target.value) { state.date = e.target.value; render(); } });
+$('start').addEventListener('change', e => { if (e.target.value) { state.start = e.target.value; render(); } });
+$('papers').addEventListener('click', e => { const b = e.target.closest('[data-paper]'); if (b) { state.paper = b.dataset.paper; render(); } });
+$('fresh').addEventListener('click', () => mutate(() => { state = blankState(state); }));
+$('sample').addEventListener('click', () => mutate(() => { const p = state.paper; state = sampleState(); state.paper = p; }, true));
+$('random').addEventListener('click', () => mutate(() => {
+  const pool = CATS.filter(c => !['sleep', 'nap', 'other'].includes(c.id));
+  const sleepM = 300 + Math.floor(Math.random() * 17) * 15;
+  state.sleep = {m:sleepM, j:sleepM >= 420 ? 4 : 2};
+  const items = []; let left = 1440 - sleepM;
+  while (left > 0) {
+    const c = pool[Math.floor(Math.random() * pool.length)];
+    let m = Math.min(left, (1 + Math.floor(Math.random() * 10)) * 15); if (left - m < 15) m = left;
+    items.push({c:c.id, l:'', m, j:Math.max(1, Math.min(5, c.j + Math.floor(Math.random() * 3) - 1))});
+    left -= m;
+  }
+  state.items = items;
+}));
+$('undo').addEventListener('click', () => { if (!undoState) return; state = undoState; undoState = null; $('undo').hidden = true; syncBasics(); render(); });
+$('mine').addEventListener('click', () => { shared = false; $('banner').hidden = true; try { history.replaceState(null, '', location.pathname); } catch (e) {} state = blankState(state); syncBasics(); render(); });
+
+/* ---------- output ---------- */
+let size = 'story';
+function exportBlob() {
+  const r = document.createElement('canvas'); drawTo(r, 3, null);
+  const cw = 1080, ch = size === 'story' ? 1920 : 1350;
+  const c = document.createElement('canvas'); c.width = cw; c.height = ch;
+  const ctx = c.getContext('2d');
+  const paper = PAPERS.find(p => p.id === state.paper) || PAPERS[0];
+  ctx.fillStyle = paper.id === 'night' ? '#3a3833' : '#ece7dc'; ctx.fillRect(0, 0, cw, ch);
+  const sc = Math.min((cw - 200) / r.width, (ch - 180) / r.height);
+  const w = r.width * sc, h = r.height * sc;
+  ctx.shadowColor = 'rgba(0,0,0,.2)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 10;
+  ctx.drawImage(r, (cw - w) / 2, (ch - h) / 2, w, h);
+  return new Promise(res => c.toBlob(res, 'image/png'));
+}
+const fileName = () => 'time-receipt-' + state.date + '-' + size + '.png';
+
+function say(msg) { $('note').textContent = msg; }
+let downloads = null;
+$('save').addEventListener('click', async () => {
+  const blob = await exportBlob(); if (!blob) return say('Could not make the image in this browser.');
+  const file = typeof File === 'function' ? new File([blob], fileName(), {type:'image/png'}) : null;
+  if (!framed && file && navigator.canShare && navigator.canShare({files:[file]})) {
+    try { await navigator.share({files:[file]}); say('Pick Instagram, then Story.'); }
+    catch (e) { if (e.name !== 'AbortError') say('Sharing did not work here, so try again or take a screenshot.'); }
+    return;
+  }
+  if (downloads) { try { await downloads.save({filename:fileName(), data:blob}); say('Saved.'); } catch (e) { say('The save was cancelled.'); } return; }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = fileName(); document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000); say('Saved to your downloads. Add it to your story from there.');
+});
+$('paperprint').addEventListener('click', () => {
+  if (framed) return say('Printing is off in this preview. It works on the blog.');
+  const c = document.createElement('canvas'); drawTo(c, 3, null);
+  $('printimg').innerHTML = ''; const img = new Image(); img.src = c.toDataURL('image/png'); img.style.width = '100%'; img.alt = 'Time receipt'; $('printimg').appendChild(img);
+  img.onload = () => window.print();
+});
+/* ---------- start ---------- */
+function start(hotData) {
+  renderChips();
+  const h = location.hash;
+  let s = null;
+  if (embed) s = sampleState();
+  else if (h.startsWith('#r=')) { s = decode(h.slice(3)); if (s) { shared = true; $('banner').hidden = false; $('bannerText').textContent = (s.name ? s.name + ' sent you their day.' : 'Someone sent you their day.') + ' This receipt came from the link itself.'; } }
+  if (!s && hotData && hotData.items) s = clean(hotData);
+  if (!s) { try { s = clean(JSON.parse(localStorage.getItem('time-receipt-v3'))); } catch (e) {} }
+  state = s || sampleState();
+  if (embed) document.documentElement.classList.add('embed');
+  syncBasics();
+  render();
+  if (embed) {
+    const post = () => { try { parent.postMessage({timeReceiptHeight: document.documentElement.scrollHeight}, '*'); } catch (e) {} };
+    new ResizeObserver(post).observe(document.body); setTimeout(post, 300);
+  }
+  if (window.claude?.use) window.claude.use('downloads').then(d => { downloads = d; if (framed && !d) { $('save').hidden = true; say('Downloads are off in this preview. They work on the blog.'); } }).catch(() => {});
+}
+const hot = window.claude?.hot;
+if (hot?.ready) hot.ready(d => start(d)); else start(hot?.data ?? null);
+}
+</script>
+</body>
+</html>
