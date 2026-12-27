@@ -1,0 +1,3574 @@
+# My old "Reading Diet" lists (Mar–Sep 2017), checked Dec 27, 2026.
+# status: ok = link works (url is the current home if it moved; old_url is what the list had)
+#         unverified = the site blocks automated checks or has a paywall; probably fine
+#         dead = gone, no copy found (hidden from the picker)
+# moods: curious, sharp (think sharper), nerdy (tech & business), light, reflective, push (need a push)
+# topic: mind, tech, business, life, science, society, work, culture, sport
+# minutes: reading time at ~230 words a minute (estimated where the page could not be read)
+# To add a read: copy any block below, give it the next id, and fill in the fields.
+reads:
+  - id: 1
+    title: "You Are Now Fully Optimized"
+    url: "https://thebolditalic.com/you-are-now-fully-optimized-716f482b17f5"
+    status: "ok"
+    minutes: 7
+    moods: [light, reflective]
+    topic: "tech"
+    format: "essay"
+    gist: "Satirical day of smart gadgets and self-optimization that ends when the tech fails"
+    list: "Sep 5, 2017"
+  - id: 2
+    title: "Hyperbolic Discounting: Why You Make Terrible Life Choices"
+    url: "https://www.nirandfar.com/2017/08/hyperbolic-discounting-why-you-make-terrible-life-choices.html"
+    status: "ok"
+    minutes: 4
+    moods: [sharp, push]
+    topic: "mind"
+    format: "article"
+    gist: "Explains hyperbolic discounting, our bias toward instant rewards, and ways to counter it"
+    list: "Sep 5, 2017"
+  - id: 3
+    title: "How YouTube perfected the feed"
+    url: "https://www.theverge.com/2017/8/30/16222850/youtube-google-brain-algorithm-video-recommendation-personalized-feed"
+    status: "unverified"
+    minutes: 9
+    moods: [nerdy]
+    topic: "tech"
+    format: "article"
+    gist: "How Google Brain deep learning reshaped YouTube recommendations and boosted watch time"
+    list: "Sep 5, 2017"
+  - id: 4
+    title: "What’s wrong with infidelity? (Esther Perel and others)"
+    url: "https://www.1843magazine.com/features/whats-wrong-with-infidelity"
+    status: "unverified"
+    minutes: 8
+    moods: [reflective]
+    topic: "life"
+    format: "essay"
+    gist: "Explores why affairs hurt and how views on infidelity are shifting, with Esther Perel"
+    list: "Sep 5, 2017"
+  - id: 5
+    title: "Decision Theories in Real Life"
+    url: "https://mindlevelup.wordpress.com/2017/05/13/decision-theories-in-real-life/"
+    status: "ok"
+    minutes: 10
+    moods: [sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "Compares alternative decision theories with causal decision theory in everyday choices"
+    list: "Sep 5, 2017"
+  - id: 6
+    title: "11 Powerful letters from history (Nixon's Apollo 11 disaster speech, FBI letter to Martin Luther King)"
+    url: "https://www.buzzfeed.com/alanwhite/11-incredibly-powerful-hand-written-letters-from-history"
+    status: "ok"
+    minutes: 16
+    moods: [reflective, curious]
+    topic: "culture"
+    format: "letter"
+    gist: "Eleven historic letters from the Letters of Note collection, each with short context"
+    list: "Sep 5, 2017"
+  - id: 7
+    title: "Disney’s Choice – How to fight Netflix"
+    url: "https://stratechery.com/2017/disneys-choice/"
+    status: "ok"
+    minutes: 7
+    moods: [nerdy]
+    topic: "business"
+    format: "essay"
+    gist: "Analysis of Disney weighing streaming differentiation against broad reach as cable declines"
+    list: "Sep 5, 2017"
+  - id: 8
+    title: "Why Family Matters – Emotional Nepotism"
+    url: "http://www.thebookoflife.org/why-family-matters/"
+    status: "dead"
+    minutes: 8
+    moods: [reflective]
+    topic: "life"
+    format: "essay"
+    gist: "Why we stay emotionally loyal to family, and what that loyalty costs us"
+    list: "Sep 5, 2017"
+  - id: 9
+    title: "Need A Happiness Boost? Spend Your Money To Buy Time, Not More Stuff"
+    url: "http://www.npr.org/sections/health-shots/2017/08/28/545839192/need-a-happiness-boost-spend-your-money-to-buy-time-not-more-stuff"
+    status: "unverified"
+    minutes: 4
+    moods: [reflective, push]
+    topic: "life"
+    format: "article"
+    gist: "Study finds paying to save time, like outsourcing chores, lifts happiness more than goods"
+    list: "Sep 5, 2017"
+  - id: 10
+    title: "How I used maths to beat the bookies"
+    url: "https://www.1843magazine.com/features/the-daily/how-i-used-maths-to-beat-the-bookies"
+    status: "unverified"
+    minutes: 8
+    moods: [curious, sharp]
+    topic: "science"
+    format: "essay"
+    gist: "First-person account of using statistical models to find value bets against bookmakers"
+    list: "Sep 5, 2017"
+  - id: 11
+    title: "Memorize That Poem!"
+    url: "https://www.nytimes.com/2017/08/26/opinion/sunday/memorize-poems-poetry-education.html"
+    status: "unverified"
+    minutes: 5
+    moods: [reflective]
+    topic: "culture"
+    format: "essay"
+    gist: "Opinion piece arguing for the lasting value of memorizing poems by heart"
+    list: "Sep 5, 2017"
+  - id: 12
+    title: "Real Languages Are Second Order"
+    url: "https://squirrelinhell.blogspot.com/2017/05/real-languages-are-second-order.html"
+    old_url: "http://squirrelinhell.blogspot.in/2017/05/real-languages-are-second-order.html"
+    status: "ok"
+    minutes: 3
+    moods: [sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "Short post arguing creators value their inner intent more than their visible output"
+    list: "Sep 5, 2017"
+  - id: 13
+    title: "How the NBA Failed Royce White"
+    url: "https://longreads.com/2017/08/31/how-the-nba-failed-royce-white/"
+    status: "ok"
+    minutes: 21
+    moods: [reflective]
+    topic: "sport"
+    format: "article"
+    gist: "Profile of ex-NBA pick Royce White, his anxiety disorder and mental health advocacy"
+    list: "Sep 5, 2017"
+  - id: 14
+    title: "Visual Sounds of the Amazon"
+    url: "http://www.fubiz.net/en/2017/09/04/visual-sounds-of-the-amazon-by-andy-thomas-2/"
+    status: "ok"
+    minutes: 2
+    moods: [light, curious]
+    topic: "culture"
+    format: "image"
+    gist: "Artist Andy Thomas turns Amazon rainforest bird recordings into digital sculptures"
+    note: "Video embedded, a must watch if you are in a diffused state"
+    list: "Sep 5, 2017"
+  - id: 15
+    title: "Fear of Escalation"
+    url: "https://seths.blog/2017/08/fear-of-escalation/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/08/fear-of-escalation.html"
+    status: "ok"
+    minutes: 1
+    moods: [nerdy]
+    topic: "business"
+    format: "essay"
+    gist: "Companies that discourage escalation fail customers; let frontline staff fix or escalate issues"
+    note: "Seth"
+    list: "Sep 5, 2017"
+    recovered: true
+  - id: 16
+    title: "When Dark Humor Stops Being Funny"
+    url: "https://nautil.us/when-dark-humor-stops-being-funny-236774"
+    old_url: "http://nautil.us/blog/when-dark-humor-stops-being-funny"
+    status: "ok"
+    minutes: 5
+    moods: [curious]
+    topic: "mind"
+    format: "article"
+    gist: "Dark humor relies on psychological distance; personal loss can make it stop being funny"
+    list: "Aug 28, 2017"
+  - id: 17
+    title: "Alexander’s Knot: A Different Way to Solve Hard Problems"
+    url: "https://medium.com/the-polymath-project/alexanders-knot-a-different-way-to-solve-hard-problems-756e9a8e9a9f"
+    status: "unverified"
+    minutes: 7
+    moods: [sharp]
+    topic: "mind"
+    format: "article"
+    gist: "Using lateral, unconventional moves to cut through problems that resist direct attack"
+    list: "Aug 28, 2017"
+  - id: 18
+    title: "I hate MVPs. So do your customers. Make it SLC instead."
+    url: "https://longform.asmartbear.com/slc/"
+    old_url: "https://blog.asmartbear.com/slc.html"
+    status: "ok"
+    minutes: 12
+    moods: [nerdy]
+    topic: "business"
+    format: "essay"
+    gist: "Argues MVPs disappoint customers; proposes Simple, Lovable, Complete products as first release"
+    list: "Aug 28, 2017"
+  - id: 19
+    title: "How to Stand Still"
+    url: "https://www.nytimes.com/2017/08/25/magazine/how-to-stand-still.html"
+    status: "unverified"
+    minutes: 2
+    moods: [light, curious]
+    topic: "culture"
+    format: "article"
+    gist: "Short magazine how-to column on holding perfectly still for long stretches"
+    note: "A living statue's account"
+    list: "Aug 28, 2017"
+  - id: 20
+    title: "Google is sharing its management tools with the world"
+    url: "https://qz.com/1058563/these-are-googles-tools-for-effective-management/"
+    status: "ok"
+    minutes: 1
+    moods: [nerdy]
+    topic: "work"
+    format: "article"
+    gist: "Google publishes its internal manager guides and tools through its re:Work site"
+    list: "Aug 28, 2017"
+  - id: 21
+    title: "Self-Signaling: How Our Actions Can Change Who We Are"
+    url: "https://medium.com/the-polymath-project/self-signaling-how-our-actions-can-change-who-we-are-d7ab9ef6bc45"
+    status: "ok"
+    minutes: 4
+    moods: [sharp, push]
+    topic: "mind"
+    format: "essay"
+    gist: "We infer our identity from our own actions, so changing behavior can change who we are"
+    list: "Aug 28, 2017"
+  - id: 22
+    title: "Criminal machine learning"
+    url: "http://callingbullshit.org/case_studies/case_study_criminal_machine_learning.html"
+    status: "ok"
+    minutes: 12
+    moods: [nerdy, sharp]
+    topic: "tech"
+    format: "article"
+    gist: "Case study debunking a paper claiming facial images can predict criminality"
+    note: "Bullshit features to criminalize people"
+    list: "Aug 28, 2017"
+  - id: 23
+    title: "The death of the internal combustion engine"
+    url: "https://www.economist.com/news/leaders/21726071-it-had-good-run-end-sight-machine-changed-world-death"
+    status: "unverified"
+    minutes: 4
+    moods: [nerdy]
+    topic: "tech"
+    format: "article"
+    gist: "Editorial on electric cars ending the long reign of the combustion engine and its ripple effects"
+    list: "Aug 28, 2017"
+  - id: 24
+    title: "A Nihilist’s Guide to Meaning"
+    url: "http://www.meltingasphalt.com/a-nihilists-guide-to-meaning/"
+    status: "ok"
+    minutes: 18
+    moods: [reflective]
+    topic: "life"
+    format: "essay"
+    gist: "Meaning as connection to other meaningful things, so even nihilists can pursue it"
+    list: "Aug 28, 2017"
+  - id: 25
+    title: "A quick beginner’s guide to drawing"
+    url: "https://medium.com/personal-growth/a-quick-beginners-guide-to-drawing-58213877715e"
+    status: "ok"
+    minutes: 2
+    moods: [light, push]
+    topic: "culture"
+    format: "article"
+    gist: "Beginner drawing exercises with circles and hatching to train hand control"
+    note: "You will need a paper and a pen"
+    list: "Aug 28, 2017"
+  - id: 26
+    title: "Naked Brands – A look into the history of branding and its current state"
+    url: "https://medium.com/adventures-in-consumer-technology/naked-brands-e97fcc7ff197"
+    status: "ok"
+    minutes: 10
+    moods: [nerdy]
+    topic: "business"
+    format: "essay"
+    gist: "How transparent, founder-led internet brands are displacing traditional mass-media branding"
+    list: "Aug 28, 2017"
+  - id: 27
+    title: "The Beginning of Uber – The first pitch deck"
+    url: "https://medium.com/@gc/the-beginning-of-uber-7fb17e544851"
+    status: "ok"
+    minutes: 2
+    moods: [nerdy, light]
+    topic: "business"
+    format: "image"
+    gist: "Uber co-founder shares the company's original 2008 pitch deck slides"
+    list: "Aug 28, 2017"
+  - id: 28
+    title: "Epistemic Laws of Motion"
+    url: "http://squirrelinhell.blogspot.in/2017/07/epistemic-laws-of-motion.html"
+    status: "dead"
+    minutes: 8
+    moods: [sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "Models belief change like physics laws: pressure, strategy shifts and resistance"
+    list: "Aug 28, 2017"
+  - id: 29
+    title: "To Catch a Counterfeiter"
+    url: "https://story.californiasunday.com/to-catch-a-counterfeiter"
+    status: "unverified"
+    minutes: 7
+    moods: [curious]
+    topic: "culture"
+    format: "article"
+    gist: "The private detectives who chase counterfeit goods back to their makers"
+    note: "Nearly all the world’s fake products come from China. America’s oldest private detective agency is on the case."
+    list: "Aug 28, 2017"
+  - id: 30
+    title: "Maybe We All Need a Little Less Balance"
+    url: "https://www.nytimes.com/2017/08/22/well/mind/maybe-we-all-need-a-little-less-balance.html"
+    status: "unverified"
+    minutes: 5
+    moods: [reflective, push]
+    topic: "work"
+    format: "article"
+    gist: "Argues that chasing perfect work-life balance can matter less than wholehearted passion"
+    list: "Aug 28, 2017"
+  - id: 31
+    title: "How and why road-pricing will happen"
+    url: "https://www.economist.com/news/international/21725765-ride-sharing-and-electric-cars-take-governments-are-seeking-new-ways-make"
+    status: "unverified"
+    minutes: 6
+    moods: [nerdy]
+    topic: "society"
+    format: "article"
+    gist: "Why governments will turn to road pricing as electric cars and ride-sharing erode fuel taxes"
+    list: "Aug 23, 2017"
+  - id: 32
+    title: "Amazon owns a whole collection of secret brands"
+    url: "https://qz.com/1039381/amazon-owns-a-whole-collection-of-secret-brands/"
+    status: "ok"
+    minutes: 5
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Amazon sells many in-house brands that do not show it owns them"
+    list: "Aug 23, 2017"
+  - id: 33
+    title: "Valuing hygiene factors"
+    url: "https://seths.blog/2017/08/valuing-hygiene-factors/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/08/valuing-hygiene-factors.html"
+    status: "ok"
+    minutes: 1
+    moods: [sharp]
+    topic: "business"
+    format: "essay"
+    gist: "Hygiene factors go unnoticed when present but are sorely missed once absent"
+    note: "Seth"
+    list: "Aug 23, 2017"
+    recovered: true
+  - id: 34
+    title: "Lying On The Ground (Distractions, Attention and Rewards)"
+    url: "https://mindlevelup.wordpress.com/2017/07/29/lying-on-the-ground/"
+    status: "ok"
+    minutes: 5
+    moods: [push]
+    topic: "work"
+    format: "essay"
+    gist: "Lying on the floor during breaks to recharge attention and notice the body"
+    list: "Aug 23, 2017"
+  - id: 35
+    title: "The Uber Dilemma"
+    url: "https://stratechery.com/2017/the-uber-dilemma/"
+    status: "ok"
+    minutes: 9
+    moods: [nerdy, sharp]
+    topic: "business"
+    format: "essay"
+    gist: "Game-theory look at Benchmark versus Uber leadership as a one-shot rather than repeated game"
+    list: "Aug 23, 2017"
+  - id: 36
+    title: "A scene I once saw (a conversation)"
+    url: "https://meteuphoric.com/2012/05/31/a-scene-i-once-saw/"
+    old_url: "https://meteuphoric.wordpress.com/2012/05/31/a-scene-i-once-saw/"
+    status: "ok"
+    minutes: 2
+    moods: [light, reflective]
+    topic: "life"
+    format: "essay"
+    gist: "Short dialogue sketch where one person admits preferring games to saving the world"
+    list: "Aug 23, 2017"
+  - id: 37
+    title: "What is Ray Kurzweil up to at Google? Writing your emails"
+    url: "https://www.wired.com/story/what-is-ray-kurzweil-up-to-at-google-writing-your-emails/"
+    status: "unverified"
+    minutes: 6
+    moods: [nerdy]
+    topic: "tech"
+    format: "article"
+    gist: "Ray Kurzweil's Google team builds language models behind automatic email reply suggestions"
+    list: "Aug 23, 2017"
+  - id: 38
+    title: "Liberal arts in the data age"
+    url: "https://hbr.org/2017/07/liberal-arts-in-the-data-age"
+    status: "unverified"
+    minutes: 7
+    moods: [nerdy]
+    topic: "tech"
+    format: "article"
+    gist: "Argues tech and data fields need people trained in the humanities"
+    list: "Aug 23, 2017"
+  - id: 39
+    title: "Why I Went to Auschwitz (A former NBA All Star)"
+    url: "https://www.theplayerstribune.com/ray-allen-why-i-went-to-auschwitz/"
+    status: "ok"
+    minutes: 7
+    moods: [reflective]
+    topic: "culture"
+    format: "essay"
+    gist: "Ray Allen on visiting Auschwitz and what the Holocaust teaches about treating others"
+    list: "Aug 23, 2017"
+    heavy: true
+  - id: 40
+    title: "Can Personality Be Changed?"
+    url: "https://www.theatlantic.com/health/archive/2016/07/can-personality-be-changed/492956/"
+    status: "unverified"
+    minutes: 11
+    moods: [curious, sharp]
+    topic: "mind"
+    format: "article"
+    gist: "What research says about whether adults can deliberately change their personality"
+    list: "Aug 23, 2017"
+  - id: 41
+    title: "How Ice Cream Helped America at War"
+    url: "https://www.theatlantic.com/health/archive/2017/08/ice-cream-military/535980/"
+    status: "unverified"
+    minutes: 7
+    moods: [light, curious]
+    topic: "culture"
+    format: "article"
+    gist: "How ice cream became a morale booster for the US military in wartime"
+    list: "Aug 23, 2017"
+  - id: 42
+    title: "Batesian Mimicry: Why Copycats are Successful"
+    url: "https://fs.blog/batesian-mimicry/"
+    old_url: "https://www.farnamstreetblog.com/2016/12/batesian-mimicry/"
+    status: "ok"
+    minutes: 7
+    moods: [sharp, curious]
+    topic: "mind"
+    format: "article"
+    gist: "How copying a successful look or signal pays off, from butterflies to business"
+    list: "Aug 23, 2017"
+  - id: 43
+    title: "Million-Dollar Subway Fixes"
+    url: "https://www.newyorker.com/magazine/2017/08/21/million-dollar-subway-fixes"
+    status: "unverified"
+    minutes: 3
+    moods: [light]
+    topic: "society"
+    format: "article"
+    gist: "Satirical list of absurd fixes for the New York subway"
+    note: "Humor"
+    list: "Aug 23, 2017"
+  - id: 44
+    title: "The Hidden Economics of Porn"
+    url: "https://www.theatlantic.com/business/archive/2016/04/pornography-industry-economics-tarrant/476580/"
+    status: "unverified"
+    minutes: 6
+    moods: [curious]
+    topic: "business"
+    format: "article"
+    gist: "Interview on how the adult film industry makes money and how piracy reshaped it"
+    note: "A gender-studies professor explains how the industry works."
+    list: "Aug 23, 2017"
+  - id: 45
+    title: "The “Mystery” Of The Bermuda Triangle Has Been Solved"
+    url: "http://www.iflscience.com/environment/the-mystery-of-the-bermuda-triangle-has-been-solved/"
+    status: "ok"
+    minutes: 3
+    moods: [light, curious]
+    topic: "science"
+    format: "article"
+    gist: "Bermuda Triangle losses match global averages, explained by heavy traffic and weather"
+    list: "Aug 23, 2017"
+  - id: 46
+    title: "It’s Time to Draw: Visual Thinking, Sketch Notes, and the Trick to Becoming Visually Literate"
+    url: "https://xplane.medium.com/it-s-time-to-draw-visual-thinking-sketch-notes-and-the-trick-to-becoming-visually-literate-5be80ac3195a"
+    old_url: "https://medium.com/@XPLANE/it-s-time-to-draw-visual-thinking-sketch-notes-and-the-trick-to-becoming-visually-literate-5be80ac3195a"
+    status: "ok"
+    minutes: 1
+    moods: [push]
+    topic: "work"
+    format: "article"
+    gist: "Short teaser for an ebook on visual thinking and sketch notes"
+    note: "Now only a teaser page"
+    list: "Aug 15, 2017"
+  - id: 47
+    title: "The Shapes Of Stories – by Kurt Vonnegut"
+    url: "https://visual.ly/community/infographic/other/kurt-vonnegut-shapes-stories-0"
+    status: "ok"
+    minutes: 2
+    moods: [light, curious]
+    topic: "culture"
+    format: "image"
+    gist: "Infographic of Vonnegut's idea that story plots follow graphable fortune curves"
+    list: "Aug 15, 2017"
+  - id: 48
+    title: "How to trade money and time"
+    url: "https://meteuphoric.com/2014/03/25/how-to-trade-money-and-time/"
+    old_url: "https://meteuphoric.wordpress.com/2014/03/25/how-to-trade-money-and-time/"
+    status: "ok"
+    minutes: 7
+    moods: [sharp, push]
+    topic: "life"
+    format: "essay"
+    gist: "Practical ways to consciously value and trade your time against money"
+    list: "Aug 15, 2017"
+  - id: 49
+    title: "Tesla Shows How Traditional Business Metrics Are Outdated"
+    url: "https://hbr.org/2017/08/tesla-shows-how-traditional-business-metrics-are-outdated"
+    status: "ok"
+    minutes: 4
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Market share misleads; measuring how widely a problem is felt reveals opportunity"
+    list: "Aug 15, 2017"
+  - id: 50
+    title: "Warren Buffett: The Three Things I Look For in a Person"
+    url: "https://fs.blog/warren-buffett-the-three-things-i-look-for-in-a-person/"
+    old_url: "https://www.farnamstreetblog.com/2013/05/warren-buffett-the-three-things-i-look-for-in-a-person/"
+    status: "ok"
+    minutes: 2
+    moods: [sharp, push]
+    topic: "work"
+    format: "article"
+    gist: "Buffett on hiring for intelligence, energy and integrity, with integrity as a choice"
+    list: "Aug 15, 2017"
+  - id: 51
+    title: "The Risk of Discovery"
+    url: "http://www.paulgraham.com/disc.html"
+    status: "ok"
+    minutes: 1
+    moods: [curious, sharp]
+    topic: "science"
+    format: "essay"
+    gist: "Biographies hide how risky famous scientists' choices really were at the time"
+    note: "Paul Graham"
+    list: "Aug 15, 2017"
+  - id: 52
+    title: "What Do We Know about Trust?"
+    url: "https://www.behavioraleconomics.com/what-do-we-know-about-trust/"
+    status: "ok"
+    minutes: 5
+    moods: [curious, sharp]
+    topic: "mind"
+    format: "article"
+    gist: "How trust is defined and measured, and what cues like faces and voices do to it"
+    list: "Aug 15, 2017"
+  - id: 53
+    title: "A Week in the Life of an Open Marriage"
+    url: "http://www.marieclaire.com/sex-love/a26480/a-week-in-the-life-of-an-open-marriage/"
+    status: "dead"
+    minutes: 7
+    moods: [reflective]
+    topic: "life"
+    format: "article"
+    gist: "A diary of one week inside an open marriage"
+    list: "Aug 15, 2017"
+  - id: 54
+    title: "The Secret Life of Pain"
+    url: "https://www.nytimes.com/2017/08/01/well/live/the-secret-life-of-pain.html"
+    status: "unverified"
+    minutes: 5
+    moods: [curious]
+    topic: "science"
+    format: "article"
+    gist: "How the brain and expectations shape the experience of pain"
+    list: "Aug 15, 2017"
+  - id: 55
+    title: "Hawala"
+    url: "https://en.wikipedia.org/wiki/Hawala"
+    status: "ok"
+    minutes: 14
+    moods: [curious]
+    topic: "business"
+    format: "wiki"
+    gist: "Encyclopedia entry on hawala, the trust-based informal money transfer system"
+    list: "Aug 15, 2017"
+  - id: 56
+    title: "Why you don’t seek friends dating site style"
+    url: "https://meteuphoric.com/2010/08/14/friend-match-fails-without-friend-lose/"
+    old_url: "https://meteuphoric.wordpress.com/2010/08/14/friend-match-fails-without-friend-lose/"
+    status: "ok"
+    minutes: 3
+    moods: [curious, sharp]
+    topic: "life"
+    format: "essay"
+    gist: "Why friendships form informally rather than via explicit matching: rejection is costly"
+    list: "Aug 15, 2017"
+  - id: 57
+    title: "Case Study: When You’re Successful, Stretched Too Thin, and Indispensable"
+    url: "https://hbr.org/2017/08/case-study-when-youre-successful-stretched-too-thin-and-indispensable"
+    status: "unverified"
+    minutes: 9
+    moods: [nerdy, push]
+    topic: "work"
+    format: "article"
+    gist: "HBR case study of a top performer overloaded with work and unable to delegate"
+    note: "Exercise"
+    list: "Aug 15, 2017"
+  - id: 58
+    title: "Repairing Anxiety using Internal and External locus of control models"
+    url: "https://www.lesswrong.com/posts/ngsMis72MmJrDQy8Q/repairing-anxiety-using-internal-and-external-locus-of"
+    old_url: "http://bearlamp.com.au/repairing-anxiety-using-internal-and-external-locus-of-control-models/"
+    status: "ok"
+    minutes: 5
+    moods: [reflective, push]
+    topic: "mind"
+    format: "essay"
+    gist: "Easing anxiety by switching between internal and external locus of control views"
+    list: "Aug 15, 2017"
+    recovered: true
+  - id: 59
+    title: "The Fundamental Limits of Machine Learning"
+    url: "https://nautil.us/the-fundamental-limits-of-machine-learning-236116"
+    old_url: "http://nautil.us/blog/-the-fundamental-limits-of-machine-learning"
+    status: "ok"
+    minutes: 6
+    moods: [curious, nerdy]
+    topic: "tech"
+    format: "article"
+    gist: "Machine learning rests on human-chosen assumptions; no learner masters every pattern"
+    list: "Aug 15, 2017"
+  - id: 60
+    title: "“But we needed the eggs”"
+    url: "https://seths.blog/2017/08/but-we-needed-the-eggs/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/08/but-we-needed-the-eggs.html"
+    status: "ok"
+    minutes: 1
+    moods: [reflective]
+    topic: "society"
+    format: "essay"
+    gist: "Behavioral addictions are real, and those who profit from them share responsibility"
+    note: "Seth"
+    list: "Aug 15, 2017"
+    recovered: true
+  - id: 61
+    title: "Polyamory 201: Cultivating Jealousy"
+    url: "https://the-orbit.net/brutereason/2017/01/29/polyamory-201-cultivating-jealousy/"
+    status: "ok"
+    minutes: 9
+    moods: [reflective]
+    topic: "life"
+    format: "essay"
+    gist: "How partners' secrecy, comparisons and new-relationship energy can stir jealousy"
+    list: "Aug 7, 2017"
+  - id: 62
+    title: "Things to Hang on Your Mental Mug Tree"
+    url: "https://www.edge.org/conversation/rory_sutherland-things-to-hang-on-your-mental-mug-tree"
+    status: "ok"
+    minutes: 19
+    moods: [sharp, curious]
+    topic: "mind"
+    format: "essay"
+    gist: "Behavioral-economics ideas on choice, signaling and advertising as handy thinking tools"
+    list: "Aug 7, 2017"
+  - id: 63
+    title: "It Takes a Theory to Beat a Theory: The Adaptive Markets Hypothesis"
+    url: "https://evonomics.com/it-takes-a-theory-to-beat-a-theory-andrew-lo/"
+    old_url: "http://evonomics.com/it-takes-a-theory-to-beat-a-theory-andrew-lo/"
+    status: "unverified"
+    minutes: 9
+    moods: [sharp, nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Andrew Lo makes the case for an evolutionary, adaptive view of financial markets"
+    list: "Aug 7, 2017"
+  - id: 64
+    title: "How to Make a Movie Out of Anything — Even a Mindless Phone Game"
+    url: "https://www.nytimes.com/2017/07/27/magazine/why-hollywood-is-trying-to-turn-everything-into-movies-even-mindless-games-like-fruit-ninja.html"
+    status: "unverified"
+    minutes: 14
+    moods: [nerdy, curious]
+    topic: "culture"
+    format: "article"
+    gist: "Why Hollywood keeps adapting thin brands like phone games into feature films"
+    list: "Aug 7, 2017"
+  - id: 65
+    title: "Usain Bolt: the fastest man who has ever lived"
+    url: "https://www.theguardian.com/sport/ng-interactive/2017/aug/02/usain-bolt-fastest-man-ever-lived"
+    status: "unverified"
+    minutes: 7
+    moods: [curious, light]
+    topic: "sport"
+    format: "interactive"
+    gist: "Visual, data-driven look at what made Usain Bolt the fastest sprinter ever"
+    note: "Through graphs"
+    list: "Aug 7, 2017"
+  - id: 66
+    title: "Please Confirm You Are Not a Robot"
+    url: "https://www.newyorker.com/humor/daily-shouts/please-confirm-you-are-not-a-robot"
+    status: "unverified"
+    minutes: 3
+    moods: [light]
+    topic: "tech"
+    format: "essay"
+    gist: "Humor piece riffing on CAPTCHA tests that ask you to prove you are human"
+    note: "Humor"
+    list: "Aug 7, 2017"
+  - id: 67
+    title: "Attrition Warfare: When Even Winners Lose"
+    url: "https://fs.blog/attrition-warfare/"
+    old_url: "https://www.farnamstreetblog.com/2017/07/attrition-warfare/"
+    status: "ok"
+    minutes: 10
+    moods: [sharp]
+    topic: "mind"
+    format: "article"
+    gist: "Attrition warfare from WWI and Vietnam to business, and how to escape it"
+    list: "Aug 7, 2017"
+  - id: 68
+    title: "Indescribable you"
+    url: "https://aeon.co/essays/are-novelists-or-psychologists-better-at-describing-people"
+    status: "ok"
+    minutes: 11
+    moods: [reflective, curious]
+    topic: "mind"
+    format: "essay"
+    gist: "Personality is fluid and context-bound; novelists and psychologists each capture part"
+    note: "Can novelists or psychologists better capture the strange multitude of realities in every human self?"
+    list: "Aug 7, 2017"
+  - id: 69
+    title: "How big is the manual for an aircraft carrier?"
+    url: "https://medium.com/the-xplane-collection/how-big-is-the-manual-for-an-aircraft-carrier-26df67a04773"
+    status: "ok"
+    minutes: 2
+    moods: [curious, nerdy]
+    topic: "work"
+    format: "essay"
+    gist: "Carrier crews learn and decide in a distributed way; the ship is its own manual"
+    list: "Aug 7, 2017"
+  - id: 70
+    title: "Quantified self – Tracking with a form"
+    url: "http://bearlamp.com.au/quantified-self-tracking-with-a-form/"
+    status: "ok"
+    minutes: 2
+    moods: [push]
+    topic: "work"
+    format: "article"
+    gist: "A simple method for tracking daily habits with a self-made survey form"
+    list: "Aug 7, 2017"
+  - id: 71
+    title: "The taxi or the cruise ship?"
+    url: "https://seths.blog/2017/08/the-taxi-or-the-cruise-ship/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/08/the-taxi-or-the-cruise-ship.html"
+    status: "ok"
+    minutes: 1
+    moods: [nerdy]
+    topic: "business"
+    format: "essay"
+    gist: "Businesses built for single rides differ from scale businesses; pick one model"
+    note: "Seth"
+    list: "Aug 7, 2017"
+    recovered: true
+  - id: 72
+    title: "The Top Of My Todo List"
+    url: "http://www.paulgraham.com/todo.html"
+    status: "ok"
+    minutes: 2
+    moods: [reflective, push]
+    topic: "life"
+    format: "essay"
+    gist: "Turning the common regrets of the dying into rules for living deliberately"
+    note: "Paul Graham"
+    list: "Aug 7, 2017"
+  - id: 73
+    title: "The Dark Art of Questioning Everything"
+    url: "https://medium.com/the-mission/the-dark-art-of-questioning-everything-3f5eef28f746"
+    status: "ok"
+    minutes: 7
+    moods: [reflective, push]
+    topic: "life"
+    format: "essay"
+    gist: "Showing up and engaging with life matters more than endlessly hunting for meaning"
+    list: "Aug 7, 2017"
+  - id: 74
+    title: "How Two Brothers Turned Seven Lines of Code Into a $9.2 Billion Startup"
+    url: "https://www.bloomberg.com/news/features/2017-08-01/how-two-brothers-turned-seven-lines-of-code-into-a-9-2-billion-startup"
+    status: "ok"
+    minutes: 10
+    moods: [nerdy, push]
+    topic: "business"
+    format: "article"
+    gist: "Profile of Stripe's Collison brothers and how their payments startup grew"
+    list: "Aug 7, 2017"
+  - id: 75
+    title: "Dear 8 year-old Teresa"
+    url: "http://www.lettersofnote.com/2010/08/dear-8-year-old-teresa.html"
+    status: "dead"
+    minutes: 7
+    moods: [reflective]
+    topic: "life"
+    format: "article"
+    gist: "A famous letter of encouragement written to an eight-year-old girl"
+    note: "Letter"
+    list: "Aug 7, 2017"
+  - id: 76
+    title: "The Evolution of Trust"
+    url: "http://ncase.me/trust/"
+    status: "ok"
+    minutes: 14
+    moods: [curious, sharp]
+    topic: "mind"
+    format: "interactive"
+    gist: "Playable game-theory guide to why and how people come to trust each other"
+    note: "Interactive"
+    list: "Jul 31, 2017"
+  - id: 77
+    title: "The Case for Cursing"
+    url: "https://www.nytimes.com/2017/07/27/smarter-living/the-case-for-cursing.html"
+    status: "unverified"
+    minutes: 4
+    moods: [light, curious]
+    topic: "life"
+    format: "article"
+    gist: "Research suggesting swearing can relieve pain, build rapport and signal honesty"
+    list: "Jul 31, 2017"
+  - id: 78
+    title: "Targeting Meritocracy"
+    url: "http://slatestarcodex.com/2017/07/24/targeting-meritocracy/"
+    status: "ok"
+    minutes: 7
+    moods: [sharp]
+    topic: "society"
+    format: "essay"
+    gist: "Defends selecting by merit and urges finding talent beyond college credentials"
+    list: "Jul 31, 2017"
+  - id: 79
+    title: "You’ve arrived"
+    url: "https://seths.blog/2017/07/youve-arrived/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/07/youve-arrived.html"
+    status: "ok"
+    minutes: 1
+    moods: [reflective, push]
+    topic: "life"
+    format: "essay"
+    gist: "There is no point of arrival; the journey itself is the point"
+    note: "Seth"
+    list: "Jul 31, 2017"
+    recovered: true
+  - id: 80
+    title: "Calibri’s Scandalous History (Origins of Fontgate)"
+    url: "http://www.newyorker.com/magazine/2017/07/31/calibris-scandalous-history"
+    status: "unverified"
+    minutes: 6
+    moods: [light, curious]
+    topic: "culture"
+    format: "article"
+    gist: "How the Calibri font became evidence in a Pakistani corruption scandal"
+    list: "Jul 31, 2017"
+  - id: 81
+    title: "Updated Empathy Map Canvas"
+    url: "https://medium.com/the-xplane-collection/updated-empathy-map-canvas-46df22df3c8a"
+    status: "ok"
+    minutes: 4
+    moods: [nerdy]
+    topic: "work"
+    format: "article"
+    gist: "Dave Gray's revised Empathy Map canvas: what changed and how to use it"
+    list: "Jul 31, 2017"
+  - id: 82
+    title: "Maps, models and canvases"
+    url: "https://medium.com/the-xplane-collection/a-few-brief-thoughts-on-maps-models-canvases-for-christina-wodtke-who-asked-about-this-on-24612af18618"
+    status: "ok"
+    minutes: 3
+    moods: [sharp]
+    topic: "work"
+    format: "essay"
+    gist: "Distinguishes models, maps and canvases as different visual thinking tools"
+    list: "Jul 31, 2017"
+  - id: 83
+    title: "Parable of the Polygons"
+    url: "http://ncase.me/polygons/"
+    status: "ok"
+    minutes: 5
+    moods: [curious, sharp]
+    topic: "society"
+    format: "interactive"
+    gist: "Playable parable showing how small biases add up to segregation, and how to undo it"
+    note: "Interactive"
+    list: "Jul 31, 2017"
+  - id: 84
+    title: "The quitting economy"
+    url: "https://aeon.co/essays/how-work-changed-to-make-us-all-passionate-quitters"
+    status: "ok"
+    minutes: 12
+    moods: [reflective, nerdy]
+    topic: "work"
+    format: "essay"
+    gist: "How treating workers as short-term assets made quitting central to modern careers"
+    note: "How work changed to make us all passionate quitters"
+    list: "Jul 31, 2017"
+  - id: 85
+    title: "A Primer on Critical Mass (Mental Models)"
+    url: "https://fs.blog/critical-mass/"
+    old_url: "https://www.farnamstreetblog.com/2017/07/critical-mass/"
+    status: "ok"
+    minutes: 18
+    moods: [sharp]
+    topic: "mind"
+    format: "article"
+    gist: "Critical mass and tipping points as a mental model across science, business and life"
+    list: "Jul 31, 2017"
+  - id: 86
+    title: "Monopoly was invented to demonstrate the evils of capitalism"
+    url: "https://aeon.co/ideas/monopoly-was-invented-to-demonstrate-the-evils-of-capitalism"
+    status: "ok"
+    minutes: 4
+    moods: [curious, light]
+    topic: "culture"
+    format: "essay"
+    gist: "Monopoly began as Elizabeth Magie's land-tax teaching game before Parker Brothers repackaged it"
+    list: "Jul 31, 2017"
+  - id: 87
+    title: "Why You Need Emoji (body language of the digital age)"
+    url: "http://nautil.us/issue/50/emergence/why-you-need-emoji"
+    status: "ok"
+    minutes: 9
+    moods: [curious]
+    topic: "culture"
+    format: "article"
+    gist: "Book excerpt arguing emoji restore nonverbal emotional cues missing from digital text"
+    list: "Jul 31, 2017"
+  - id: 88
+    title: "‘I Wish You Bad Luck.’ Chief Justice John Roberts’ speech to his son’s graduating class"
+    url: "http://time.com/4845150/chief-justice-john-roberts-commencement-speech-transcript/"
+    status: "ok"
+    minutes: 1
+    moods: [reflective, push]
+    topic: "life"
+    format: "article"
+    gist: "Chief Justice Roberts wishes graduates some bad luck, and explains why"
+    note: "The page now has a short summary, not the full speech"
+    list: "Jul 31, 2017"
+  - id: 89
+    title: "War of Wages part 1 – Apples and WalMarts"
+    url: "https://putanumonit.com/2017/07/23/war-of-wages-part-1-apples-and-walmarts/"
+    status: "ok"
+    minutes: 7
+    moods: [sharp, nerdy]
+    topic: "business"
+    format: "essay"
+    gist: "Blog post arguing Walmart cannot absorb a $15 minimum wage without raising prices"
+    note: "From Putanumonit"
+    list: "Jul 31, 2017"
+  - id: 90
+    title: "I Can’t Be Your Hero, I’m Too Busy Being Super"
+    url: "https://www.ribbonfarm.com/2017/07/25/i-cant-be-your-hero-im-too-busy-being-super/"
+    status: "ok"
+    minutes: 9
+    moods: [reflective]
+    topic: "life"
+    format: "essay"
+    gist: "Essay on how people juggle identity, roles and values through an aspirational super-self"
+    note: "A look into superheroes and their personalities, focused on Batman"
+    list: "Jul 31, 2017"
+  - id: 91
+    title: "Are Rereadings Better Readings?"
+    url: "http://www.newyorker.com/books/page-turner/are-rereadings-better-readings"
+    status: "unverified"
+    minutes: 8
+    moods: [reflective]
+    topic: "culture"
+    format: "essay"
+    gist: "Reflection on whether returning to a book gives a richer reading than the first time"
+    note: "From the reading assignment week"
+    list: "Jul 23, 2017"
+  - id: 92
+    title: "To Stay in Love, Sign on the Dotted Line"
+    url: "https://www.nytimes.com/2017/06/23/style/modern-love-to-stay-in-love-sign-on-the-dotted-line-36-questions.html"
+    status: "unverified"
+    minutes: 8
+    moods: [reflective]
+    topic: "life"
+    format: "essay"
+    gist: "Modern Love essay about a couple formalizing their relationship with a written agreement"
+    list: "Jul 17, 2017"
+  - id: 93
+    title: "A New Way to Think About Office Lighting"
+    url: "https://hbr.org/2017/06/a-new-way-to-think-about-office-lighting"
+    status: "ok"
+    minutes: 4
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Third parties own and run office LED lighting, paid for out of energy savings"
+    list: "Jul 17, 2017"
+  - id: 94
+    title: "Activation Energy: The Reason Coffee Helps you Get Going"
+    url: "https://fs.blog/activation-energy/"
+    old_url: "https://www.farnamstreetblog.com/2017/06/activation-energy/"
+    status: "ok"
+    minutes: 7
+    moods: [sharp, push]
+    topic: "mind"
+    format: "article"
+    gist: "Chemistry's activation energy used as a mental model for why starting is hardest"
+    list: "Jul 17, 2017"
+  - id: 95
+    title: "The application of the secretary problem to real life dating"
+    url: "https://www.lesswrong.com/posts/Pk5Nyd5ByXwHWXX5r/the-application-of-the-secretary-problem-to-real-life-dating"
+    old_url: "http://bearlamp.com.au/the-application-of-the-secretary-problem-to-real-life-dating/"
+    status: "ok"
+    minutes: 6
+    moods: [sharp, light]
+    topic: "life"
+    format: "essay"
+    gist: "Author tests the optimal-stopping secretary problem against real dating and finds it falls short"
+    list: "Jul 17, 2017"
+    recovered: true
+  - id: 96
+    title: "Why New York Is Just an Average City"
+    url: "http://nautil.us/issue/50/emergence/why-new-york-is-just-an-average-city"
+    status: "ok"
+    minutes: 11
+    moods: [curious, sharp]
+    topic: "science"
+    format: "article"
+    gist: "Book excerpt: rank cities by deviation from size-based scaling laws, not per-capita averages"
+    list: "Jul 17, 2017"
+  - id: 97
+    title: "A model of arguments"
+    url: "http://bearlamp.com.au/a-model-of-arguments/"
+    status: "ok"
+    minutes: 4
+    moods: [sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "Arguments fail through poor communication; treating the other side as an equal helps"
+    list: "Jul 17, 2017"
+  - id: 98
+    title: "When Incapacity is an Advantage"
+    url: "https://grognor.blogspot.com/2017/02/when-incapacity-is-advantage.html"
+    old_url: "http://grognor.blogspot.in/2017/02/when-incapacity-is-advantage.html"
+    status: "ok"
+    minutes: 2
+    moods: [sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "Short post on how status can reward not learning certain skills, despite group costs"
+    list: "Jul 17, 2017"
+  - id: 99
+    title: "The ‘Minimum Viable Apology,’ Defined"
+    url: "https://medium.com/christine/the-minimum-viable-apology-defined-f8d8cffe8996"
+    status: "ok"
+    minutes: 2
+    moods: [push]
+    topic: "life"
+    format: "article"
+    gist: "Five steps for a sincere apology that owns the mistake and rebuilds trust"
+    list: "Jul 17, 2017"
+  - id: 100
+    title: "From Ptolemy to GPS, the Brief History of Maps"
+    url: "http://www.smithsonianmag.com/innovation/brief-history-maps-180963685/"
+    status: "ok"
+    minutes: 9
+    moods: [curious]
+    topic: "culture"
+    format: "article"
+    gist: "History of mapmaking from Babylon to GPS and how maps shape how we see the world"
+    list: "Jul 17, 2017"
+  - id: 101
+    title: "The rationality paradox"
+    url: "https://seths.blog/2017/07/the-rationality-paradox/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/07/the-rationality-paradox.html"
+    status: "ok"
+    minutes: 1
+    moods: [sharp]
+    topic: "mind"
+    format: "article"
+    gist: "Most choices are habitual and social, so pure logic rarely changes minds"
+    note: "Seth"
+    list: "Jul 17, 2017"
+    recovered: true
+  - id: 102
+    title: "Black Cabs and Uber Fight for a Future"
+    url: "https://www.nytimes.com/2017/07/04/world/europe/london-uk-brexit-uber-taxi.html"
+    status: "unverified"
+    minutes: 7
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "London's black-cab drivers and Uber compete over the future of the city's taxi trade"
+    list: "Jul 17, 2017"
+  - id: 103
+    title: "The Trojan Horse: How Marketers, Retailers, and Artists Conceal Their True Intents"
+    url: "https://fs.blog/trojan-horse/"
+    old_url: "https://www.farnamstreetblog.com/2017/07/trojan-horse/"
+    status: "ok"
+    minutes: 10
+    moods: [sharp, nerdy]
+    topic: "business"
+    format: "article"
+    gist: "How hidden intentions disguised as gifts operate in marketing, retail, relationships and art"
+    list: "Jul 17, 2017"
+  - id: 104
+    title: "Content isn’t king"
+    url: "http://ben-evans.com/benedictevans/2017/7/13/content-isnt-king"
+    status: "ok"
+    minutes: 10
+    moods: [nerdy]
+    topic: "tech"
+    format: "essay"
+    gist: "For tech platforms, content matters strategically only when it locks users in"
+    note: "Tech industry"
+    list: "Jul 17, 2017"
+  - id: 105
+    title: "A man has to BE something"
+    url: "http://www.lettersofnote.com/2016/07/your-type-is-dime-dozen.html"
+    status: "dead"
+    minutes: 4
+    moods: [reflective, push]
+    topic: "life"
+    format: "letter"
+    gist: "A letter of blunt advice to a young man drifting without a purpose"
+    note: "Letter"
+    list: "Jul 17, 2017"
+  - id: 106
+    title: "The Ladder of Interventions"
+    url: "https://mindlevelup.wordpress.com/2017/06/25/the-ladder-of-interventions/"
+    status: "ok"
+    minutes: 9
+    moods: [push]
+    topic: "work"
+    format: "article"
+    gist: "Five escalating techniques for closing the gap between intending and acting"
+    list: "Jul 17, 2017"
+  - id: 107
+    title: "What’s the problem with men?"
+    url: "https://markmanson.net/whats-the-problem-with-men"
+    status: "ok"
+    minutes: 17
+    moods: [light, reflective]
+    topic: "life"
+    format: "article"
+    gist: "Satirical timeline of relations between the sexes, ending with modern gender debates"
+    note: "Rewritten since 2017 under a new title"
+    list: "Jul 4, 2017"
+    reader_pick: true
+  - id: 108
+    title: "The AI Revolution: Our Immortality or Extinction"
+    url: "https://waitbutwhy.com/2015/01/artificial-intelligence-revolution-2.html"
+    status: "ok"
+    minutes: 66
+    moods: [curious, nerdy]
+    topic: "tech"
+    format: "article"
+    gist: "Long illustrated explainer on whether superintelligent AI leads to immortality or extinction"
+    list: "Jul 4, 2017"
+    reader_pick: true
+  - id: 109
+    title: "Nike is finally going to start selling on Amazon for one simple reason"
+    url: "http://www.businessinsider.in/Nike-is-finally-going-to-start-selling-on-Amazon-for-one-simple-reason/articleshow/59375937.cms"
+    status: "ok"
+    minutes: 2
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Nike begins selling on Amazon to rein in unauthorized third-party resellers"
+    list: "Jul 4, 2017"
+    reader_pick: true
+  - id: 110
+    title: "Quantum common sense"
+    url: "https://aeon.co/essays/the-quantum-view-of-reality-might-not-be-so-weird-after-all"
+    status: "ok"
+    minutes: 17
+    moods: [curious]
+    topic: "science"
+    format: "essay"
+    gist: "Decoherence explains how everyday classical reality emerges from quantum rules"
+    list: "Jul 4, 2017"
+    reader_pick: true
+  - id: 111
+    title: "Google Makes So Much Money, It Never Had to Worry About Financial Discipline—Until Now"
+    url: "https://www.bloomberg.com/news/features/2016-12-08/google-makes-so-much-money-it-never-had-to-worry-about-financial-discipline"
+    status: "unverified"
+    minutes: 7
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Feature on Alphabet tightening spending discipline on its costly moonshot projects"
+    list: "Jul 4, 2017"
+    reader_pick: true
+  - id: 112
+    title: "10X Your Results, One Tiny Action at a Time"
+    url: "https://medium.com/the-mission/10x-your-results-one-tiny-action-at-a-time-the-power-of-incremental-progress-cda9ed3ff36e"
+    status: "dead"
+    minutes: 7
+    moods: [push]
+    topic: "work"
+    format: "article"
+    gist: "How small daily actions compound into big results"
+    list: "Jul 4, 2017"
+    reader_pick: true
+  - id: 113
+    title: "What Cookies and Meth Have in Common"
+    url: "https://www.nytimes.com/2017/06/30/opinion/sunday/what-cookies-and-meth-have-in-common.html"
+    status: "unverified"
+    minutes: 7
+    moods: [curious]
+    topic: "society"
+    format: "article"
+    gist: "Opinion piece comparing processed-food cravings to drug addiction and industry incentives"
+    list: "Jul 4, 2017"
+    reader_pick: true
+  - id: 114
+    title: "Apple could be putting together an augmented reality team"
+    url: "https://techcrunch.com/2017/03/20/apple-could-be-putting-together-an-augmented-reality-team/"
+    status: "ok"
+    minutes: 2
+    moods: [nerdy]
+    topic: "tech"
+    format: "article"
+    gist: "Report that Apple was assembling an augmented-reality team for iPhone and possible glasses"
+    list: "Jul 4, 2017"
+    reader_pick: true
+  - id: 115
+    title: "The real power of free markets: not efficiency, but innovation and dumb luck"
+    url: "https://www.spectator.co.uk/2015/08/the-real-power-of-free-markets-not-efficiency-but-innovation-and-dumb-luck/"
+    status: "ok"
+    minutes: 3
+    moods: [sharp, nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Column arguing markets win through experimentation and luck rather than efficiency"
+    list: "Jul 4, 2017"
+    reader_pick: true
+  - id: 116
+    title: "Why can’t we stop for death?"
+    url: "http://www.newstatesman.com/culture/books/2015/09/why-cant-we-stop-death"
+    status: "unverified"
+    minutes: 10
+    moods: [reflective]
+    topic: "life"
+    format: "essay"
+    gist: "John Gray on how people deny mortality through afterlives, legacies and secular faiths"
+    list: "Jul 4, 2017"
+    reader_pick: true
+  - id: 117
+    title: "How Google Could Rig the 2016 Election"
+    url: "http://www.politico.com/magazine/story/2015/08/how-google-could-rig-the-2016-election-121548_full.html"
+    status: "unverified"
+    minutes: 7
+    moods: [nerdy, curious]
+    topic: "society"
+    format: "article"
+    gist: "Psychologist argues search-ranking bias could quietly swing undecided voters in elections"
+    list: "Jul 4, 2017"
+    reader_pick: true
+  - id: 118
+    title: "How shipping giant Maersk dealt with a malware meltdown"
+    url: "https://www.wired.com/story/petya-ransomware-news-roundup/"
+    status: "unverified"
+    minutes: 7
+    moods: [nerdy]
+    topic: "tech"
+    format: "article"
+    gist: "Roundup of the 2017 Petya/NotPetya ransomware outbreak and its corporate victims like Maersk"
+    list: "Jul 4, 2017"
+    reader_pick: true
+  - id: 119
+    title: "Conglomerates Didn’t Die. They Look Like Amazon."
+    url: "https://www.nytimes.com/2017/06/19/business/dealbook/amazon-conglomerate.html"
+    status: "unverified"
+    minutes: 7
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Argues Amazon's sprawl across industries revives the conglomerate model in a new form"
+    list: "Jul 4, 2017"
+    reader_pick: true
+  - id: 120
+    title: "Dear Class of 2017…"
+    url: "https://www.gatesnotes.com/About-Bill-Gates/Dear-Class-of-2017"
+    status: "dead"
+    minutes: 4
+    moods: [reflective, push]
+    topic: "life"
+    format: "letter"
+    gist: "Bill Gates's open letter of career and life advice to 2017 graduates"
+    list: "Jul 4, 2017"
+    reader_pick: true
+  - id: 121
+    title: "The Profound Psychological Shift That Frees People From Perfectionism"
+    url: "https://journal.thriveglobal.com/heres-the-profound-psychological-shift-that-frees-people-from-perfectionism-290dc09ad73"
+    status: "dead"
+    minutes: 7
+    moods: [reflective, push]
+    topic: "life"
+    format: "article"
+    gist: "The shift in mindset that helps people let go of perfectionism"
+    list: "Jul 4, 2017"
+    reader_pick: true
+  - id: 122
+    title: "Habits vs Goals: A Look at the Benefits of a Systematic Approach to Life"
+    url: "https://fs.blog/habits-vs-goals/"
+    old_url: "https://www.farnamstreetblog.com/2017/06/habits-vs-goals/"
+    status: "ok"
+    minutes: 6
+    moods: [push]
+    topic: "work"
+    format: "article"
+    gist: "Habits outperform goals because they run automatically and compound over time"
+    list: "Jun 26, 2017"
+  - id: 123
+    title: "“What about endogeneity?”"
+    url: "https://seths.blog/2017/05/what-about-endogeneity/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/05/what-about-endogeneity.html"
+    status: "ok"
+    minutes: 1
+    moods: [sharp]
+    topic: "mind"
+    format: "article"
+    gist: "Short reminder to question causal claims and not confuse correlation with causation"
+    note: "Seth"
+    list: "Jun 26, 2017"
+    recovered: true
+  - id: 124
+    title: "How totalism works"
+    url: "https://aeon.co/essays/how-cult-leaders-brainwash-followers-for-total-control"
+    status: "ok"
+    minutes: 17
+    moods: [reflective, curious]
+    topic: "society"
+    format: "essay"
+    gist: "A former cult member explains how isolation, fear and dependence enable total control"
+    note: "The brainwashing methods of isolation, engulfment and fear can lead anyone to a cult. A former member explains."
+    list: "Jun 26, 2017"
+    heavy: true
+  - id: 125
+    title: "Cognitive dissonance helps old dogs with their new tricks"
+    url: "https://aeon.co/ideas/cognitive-dissonance-helps-old-dogs-with-their-new-tricks"
+    status: "ok"
+    minutes: 5
+    moods: [sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "How wrestling with conflicting beliefs helps adults update their views and learn"
+    list: "Jun 26, 2017"
+  - id: 126
+    title: "Exposure Therapy and the Fine Art of Scaring Yourself On Purpose"
+    url: "http://www.esquire.com/lifestyle/a53820/how-to-cure-fear-of-heights/"
+    status: "unverified"
+    minutes: 8
+    moods: [push, curious]
+    topic: "life"
+    format: "article"
+    gist: "A writer tries exposure therapy to face a fear of heights"
+    list: "Jun 26, 2017"
+  - id: 127
+    title: "Life is Short"
+    url: "http://paulgraham.com/vb.html"
+    status: "ok"
+    minutes: 7
+    moods: [reflective]
+    topic: "life"
+    format: "essay"
+    gist: "Life is short, so cut the trivial and prioritise what truly matters"
+    note: "Paul Graham"
+    list: "Jun 26, 2017"
+  - id: 128
+    title: "The future is emotional"
+    url: "https://aeon.co/essays/the-key-to-jobs-in-the-future-is-not-college-but-compassion"
+    status: "ok"
+    minutes: 12
+    moods: [reflective, nerdy]
+    topic: "work"
+    format: "essay"
+    gist: "Emotional and caring work will matter most in future jobs but is undervalued"
+    note: "Human jobs in the future will be the ones that require emotional labour"
+    list: "Jun 26, 2017"
+  - id: 129
+    title: "Amazon’s New Customer (Whole Foods)"
+    url: "https://stratechery.com/2017/amazons-new-customer/"
+    status: "ok"
+    minutes: 7
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Amazon bought Whole Foods as an anchor customer for its logistics ambitions"
+    list: "Jun 26, 2017"
+  - id: 130
+    title: "Mental Models Diagram: A comic explanation"
+    url: "https://www.smashingmagazine.com/2012/04/mental-model-diagrams-cartoon/"
+    old_url: "https://www.smashingmagazine.com/wp-content/uploads/2012/04/mental_models_v61.jpg"
+    status: "ok"
+    minutes: 2
+    moods: [light, nerdy]
+    topic: "tech"
+    format: "comic"
+    gist: "Cartoon explainer of mental model diagrams for understanding what users are trying to do"
+    note: "Comic"
+    list: "Jun 26, 2017"
+    recovered: true
+  - id: 131
+    title: "Learning is the Opposite of Healing"
+    url: "https://www.ribbonfarm.com/2015/08/25/learning-is-the-opposite-of-healing/"
+    status: "ok"
+    minutes: 2
+    moods: [reflective, sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "Short piece framing learning as the opposite of healing, with a 2x2 of learning types"
+    note: "Understanding the ‘don’t know what to do’ vs ‘don’t know what you want’ axes"
+    list: "Jun 26, 2017"
+  - id: 132
+    title: "The Unusual Language That Linguists Thought Couldn’t Exist"
+    url: "https://nautil.us/the-unusual-language-that-linguists-thought-couldnt-exist-235098"
+    old_url: "http://nautil.us/blog/-the-unusual-language-that-linguists-thought-couldnt-exist"
+    status: "ok"
+    minutes: 5
+    moods: [curious]
+    topic: "science"
+    format: "article"
+    gist: "A young Bedouin sign language challenges assumptions about how all languages are built"
+    list: "Jun 26, 2017"
+  - id: 133
+    title: "I see no beauty in lopsided true love"
+    url: "http://www.lettersofnote.com/2015/10/i-see-no-beauty-in-lopsided-true-love.html"
+    status: "dead"
+    minutes: 4
+    moods: [reflective]
+    topic: "life"
+    format: "letter"
+    gist: "A letter on why love that is not returned equally is not worth having"
+    note: "Letter"
+    list: "Jun 26, 2017"
+  - id: 134
+    title: "How Google’s CEO Creates Brain-Friendly Presentations"
+    url: "https://inc-asean.com/innovate/googles-ceo-creates-brain-friendly-presentations/"
+    status: "ok"
+    minutes: 3
+    moods: [push, nerdy]
+    topic: "work"
+    format: "article"
+    gist: "Google's CEO favours sparse, image-led slides, which research suggests audiences remember better"
+    list: "Jun 26, 2017"
+  - id: 135
+    title: "33 Graphs That Reveal Painfully True Facts About Everyday Life"
+    url: "https://www.demilked.com/truth-facts-funny-graphs-wumo/"
+    status: "dead"
+    minutes: 3
+    moods: [light]
+    topic: "culture"
+    format: "image"
+    gist: "Comic graphs about small, painfully true facts of everyday life"
+    note: "Comic graphs"
+    list: "Jun 26, 2017"
+  - id: 136
+    title: "What We Have Become As Humans Today (16 paintings)"
+    url: "http://www.filtercopy.com/posts/these-16-paintings-will-open-your-eyes-to-what-we-ve-become-as-humans-today"
+    status: "dead"
+    minutes: 3
+    moods: [light, reflective]
+    topic: "culture"
+    format: "image"
+    gist: "Satirical paintings about what modern habits have done to us"
+    note: "Eye-opening"
+    list: "Jun 26, 2017"
+  - id: 137
+    title: "How to Design a City for Women"
+    url: "https://www.bloomberg.com/news/articles/2013-09-16/how-to-design-a-city-for-women"
+    old_url: "https://www.citylab.com/transportation/2013/09/how-design-city-women/6739/"
+    status: "ok"
+    minutes: 7
+    moods: [curious]
+    topic: "society"
+    format: "article"
+    gist: "How Vienna planned streets, housing and parks around women’s everyday needs"
+    note: "A fascinating experiment in “gender mainstreaming”"
+    list: "Jun 26, 2017"
+  - id: 138
+    title: "The Secret to Making Your Weekends Feel Longer"
+    url: "http://lifehacker.com/the-secret-to-making-your-weekends-feel-longer-1795585378"
+    status: "unverified"
+    minutes: 3
+    moods: [push, light]
+    topic: "life"
+    format: "article"
+    gist: "Tips for making weekends feel longer by breaking routine and planning new experiences"
+    list: "Jun 19, 2017"
+  - id: 139
+    title: "The Willow-Bark Fallacy"
+    url: "http://bigthink.com/insights-of-genius/the-willow-bark-fallacy-and-a-challenge-to-readers"
+    status: "ok"
+    minutes: 3
+    moods: [sharp, curious]
+    topic: "mind"
+    format: "article"
+    gist: "A history-of-medicine story used to name a thinking error, with a reader challenge"
+    note: "And a challenge to readers"
+    list: "Jun 19, 2017"
+  - id: 140
+    title: "Dichotomies – How to use different kinds of thinking"
+    url: "https://mindlevelup.wordpress.com/2017/06/09/dichotomies/"
+    status: "ok"
+    minutes: 7
+    moods: [sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "Six paired modes of thinking and attention, and when each one is useful"
+    list: "Jun 19, 2017"
+  - id: 141
+    title: "A Digital Collaborator: The Future of Search"
+    url: "http://www.sammcnerney.com/2016/06/14/a-digital-collaborator-the-future-of-search/"
+    status: "dead"
+    minutes: 8
+    moods: [nerdy]
+    topic: "tech"
+    format: "essay"
+    gist: "How search engines could become thinking partners rather than lookup tools"
+    list: "Jun 19, 2017"
+  - id: 142
+    title: "How to Prepare the Next Generation for Jobs in the AI Economy"
+    url: "https://hbr.org/2017/06/how-to-prepare-the-next-generation-for-jobs-in-the-ai-economy"
+    status: "unverified"
+    minutes: 6
+    moods: [nerdy]
+    topic: "tech"
+    format: "article"
+    gist: "How schools and training should change to prepare young people for AI-era work"
+    list: "Jun 19, 2017"
+  - id: 143
+    title: "Leverage: Gaining Disproportionate Strength"
+    url: "https://fs.blog/leverage/"
+    old_url: "https://www.farnamstreetblog.com/2017/06/leverage/"
+    status: "ok"
+    minutes: 9
+    moods: [sharp]
+    topic: "mind"
+    format: "article"
+    gist: "Leverage explained through physics, history, negotiation and business as a mental model"
+    list: "Jun 19, 2017"
+  - id: 144
+    title: "Regarding your dam complaint"
+    url: "https://news.lettersofnote.com/p/there-is-no-dam-way-you-could-ever"
+    old_url: "http://www.lettersofnote.com/2012/07/regarding-your-dam-complaint.html"
+    status: "ok"
+    minutes: 4
+    moods: [light]
+    topic: "culture"
+    format: "letter"
+    gist: "A Michigan man's witty 1998 reply to a state order to remove beaver dams"
+    note: "Letter"
+    list: "Jun 19, 2017"
+    recovered: true
+  - id: 145
+    title: "The Seduction of Pessimism"
+    url: "https://collabfund.com/blog/the-seduction-of-pessimism/"
+    old_url: "http://www.collaborativefund.com/blog/the-seduction-of-pessimism/"
+    status: "ok"
+    minutes: 4
+    moods: [sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "Why pessimism sounds smarter than optimism, and why it usually misjudges the future"
+    list: "Jun 19, 2017"
+  - id: 146
+    title: "Make two lists"
+    url: "https://seths.blog/2017/06/make-two-lists/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/06/make-two-lists.html"
+    status: "ok"
+    minutes: 1
+    moods: [push]
+    topic: "life"
+    format: "article"
+    gist: "List your setbacks and your advantages, then look at the advantages every day"
+    note: "Seth"
+    list: "Jun 19, 2017"
+    recovered: true
+  - id: 147
+    title: "Here’s How The Sensors in Autonomous Cars Work"
+    url: "http://www.thedrive.com/tech/8657/heres-how-the-sensors-in-autonomous-cars-work"
+    status: "ok"
+    minutes: 2
+    moods: [curious, nerdy]
+    topic: "tech"
+    format: "image"
+    gist: "Short intro to an infographic on what each self-driving car sensor does"
+    list: "Jun 19, 2017"
+  - id: 148
+    title: "What 99% looks like"
+    url: "https://seths.blog/2017/06/what-99-looks-like/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/06/what-99-looks-like.html"
+    status: "ok"
+    minutes: 1
+    moods: [push]
+    topic: "work"
+    format: "article"
+    gist: "A few negative votes grab attention even at 99% approval; keep making things"
+    note: "Seth"
+    list: "Jun 19, 2017"
+    recovered: true
+  - id: 149
+    title: "How do you draw a circle? 100,000 drawings show how culture shapes our instincts"
+    url: "https://qz.com/994486/the-way-you-draw-circles-says-a-lot-about-you/"
+    status: "ok"
+    minutes: 9
+    moods: [curious, light]
+    topic: "culture"
+    format: "article"
+    gist: "Data from 100,000 doodles shows writing systems shape which way people draw circles"
+    list: "Jun 19, 2017"
+  - id: 150
+    title: "Polar bears need to be fat, and they can’t be without sea ice"
+    url: "https://aeon.co/ideas/polar-bears-need-to-be-fat-and-they-cant-be-without-sea-ice"
+    status: "ok"
+    minutes: 5
+    moods: [curious]
+    topic: "science"
+    format: "essay"
+    gist: "Polar bears need sea ice to hunt fatty seals; land food cannot sustain them"
+    list: "Jun 19, 2017"
+  - id: 151
+    title: "How big a hole do I need to dig before people suffocate? (What If?)"
+    url: "https://what-if.xkcd.com/153/"
+    status: "ok"
+    minutes: 4
+    moods: [light, curious]
+    topic: "science"
+    format: "comic"
+    gist: "Illustrated estimate of how big a hole would have to be to hide the atmosphere"
+    note: "xkcd"
+    list: "Jun 19, 2017"
+  - id: 152
+    title: "Just Asking"
+    url: "https://www.theatlantic.com/magazine/archive/2007/11/just-asking/306288/"
+    status: "unverified"
+    minutes: 7
+    moods: [reflective]
+    topic: "culture"
+    format: "article"
+    gist: "David Foster Wallace asks whether we should accept more risk to keep our freedoms"
+    note: "David Foster Wallace"
+    list: "Jun 19, 2017"
+  - id: 153
+    title: "Trickle-down workaholism in startups"
+    url: "https://signalvnoise.com/svn3/trickle-down-workaholism-in-startups/"
+    old_url: "https://m.signalvnoise.com/trickle-down-workaholism-in-startups-a90ceac76426"
+    status: "ok"
+    minutes: 5
+    moods: [reflective, nerdy]
+    topic: "work"
+    format: "essay"
+    gist: "Startup overwork flows down from investor pressure; calm, sustainable work is still possible"
+    list: "Jun 12, 2017"
+  - id: 154
+    title: "Do Something Syndrome: Why We Feel Compelled to Act"
+    url: "https://fs.blog/do-something-syndrome/"
+    old_url: "https://www.farnamstreetblog.com/2015/06/do-something-syndrome/"
+    status: "ok"
+    minutes: 4
+    moods: [sharp]
+    topic: "mind"
+    format: "article"
+    gist: "Why we mistake motion for progress and act just to feel in control"
+    note: "Supporting read"
+    list: "Jun 12, 2017"
+  - id: 155
+    title: "Expiring vs. Long-Term Knowledge"
+    url: "https://collabfund.com/blog/expiring-vs-lt-knowledge/"
+    old_url: "http://www.collaborativefund.com/blog/expiring-vs-lt-knowledge/"
+    status: "ok"
+    minutes: 4
+    moods: [sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "Short-lived news versus lasting insight, and why durable knowledge compounds"
+    note: "Two kinds of knowledge in the age of information"
+    list: "Jun 12, 2017"
+  - id: 156
+    title: "The Impossible Mathematics of the Real World"
+    url: "https://nautil.us/the-impossible-mathematics-of-the-real-world-236638"
+    old_url: "http://nautil.us/issue/49/the-absurd/the-impossible-mathematics-of-the-real-world"
+    status: "ok"
+    minutes: 7
+    moods: [curious]
+    topic: "science"
+    format: "article"
+    gist: "Near-miss maths: shapes and numbers that almost work, from polyhedra to piano tuning"
+    list: "Jun 12, 2017"
+  - id: 157
+    title: "What Doesn’t Seem Like Work?"
+    url: "http://www.paulgraham.com/work.html"
+    status: "ok"
+    minutes: 3
+    moods: [reflective, push]
+    topic: "work"
+    format: "essay"
+    gist: "What feels like play to you but work to others may reveal your calling"
+    note: "Paul Graham"
+    list: "Jun 12, 2017"
+  - id: 158
+    title: "Conspicuous consumption is over. It’s all about intangibles now"
+    url: "https://aeon.co/ideas/conspicuous-consumption-is-over-its-all-about-intangibles-now"
+    status: "ok"
+    minutes: 5
+    moods: [curious]
+    topic: "society"
+    format: "essay"
+    gist: "Status signalling has shifted from flashy goods to education, health and culture"
+    list: "Jun 12, 2017"
+  - id: 159
+    title: "Living in dissatisfaction"
+    url: "https://seths.blog/2017/06/living-in-dissatisfaction/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/06/living-in-dissatisfaction.html"
+    status: "ok"
+    minutes: 1
+    moods: [reflective, push]
+    topic: "work"
+    format: "article"
+    gist: "Creators always see flaws; that dissatisfaction drives improvement but must be lived with"
+    note: "Seth"
+    list: "Jun 12, 2017"
+    recovered: true
+  - id: 160
+    title: "A Brief Rant on the Future of Interaction Design"
+    url: "https://worrydream.com/ABriefRantOnTheFutureOfInteractionDesign/"
+    old_url: "http://worrydream.com/#!/ABriefRantOnTheFutureOfInteractionDesign"
+    status: "ok"
+    minutes: 9
+    moods: [curious, nerdy]
+    topic: "tech"
+    format: "essay"
+    gist: "Bret Victor argues future interfaces should use our hands, not just glass touchscreens"
+    list: "Jun 12, 2017"
+  - id: 161
+    title: "“This is Water” – David Foster Wallace’s commencement speech"
+    url: "http://akbar.marlboro.edu/~jsheehy/kenyon.pdf"
+    status: "dead"
+    minutes: 19
+    moods: [reflective]
+    topic: "life"
+    format: "pdf"
+    gist: "David Foster Wallace on attention, awareness and choosing what to think about"
+    note: "Transcript"
+    list: "Jun 12, 2017"
+  - id: 162
+    title: "Here’s Why Your Shorts Aren’t Cheaper Than Your Pants"
+    url: "http://www.esquire.com/style/mens-fashion/a55524/mens-shorts-pants-prices/"
+    status: "unverified"
+    minutes: 4
+    moods: [light, curious]
+    topic: "business"
+    format: "article"
+    gist: "Why shorts cost about as much as trousers despite using less fabric"
+    list: "Jun 12, 2017"
+  - id: 163
+    title: "Entropy: Why Life Always Seems to Get More Complicated"
+    url: "http://jamesclear.com/entropy"
+    status: "ok"
+    minutes: 9
+    moods: [sharp, push]
+    topic: "mind"
+    format: "article"
+    gist: "Entropy pushes life toward disorder, so keeping order takes steady deliberate effort"
+    list: "Jun 12, 2017"
+  - id: 164
+    title: "Wanting Monogamy as 1,946 Men Await My Swipe"
+    url: "https://www.nytimes.com/2017/05/26/style/modern-love-wanting-monogamy-as-1946-men-await-your-swipe.html"
+    status: "unverified"
+    minutes: 7
+    moods: [reflective]
+    topic: "life"
+    format: "essay"
+    gist: "A Modern Love essay on seeking one committed partner amid endless dating-app options"
+    list: "Jun 12, 2017"
+  - id: 165
+    title: "The days and nights of Elon Musk"
+    url: "https://qz.com/1000370/the-days-and-nights-of-elon-musk-how-he-spends-his-time-at-work-and-play/"
+    status: "ok"
+    minutes: 5
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "How Elon Musk divides his time across companies, sleep, family and leisure"
+    list: "Jun 12, 2017"
+  - id: 166
+    title: "Inside “Steel Pulse”, The Project That Became Elon Musk’s Solar Roof"
+    url: "https://www.fastcompany.com/40422084/inside-steel-pulse-the-mysterious-project-that-became-elon-musks-solar-roof"
+    status: "ok"
+    minutes: 8
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "The murky origin story of Tesla’s Solar Roof and its rejected metal prototype"
+    list: "Jun 12, 2017"
+  - id: 167
+    title: "The only three ways to be more productive"
+    url: "https://taylorpearson.me/3productivity/"
+    status: "dead"
+    minutes: 7
+    moods: [push]
+    topic: "work"
+    format: "article"
+    gist: "Taylor Pearson on why courage, not hacks, is the real lever for productivity"
+    note: "Courage is the key"
+    list: "Jun 12, 2017"
+  - id: 168
+    title: "When the World Is Led by a Child"
+    url: "https://www.nytimes.com/2017/05/15/opinion/trump-classified-data.html"
+    status: "unverified"
+    minutes: 4
+    moods: [reflective]
+    topic: "society"
+    format: "article"
+    gist: "Opinion column on Trump sharing classified intelligence and his childlike impulsiveness"
+    list: "Jun 12, 2017"
+  - id: 169
+    title: "The president is not a child. He’s something worse."
+    url: "https://www.washingtonpost.com/blogs/compost/wp/2017/05/17/the-president-is-not-a-child-hes-something-worse/"
+    status: "ok"
+    minutes: 4
+    moods: [light]
+    topic: "society"
+    format: "article"
+    gist: "Satirical column arguing calling Trump childish is unfair to children; his ignorance is worse"
+    note: "Follow-up read"
+    list: "Jun 12, 2017"
+  - id: 170
+    title: "The Stinky Cow Principle: How to Tell Stories that Make People Trust You"
+    url: "https://themission.co/the-stinky-cow-principle-how-to-tell-stories-that-make-people-trust-you-c40cdbb1ca4c"
+    status: "dead"
+    minutes: 7
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Why stories that admit a flaw make people trust you more"
+    list: "May 28, 2017"
+  - id: 171
+    title: "You should’ve asked"
+    url: "https://english.emmaclit.com/2017/05/20/you-shouldve-asked/"
+    status: "ok"
+    minutes: 2
+    moods: [light, reflective]
+    topic: "life"
+    format: "comic"
+    gist: "Comic about the unequal mental load of household management in couples"
+    note: "Comic"
+    list: "May 28, 2017"
+  - id: 172
+    title: "The Munger Operating System: How to Live a Life That Really Works"
+    url: "https://fs.blog/munger-operating-system/"
+    old_url: "https://www.farnamstreetblog.com/2016/04/munger-operating-system/"
+    status: "ok"
+    minutes: 9
+    moods: [sharp, reflective]
+    topic: "life"
+    format: "article"
+    gist: "Charlie Munger's 2007 commencement speech distilled into principles for a reliable, learning-focused life"
+    list: "May 28, 2017"
+  - id: 173
+    title: "Three ways to add value"
+    url: "https://seths.blog/2017/05/three-ways-to-add-value/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/05/three-ways-to-add-value.html"
+    status: "ok"
+    minutes: 1
+    moods: [sharp, nerdy]
+    topic: "work"
+    format: "article"
+    gist: "Short post ranking tasks, decisions and initiation as sources of value; initiation matters most"
+    note: "Seth"
+    list: "May 28, 2017"
+  - id: 174
+    title: "Who owns the space between reclining airline seats?"
+    url: "http://www.economist.com/blogs/gulliver/2017/05/recline-and-fall"
+    status: "unverified"
+    minutes: 4
+    moods: [light, curious]
+    topic: "society"
+    format: "article"
+    gist: "Economist travel blog on who has the right to the space a reclining airline seat takes"
+    list: "May 28, 2017"
+  - id: 175
+    title: "Why Germany Still Has So Many Middle-Class Manufacturing Jobs"
+    url: "https://hbr.org/2017/05/why-germany-still-has-so-many-middle-class-manufacturing-jobs"
+    status: "unverified"
+    minutes: 7
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "How Germany's training, unions and firm structure preserved middle-class manufacturing employment"
+    list: "May 28, 2017"
+  - id: 176
+    title: "Galilean Relativity and the Invasion of Scotland"
+    url: "https://fs.blog/galilean-relativity/"
+    old_url: "https://www.farnamstreetblog.com/2017/05/galilean-relativity-invasion-scotland/"
+    status: "ok"
+    minutes: 5
+    moods: [sharp]
+    topic: "mind"
+    format: "article"
+    gist: "Galileo's ship analogy and England's failed invasions of Scotland as lessons in perspective-taking"
+    note: "Mental model"
+    list: "May 28, 2017"
+  - id: 177
+    title: "Not even wrong – ways to dismiss technology"
+    url: "http://ben-evans.com/benedictevans/2017/5/24/not-even-wrong-ways-to-dismiss-technology"
+    status: "ok"
+    minutes: 10
+    moods: [sharp, nerdy]
+    topic: "tech"
+    format: "essay"
+    gist: "Calling new tech a toy is unfalsifiable; judge roadmaps and underlying capabilities instead"
+    list: "May 28, 2017"
+  - id: 178
+    title: "Every ounce of my energy"
+    url: "http://www.lettersofnote.com/2016/02/every-ounce-of-my-energy.html"
+    status: "dead"
+    minutes: 4
+    moods: [reflective, push]
+    topic: "life"
+    format: "letter"
+    gist: "A letter about giving everything you have to work you believe in"
+    note: "Letter"
+    list: "May 28, 2017"
+  - id: 179
+    title: "Why We Lie: The Science Behind Our Deceptive Ways"
+    url: "http://www.nationalgeographic.com/magazine/2017/06/lying-hoax-false-fibs-science/"
+    status: "ok"
+    minutes: 18
+    moods: [curious]
+    topic: "mind"
+    format: "article"
+    gist: "Magazine feature on why people lie, how lying develops, and why we believe lies"
+    list: "May 28, 2017"
+  - id: 180
+    title: "How Do You Count Without Numbers?"
+    url: "http://www.sapiens.org/language/anumeric-people/"
+    status: "ok"
+    minutes: 5
+    moods: [curious]
+    topic: "science"
+    format: "essay"
+    gist: "Cultures without number words suggest numbers are a human invention that shapes thinking"
+    list: "May 28, 2017"
+  - id: 181
+    title: "Would a toaster still work in a freezer? (What If?)"
+    url: "https://what-if.xkcd.com/155/"
+    status: "ok"
+    minutes: 5
+    moods: [light]
+    topic: "science"
+    format: "comic"
+    gist: "Illustrated physics answer on whether a running toaster could out-heat a freezer"
+    note: "xkcd"
+    list: "May 28, 2017"
+  - id: 182
+    title: "Leaders and Followers, Planners and Doers"
+    url: "https://fs.blog/leaders-and-followers/"
+    old_url: "https://www.farnamstreetblog.com/2016/12/leaders-and-followers/"
+    status: "ok"
+    minutes: 4
+    moods: [push]
+    topic: "work"
+    format: "article"
+    gist: "Marshall Goldsmith's idea that we plan well but follow through poorly, so manage your doer-self"
+    list: "May 28, 2017"
+  - id: 183
+    title: "What If Companies Managed People as Carefully as They Manage Money?"
+    url: "https://hbr.org/2017/05/what-if-companies-managed-people-as-carefully-as-they-manage-money"
+    status: "unverified"
+    minutes: 6
+    moods: [nerdy]
+    topic: "work"
+    format: "article"
+    gist: "Argues firms should allocate and track talent with the rigor they apply to capital"
+    list: "May 28, 2017"
+  - id: 184
+    title: "Walk: A Message To The Class Of 2017"
+    url: "http://theconcourse.deadspin.com/walk-a-message-to-the-class-of-2017-1795137963"
+    status: "dead"
+    minutes: 8
+    moods: [reflective, push]
+    topic: "life"
+    format: "essay"
+    gist: "A commencement message to the class of 2017 about walking your own road"
+    list: "May 28, 2017"
+  - id: 185
+    title: "Talking to Yourself (Out Loud) Can Help You Learn"
+    url: "https://hbr.org/2017/05/talking-to-yourself-out-loud-can-help-you-learn"
+    status: "unverified"
+    minutes: 4
+    moods: [push, curious]
+    topic: "mind"
+    format: "article"
+    gist: "Research suggesting that explaining things aloud to yourself improves learning and retention"
+    list: "May 22, 2017"
+  - id: 186
+    title: "Why Amazon is eating the world"
+    url: "https://techcrunch.com/2017/05/14/why-amazon-is-eating-the-world/"
+    status: "ok"
+    minutes: 14
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Amazon's service-oriented internal structure makes its retail dominance very hard to challenge"
+    list: "May 22, 2017"
+  - id: 187
+    title: "Johari Window"
+    url: "https://en.wikipedia.org/wiki/Johari_window"
+    status: "ok"
+    minutes: 2
+    moods: [sharp]
+    topic: "mind"
+    format: "wiki"
+    gist: "Four-quadrant model of self-awareness: what you and others know or don't know about you"
+    list: "May 22, 2017"
+  - id: 188
+    title: "An Atheist’s Defense of Rituals: Ceremonies as Traffic Lights"
+    url: "https://measureofdoubt.com/2014/05/29/an-atheists-defense-of-rituals-ceremonies-as-traffic-lights/"
+    status: "unverified"
+    minutes: 5
+    moods: [reflective]
+    topic: "life"
+    format: "essay"
+    gist: "Secular case for rituals as coordinating signals that tell people how to feel and act"
+    list: "May 22, 2017"
+  - id: 189
+    title: "The next generation of jobs won’t be made up of professions"
+    url: "http://www.bbc.com/capital/story/20170424-the-next-generation-of-jobs-wont-be-made-up-of-professions"
+    status: "unverified"
+    minutes: 6
+    moods: [nerdy]
+    topic: "work"
+    format: "article"
+    gist: "Future work may be organised around tasks and skills rather than fixed professions"
+    list: "May 22, 2017"
+  - id: 190
+    title: "Overcoming Procrastination by Avoiding ‘Have To’s"
+    url: "https://litemind.com/overcoming-procrastination-have-to/"
+    status: "ok"
+    minutes: 4
+    moods: [push]
+    topic: "work"
+    format: "article"
+    gist: "Reframing obligations from having to to choosing to as a way to beat procrastination"
+    list: "May 22, 2017"
+  - id: 191
+    title: "Avoiding the good/great chasm"
+    url: "https://seths.blog/2017/04/avoiding-the-goodgreat-chasm/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/04/avoiding-the-goodgreat-chasm.html"
+    status: "ok"
+    minutes: 1
+    moods: [push]
+    topic: "work"
+    format: "article"
+    gist: "Moderate effort gets you to good; reaching great takes a rare, disproportionate leap"
+    note: "Seth"
+    list: "May 22, 2017"
+  - id: 192
+    title: "Rules of ascent"
+    url: "https://aeon.co/essays/why-do-mountaineers-choose-the-hardest-routes-to-the-top"
+    status: "ok"
+    minutes: 15
+    moods: [reflective, curious]
+    topic: "sport"
+    format: "essay"
+    gist: "Why climbers adopt self-imposed rules that make ascents harder, and what that says about value"
+    list: "May 22, 2017"
+  - id: 193
+    title: "Platonically irrational"
+    url: "https://aeon.co/essays/what-plato-knew-about-behavioural-economics-a-lot"
+    status: "ok"
+    minutes: 11
+    moods: [sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "Plato foresaw biases studied by behavioural economics and proposed moral remedies for them"
+    list: "May 22, 2017"
+  - id: 194
+    title: "Is it possible to build a jetpack using downward firing machine guns? (What If?)"
+    url: "https://what-if.xkcd.com/21/"
+    status: "ok"
+    minutes: 5
+    moods: [light]
+    topic: "science"
+    format: "comic"
+    gist: "Illustrated physics answer on lifting a person with downward-firing machine guns"
+    note: "xkcd"
+    list: "May 22, 2017"
+  - id: 195
+    title: "Self-fulfilling values of time"
+    url: "https://meteuphoric.com/2017/03/18/self-fulfilling-values-of-time/"
+    old_url: "https://meteuphoric.wordpress.com/2017/03/18/self-fulfilling-values-of-time/"
+    status: "ok"
+    minutes: 3
+    moods: [sharp]
+    topic: "life"
+    format: "essay"
+    gist: "How the value you assign your own time can become self-fulfilling through your choices"
+    list: "May 22, 2017"
+  - id: 196
+    title: "The Bummer Economy"
+    url: "https://putanumonit.com/2016/04/02/021_bummer/"
+    status: "ok"
+    minutes: 4
+    moods: [sharp, light]
+    topic: "life"
+    format: "essay"
+    gist: "Using a small internal market to divide unpleasant chores fairly among housemates"
+    list: "May 22, 2017"
+  - id: 197
+    title: "How To Analyze Data Using the Average"
+    url: "https://betterexplained.com/articles/how-to-analyze-data-using-the-average/"
+    status: "ok"
+    minutes: 9
+    moods: [sharp, curious]
+    topic: "science"
+    format: "article"
+    gist: "Intuitive guide to mean, median, mode, geometric and harmonic averages and when to use each"
+    note: "Better Explained, math"
+    list: "May 22, 2017"
+  - id: 198
+    title: "Marriage should not come with any social benefits or privileges"
+    url: "https://aeon.co/ideas/marriage-should-not-come-with-any-social-benefits-or-privileges"
+    status: "ok"
+    minutes: 6
+    moods: [reflective]
+    topic: "society"
+    format: "essay"
+    gist: "Argues marriage-linked state benefits should be decoupled from marriage and tied to caregiving"
+    list: "May 22, 2017"
+  - id: 199
+    title: "The Physics of Forbidden Love"
+    url: "https://www.nytimes.com/2017/04/28/style/modern-love-the-physics-of-forbidden-love.html"
+    status: "unverified"
+    minutes: 7
+    moods: [reflective]
+    topic: "life"
+    format: "essay"
+    gist: "Modern Love personal essay about an improbable, forbidden romance framed through physics"
+    list: "May 22, 2017"
+  - id: 200
+    title: "Compared to What?"
+    url: "https://seths.blog/2017/04/compared-to-what-3/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/04/compared-to-what.html"
+    status: "ok"
+    minutes: 2
+    moods: [reflective, push]
+    topic: "life"
+    format: "article"
+    gist: "Constant comparison breeds frustration; drop comparisons that don't help you move forward"
+    note: "Seth"
+    list: "May 14, 2017"
+  - id: 201
+    title: "Love, Dad"
+    url: "http://www.lettersofnote.com/2012/05/love-dad.html"
+    status: "dead"
+    minutes: 4
+    moods: [reflective]
+    topic: "life"
+    format: "letter"
+    gist: "A father’s letter to his child"
+    note: "Letter"
+    list: "May 14, 2017"
+  - id: 202
+    title: "Intuition For The Golden Ratio"
+    url: "https://betterexplained.com/articles/golden-ratio-intuition/"
+    status: "ok"
+    minutes: 4
+    moods: [curious]
+    topic: "science"
+    format: "article"
+    gist: "Intuitive explanation of the golden ratio as a balance of addition and multiplication in growth"
+    list: "May 14, 2017"
+  - id: 203
+    title: "Moral grandstanding: there’s a lot of it about, all of it bad"
+    url: "https://aeon.co/ideas/moral-grandstanding-theres-a-lot-of-it-about-all-of-it-bad"
+    status: "ok"
+    minutes: 5
+    moods: [sharp]
+    topic: "society"
+    format: "essay"
+    gist: "Using moral talk to polish your image polarises debate and cheapens public moral discourse"
+    list: "May 14, 2017"
+  - id: 204
+    title: "Is Consciousness Fractal?"
+    url: "https://nautil.us/is-consciousness-fractal-236590"
+    old_url: "http://nautil.us/issue/47/consciousness/is-consciousness-fractal"
+    status: "ok"
+    minutes: 10
+    moods: [curious]
+    topic: "science"
+    format: "article"
+    gist: "Fractal patterns in nature, art and brains, and whether consciousness itself is fractal"
+    list: "May 14, 2017"
+    recovered: true
+  - id: 205
+    title: "How to Live on 24 Hours a Day: Arnold Bennett on Living a Meaningful Life"
+    url: "https://fs.blog/arnold-bennett-living-meaningful-life/"
+    old_url: "https://www.farnamstreetblog.com/2017/05/arnold-bennett-living-meaningful-life/"
+    status: "ok"
+    minutes: 10
+    moods: [push, reflective]
+    topic: "life"
+    format: "article"
+    gist: "Arnold Bennett's advice to spend spare hours on self-improvement rather than idle distraction"
+    list: "May 14, 2017"
+  - id: 206
+    title: "Cartographic Compression"
+    url: "https://www.ribbonfarm.com/2015/09/03/cartographic-compression/"
+    status: "ok"
+    minutes: 11
+    moods: [sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "Maps as compressed knowledge: navigation, legibility, and how we orient in information spaces"
+    note: "Geographic maps and information maps"
+    list: "May 14, 2017"
+  - id: 207
+    title: "What is human capital?"
+    url: "https://aeon.co/essays/how-the-cold-war-led-the-cia-to-promote-human-capital-theory"
+    status: "ok"
+    minutes: 10
+    moods: [curious]
+    topic: "society"
+    format: "essay"
+    gist: "Cold War roots of human capital theory and its influence on how employers view workers"
+    list: "May 14, 2017"
+  - id: 208
+    title: "How to predict if a borrower will pay you back"
+    url: "http://nymag.com/scienceofus/2017/05/what-the-words-you-use-in-a-loan-application-reveal.html"
+    status: "unverified"
+    minutes: 4
+    moods: [curious, nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Study finding that word choices in loan applications help predict whether borrowers repay"
+    list: "May 14, 2017"
+  - id: 209
+    title: "The Peril of Power Without Status"
+    url: "https://www.gsb.stanford.edu/insights/peril-power-without-status"
+    status: "ok"
+    minutes: 4
+    moods: [sharp, nerdy]
+    topic: "work"
+    format: "article"
+    gist: "Research showing roles with power but low status breed conflict and demeaning behaviour"
+    list: "May 14, 2017"
+  - id: 210
+    title: "Emergence and Power — Four 13th Century Sisters who Became Queens"
+    url: "https://fs.blog/emergence-power-example/"
+    old_url: "https://www.farnamstreetblog.com/2017/05/emergence-power-example/"
+    status: "ok"
+    minutes: 7
+    moods: [sharp, curious]
+    topic: "culture"
+    format: "article"
+    gist: "Four Provençal sisters who all became queens, used to illustrate emergence"
+    list: "May 14, 2017"
+  - id: 211
+    title: "Putting embedded commands in context"
+    url: "https://cognitiveengineer.blogspot.com/2015/08/putting-embedded-commands-in-context.html"
+    old_url: "http://cognitiveengineer.blogspot.in/2015/08/putting-embedded-commands-in-context.html"
+    status: "ok"
+    minutes: 3
+    moods: [sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "Embedded commands only nudge people; context decides whether they comply"
+    list: "May 14, 2017"
+  - id: 212
+    title: "Inside the Hotel Industry’s Plan to Combat Airbnb"
+    url: "https://www.nytimes.com/2017/04/16/technology/inside-the-hotel-industrys-plan-to-combat-airbnb.html"
+    status: "unverified"
+    minutes: 8
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "How the hotel industry lobbied and organized against Airbnb short-term rentals"
+    list: "May 14, 2017"
+  - id: 213
+    title: "Are Pop Lyrics Getting More Repetitive?"
+    url: "https://pudding.cool/2017/05/song-repetition/index.html"
+    status: "ok"
+    minutes: 5
+    moods: [curious, light]
+    topic: "culture"
+    format: "interactive"
+    gist: "Compression analysis of 15,000 Billboard songs tests whether lyrics got more repetitive"
+    note: "Interactive article"
+    list: "May 14, 2017"
+  - id: 214
+    title: "Silicon Valley: A Reality Check"
+    url: "https://slatestarcodex.com/2017/05/11/silicon-valley-a-reality-check/"
+    old_url: "http://slatestarcodex.com/2017/05/11/silicon-valley-a-reality-check/"
+    status: "ok"
+    minutes: 9
+    moods: [nerdy]
+    topic: "tech"
+    format: "essay"
+    gist: "Pushback on the idea that Silicon Valley only makes frivolous gadgets like Juicero"
+    list: "May 14, 2017"
+  - id: 215
+    title: "Superhumans live among us"
+    url: "https://www.overcomingbias.com/2017/04/superhumans-live-among-us.html"
+    old_url: "http://www.overcomingbias.com/2017/04/superhumans-live-among-us.html"
+    status: "ok"
+    minutes: 4
+    moods: [sharp, curious]
+    topic: "mind"
+    format: "essay"
+    gist: "Broad polymaths are a kind of superhuman, overlooked because breadth is hard to verify"
+    list: "May 7, 2017"
+  - id: 216
+    title: "To My Old Master"
+    url: "https://news.lettersofnote.com/p/to-my-old-master"
+    old_url: "http://www.lettersofnote.com/2012/01/to-my-old-master.html"
+    status: "ok"
+    minutes: 5
+    moods: [reflective]
+    topic: "culture"
+    format: "letter"
+    gist: "A freed man replies to his former enslaver who asked him to return to work"
+    note: "Letter"
+    list: "May 7, 2017"
+    recovered: true
+    heavy: true
+  - id: 217
+    title: "How tastes evolve"
+    url: "https://www.mattridley.co.uk/blog/meat-eating/"
+    old_url: "http://www.rationaloptimist.com/blog/meat-eating/"
+    status: "ok"
+    minutes: 5
+    moods: [curious]
+    topic: "society"
+    format: "essay"
+    gist: "Shifting moral views on animals and whether lab-grown meat could replace farming"
+    list: "May 7, 2017"
+    recovered: true
+  - id: 218
+    title: "Why You Need To Hire Job Candidates With These Three “Weaknesses”"
+    url: "https://www.fastcompany.com/40418484/why-you-need-to-hire-job-candidates-with-these-three-weaknesses"
+    status: "ok"
+    minutes: 6
+    moods: [nerdy]
+    topic: "work"
+    format: "article"
+    gist: "Hire people whose weaknesses matter least for the role, rather than seeking flawless candidates"
+    list: "May 7, 2017"
+  - id: 219
+    title: "Yes, Life in the Fast Lane Kills You"
+    url: "https://nautil.us/yes-life-in-the-fast-lane-kills-you-235921"
+    old_url: "http://aging.nautil.us/feature/173/yes-life-in-the-fast-lane-kills-you"
+    status: "ok"
+    minutes: 12
+    moods: [curious]
+    topic: "science"
+    format: "article"
+    gist: "Interview with Nick Lane on mitochondria, energy use, ageing and lifespan"
+    note: "Biology, evolution"
+    list: "May 7, 2017"
+    recovered: true
+  - id: 220
+    title: "Beauty-driven morality"
+    url: "https://reducing-suffering.blogspot.com/2013/10/beauty-driven-morality.html"
+    old_url: "http://reducing-suffering.blogspot.in/2013/10/beauty-driven-morality.html"
+    status: "ok"
+    minutes: 4
+    moods: [reflective]
+    topic: "society"
+    format: "essay"
+    gist: "How the beauty of nature can lead people to overlook animal suffering in ethics"
+    list: "May 7, 2017"
+  - id: 221
+    title: "Defending myself (vs. offending my self)"
+    url: "https://seths.blog/2017/05/defending-myself-vs-offending-my-self/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/05/defending-myself-vs-offending-my-self.html"
+    status: "ok"
+    minutes: 1
+    moods: [reflective, push]
+    topic: "mind"
+    format: "essay"
+    gist: "Shielding yourself from new ideas blocks growth; keep challenging your own beliefs"
+    note: "Seth"
+    list: "May 7, 2017"
+    recovered: true
+  - id: 222
+    title: "The Map is Not the Territory"
+    url: "https://fs.blog/map-and-territory/"
+    old_url: "https://www.farnamstreetblog.com/2015/11/map-and-territory/"
+    status: "ok"
+    minutes: 6
+    moods: [sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "Mental models simplify reality, so know their limits and update them"
+    list: "May 7, 2017"
+  - id: 223
+    title: "The taboo of menstruation"
+    url: "https://aeon.co/essays/throughout-history-and-still-today-women-are-shamed-for-menstruating"
+    status: "ok"
+    minutes: 13
+    moods: [curious]
+    topic: "culture"
+    format: "essay"
+    gist: "A survey of menstrual taboos and myths through history and efforts to end the stigma"
+    list: "May 7, 2017"
+  - id: 224
+    title: "The Partnership Fallacy"
+    url: "http://www.barnetttalks.com/2017/04/the-partnership-fallacy.html"
+    status: "dead"
+    minutes: 8
+    moods: [nerdy]
+    topic: "business"
+    format: "essay"
+    gist: "An essay on why business partnerships so often go wrong"
+    list: "May 7, 2017"
+  - id: 225
+    title: "Analogy: The Calculus Camera"
+    url: "https://betterexplained.com/articles/analogy-calculus-camera/"
+    status: "ok"
+    minutes: 3
+    moods: [curious]
+    topic: "science"
+    format: "article"
+    gist: "A camera analogy for limits, infinitesimals and how derivatives are found"
+    list: "May 7, 2017"
+  - id: 226
+    title: "Up and Down the Ladder of Abstraction"
+    url: "http://worrydream.com/LadderOfAbstraction/"
+    status: "ok"
+    minutes: 14
+    moods: [curious, sharp]
+    topic: "mind"
+    format: "interactive"
+    gist: "Interactive essay on moving between concrete and abstract views to understand systems"
+    note: "Interactive"
+    list: "May 7, 2017"
+  - id: 227
+    title: "Bad arguments as evidence"
+    url: "https://meteuphoric.com/2017/03/22/bad-arguments-as-evidence/"
+    old_url: "https://meteuphoric.wordpress.com/2017/03/22/bad-arguments-as-evidence/"
+    status: "ok"
+    minutes: 3
+    moods: [sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "A weak argument can still hint at a real experience worth treating as evidence"
+    list: "May 7, 2017"
+  - id: 228
+    title: "Why You’re Biased About Being Biased"
+    url: "https://nautil.us/why-youre-biased-about-being-biased-235592"
+    old_url: "http://nautil.us/blog/-why-youre-biased-about-being-biased"
+    status: "ok"
+    minutes: 4
+    moods: [sharp]
+    topic: "mind"
+    format: "article"
+    gist: "On cognitive biases and how believing you are unbiased makes bias worse"
+    list: "May 7, 2017"
+  - id: 229
+    title: "Against flow"
+    url: "https://aeon.co/essays/the-true-expert-does-not-perform-in-a-state-of-effortless-flow"
+    status: "ok"
+    minutes: 16
+    moods: [sharp, push]
+    topic: "work"
+    format: "essay"
+    gist: "Argues expert performance relies on effort and self-monitoring, not effortless flow"
+    list: "May 7, 2017"
+  - id: 230
+    title: "Letter to my younger self"
+    url: "https://www.theplayerstribune.com/ray-allen-letter-to-my-younger-self/"
+    status: "ok"
+    minutes: 12
+    moods: [push, reflective]
+    topic: "sport"
+    format: "letter"
+    gist: "Ray Allen writes to his teenage self about hard work and finding purpose"
+    note: "Ray Allen"
+    list: "Apr 30, 2017"
+  - id: 231
+    title: "This Is What Musical Notes Actually Look Like"
+    url: "https://nautil.us/this-is-what-musical-notes-actually-look-like-236034"
+    old_url: "http://nautil.us/blog/-this-is-what-musical-notes-actually-look-like"
+    status: "ok"
+    minutes: 4
+    moods: [curious, light]
+    topic: "science"
+    format: "article"
+    gist: "Vibrating water creates distinct visual patterns for each musical note"
+    list: "Apr 30, 2017"
+  - id: 232
+    title: "Let Go of the Learning Baggage"
+    url: "https://fs.blog/learning-baggage/"
+    old_url: "https://www.farnamstreetblog.com/2017/04/learning-baggage/"
+    status: "ok"
+    minutes: 7
+    moods: [push, reflective]
+    topic: "work"
+    format: "essay"
+    gist: "Work culture makes learning feel like slacking; argues for self-compassion and diffuse thinking"
+    list: "Apr 30, 2017"
+  - id: 233
+    title: "Will Tesla Do to Cars What Apple Did to Smartphones?"
+    url: "https://www.theatlantic.com/business/archive/2017/04/tesla-future-of-driving/523224/"
+    status: "unverified"
+    minutes: 7
+    moods: [nerdy]
+    topic: "tech"
+    format: "article"
+    gist: "Whether Tesla can reshape the car industry the way the iPhone reshaped phones"
+    list: "Apr 30, 2017"
+  - id: 234
+    title: "Mental Model: Hanlon’s Razor"
+    url: "https://fs.blog/mental-model-hanlons-razor/"
+    old_url: "https://www.farnamstreetblog.com/2017/04/mental-model-hanlons-razor/"
+    status: "ok"
+    minutes: 6
+    moods: [sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "Assume neglect or incompetence before malice; the case for charitable interpretation"
+    list: "Apr 30, 2017"
+  - id: 235
+    title: "Understanding Discrete vs. Continuous Growth"
+    url: "https://betterexplained.com/articles/understanding-discrete-vs-continuous-growth/"
+    status: "ok"
+    minutes: 7
+    moods: [curious]
+    topic: "science"
+    format: "article"
+    gist: "Discrete versus continuous exponential growth, explained with everyday examples"
+    list: "Apr 30, 2017"
+  - id: 236
+    title: "You look like you’re lying (when you’re nervous)"
+    url: "https://seths.blog/2017/04/you-look-like-youre-lying-when-youre-nervous/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/04/you-look-like-youre-lying-when-youre-nervous.html"
+    status: "ok"
+    minutes: 1
+    moods: [light, sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "Nerves make honest people look like liars, while practised liars seem calm"
+    note: "Seth"
+    list: "Apr 30, 2017"
+    recovered: true
+  - id: 237
+    title: "The Shirk & Turk Principle"
+    url: "http://blog.beeminder.com/shirknturk/"
+    status: "ok"
+    minutes: 5
+    moods: [nerdy]
+    topic: "business"
+    format: "essay"
+    gist: "Build the minimum, fake the rest by hand, and automate only when demand forces it"
+    list: "Apr 30, 2017"
+  - id: 238
+    title: "Uber’s C.E.O. Plays With Fire"
+    url: "https://www.nytimes.com/2017/04/23/technology/travis-kalanick-pushes-uber-and-himself-to-the-precipice.html"
+    status: "unverified"
+    minutes: 14
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Profile of Travis Kalanick and the risky, aggressive culture he built at Uber"
+    list: "Apr 30, 2017"
+  - id: 239
+    title: "Tell him about his father"
+    url: "http://www.lettersofnote.com/2016/08/tell-him-about-his-father.html"
+    status: "dead"
+    minutes: 4
+    moods: [reflective]
+    topic: "life"
+    format: "letter"
+    gist: "A letter asking that a young son be told who his father was"
+    note: "Letter"
+    list: "Apr 30, 2017"
+  - id: 240
+    title: "Shopping for happiness"
+    url: "https://putanumonit.com/2016/05/11/shopping-for-happiness/"
+    status: "ok"
+    minutes: 14
+    moods: [sharp, push]
+    topic: "business"
+    format: "essay"
+    gist: "Using happiness-per-dollar reasoning and research to spend money more wisely"
+    list: "Apr 30, 2017"
+  - id: 241
+    title: "Why Kickstarter Decided to Radically Transform its Business Model"
+    url: "https://www.fastcompany.com/3068547/why-kickstarter-decided-to-radically-transform-its-business-model"
+    status: "ok"
+    minutes: 14
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Why Kickstarter became a public benefit corporation, putting mission over profit"
+    list: "Apr 30, 2017"
+  - id: 242
+    title: "Against covert hypnosis"
+    url: "https://cognitiveengineer.blogspot.com/2013/03/against-covert-hypnosis.html"
+    old_url: "http://cognitiveengineer.blogspot.in/2013/03/against-covert-hypnosis.html"
+    status: "ok"
+    minutes: 4
+    moods: [sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "Argues covert hypnosis is unethical and ineffective compared with open persuasion"
+    list: "Apr 30, 2017"
+  - id: 243
+    title: "Meet the doughnut: the new economic model that could help end inequality"
+    url: "https://www.weforum.org/agenda/2017/04/the-new-economic-model-that-could-end-inequality-doughnut/"
+    status: "ok"
+    minutes: 6
+    moods: [curious]
+    topic: "society"
+    format: "essay"
+    gist: "Kate Raworth on economies that share wealth fairly within planetary limits"
+    list: "Apr 30, 2017"
+  - id: 244
+    title: "Beyond Retirement: A New Social Compact for the Age of Longevity"
+    url: "http://hplusmagazine.com/2016/11/01/beyond-retirement-new-social-compact-age-longevity/"
+    status: "ok"
+    minutes: 4
+    moods: [reflective]
+    topic: "society"
+    format: "essay"
+    gist: "Proposes replacing retirement with lifelong contribution in an age of longer lives"
+    list: "Apr 30, 2017"
+  - id: 245
+    title: "I Joined Airbnb at 52, and Here’s What I Learned About Age, Wisdom, and the Tech Industry"
+    url: "https://hbr.org/2017/04/i-joined-airbnb-at-52-and-heres-what-i-learned-about-age-wisdom-and-the-tech-industry"
+    status: "ok"
+    minutes: 6
+    moods: [reflective, nerdy]
+    topic: "work"
+    format: "article"
+    gist: "Chip Conley on joining Airbnb at 52 and what older workers bring to tech"
+    list: "Apr 23, 2017"
+  - id: 246
+    title: "The Emerging Neuroscience of Intrinsic Motivation"
+    url: "http://www.progressfocused.com/2017/04/the-emerging-neuroscience-of-intrinsic.html"
+    status: "ok"
+    minutes: 3
+    moods: [curious]
+    topic: "mind"
+    format: "article"
+    gist: "Summary of a 2017 paper on the neuroscience of intrinsic motivation"
+    list: "Apr 23, 2017"
+  - id: 247
+    title: "The inside story of the rise and rise of Uber"
+    url: "https://techcrunch.com/2017/02/07/the-inside-story-of-the-rise-and-rise-of-uber/"
+    status: "ok"
+    minutes: 9
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Book excerpt on Uber's 2013 funding round and rapid expansion"
+    list: "Apr 23, 2017"
+  - id: 248
+    title: "Where Are You, Sexularity?"
+    url: "http://hplusmagazine.com/2011/09/02/where-are-you-sexularity/"
+    status: "ok"
+    minutes: 5
+    moods: [light, reflective]
+    topic: "life"
+    format: "essay"
+    gist: "Argues romance is not getting much more efficient despite online dating"
+    list: "Apr 23, 2017"
+  - id: 249
+    title: "The bingo method"
+    url: "https://seths.blog/2017/04/the-bingo-method/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/04/the-bingo-method.html"
+    status: "ok"
+    minutes: 1
+    moods: [push]
+    topic: "work"
+    format: "essay"
+    gist: "Break a project into a grid of small tasks so asking for help feels easier"
+    note: "Seth"
+    list: "Apr 23, 2017"
+    recovered: true
+  - id: 250
+    title: "Obsession Is Natural"
+    url: "https://www.theplayerstribune.com/kobe-bryant-allen-iverson-obsession-is-natural/"
+    status: "ok"
+    minutes: 2
+    moods: [push]
+    topic: "sport"
+    format: "essay"
+    gist: "Kobe Bryant on his obsessive study of how to guard Allen Iverson"
+    note: "Kobe Bryant"
+    list: "Apr 23, 2017"
+  - id: 251
+    title: "Watch your language"
+    url: "https://fundooprofessor.wordpress.com/2010/10/10/language/"
+    status: "ok"
+    minutes: 2
+    moods: [sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "Framing confidence as a money bet shows the odds your beliefs really imply"
+    note: "More like the mathematics of a bet"
+    list: "Apr 23, 2017"
+  - id: 252
+    title: "You’re Too Busy. You Need a ‘Shultz Hour.’"
+    url: "https://www.nytimes.com/2017/04/18/opinion/youre-too-busy-you-need-a-shultz-hour.html"
+    status: "unverified"
+    minutes: 4
+    moods: [push, reflective]
+    topic: "work"
+    format: "article"
+    gist: "Making time for an hour of quiet reflection each week, as George Shultz did"
+    list: "Apr 23, 2017"
+  - id: 253
+    title: "7 of the world’s most difficult conversations in recent history"
+    url: "https://www.fastcompany.com/3039117/7-of-the-worlds-most-difficult-conversations-in-recent-history"
+    status: "ok"
+    minutes: 4
+    moods: [curious]
+    topic: "culture"
+    format: "article"
+    gist: "Seven recent examples of tough high-stakes conversations, from boardrooms to public apologies"
+    list: "Apr 23, 2017"
+  - id: 254
+    title: "5 conversations that changed history"
+    url: "http://www.primermagazine.com/2009/live/5-conversations-that-changed-history"
+    status: "ok"
+    minutes: 11
+    moods: [curious]
+    topic: "culture"
+    format: "article"
+    gist: "Stories of 20th-century conversations that reshaped music, sport, literature and film"
+    note: "Companion read"
+    list: "Apr 23, 2017"
+  - id: 255
+    title: "How to Choose a Goddess (Using a Spreadsheet)"
+    url: "https://putanumonit.com/2017/03/12/goddess-spreadsheet/"
+    status: "ok"
+    minutes: 10
+    moods: [light, sharp]
+    topic: "life"
+    format: "article"
+    gist: "A blogger applies a weighted decision matrix to choosing between dating prospects"
+    list: "Apr 23, 2017"
+  - id: 256
+    title: "An Intuitive Guide To Exponential Functions & e"
+    url: "https://betterexplained.com/articles/an-intuitive-guide-to-exponential-functions-e/"
+    status: "ok"
+    minutes: 14
+    moods: [curious]
+    topic: "science"
+    format: "article"
+    gist: "Explains e as the base rate of continuous growth via interest and decay examples"
+    list: "Apr 23, 2017"
+  - id: 257
+    title: "Living in the age of outrage"
+    url: "https://markmanson.net/outrage"
+    status: "ok"
+    minutes: 5
+    moods: [reflective]
+    topic: "society"
+    format: "article"
+    gist: "How viral news stories cycle through misinformation, tribal outrage and fatigue"
+    note: "Rewritten since 2017 under a new title"
+    list: "Apr 23, 2017"
+  - id: 258
+    title: "Speed as a habit"
+    url: "https://review.firstround.com/speed-as-a-habit"
+    old_url: "http://firstround.com/review/speed-as-a-habit/"
+    status: "ok"
+    minutes: 11
+    moods: [nerdy, push]
+    topic: "work"
+    format: "article"
+    gist: "A former Google exec on building fast decision-making and execution into company culture"
+    list: "Apr 23, 2017"
+  - id: 259
+    title: "If Google achieves superintelligence, time zones will be its Achilles heel"
+    url: "https://scottaaronson.blog/?p=3221"
+    old_url: "http://www.scottaaronson.com/blog/?p=3221"
+    status: "ok"
+    minutes: 3
+    moods: [light]
+    topic: "tech"
+    format: "article"
+    gist: "A short gripe about calendar software shifting appointments when travellers cross time zones"
+    note: "More like why Google Calendar sucks"
+    list: "Apr 23, 2017"
+  - id: 260
+    title: "A Brief History of Existential Terror"
+    url: "https://www.ribbonfarm.com/2017/02/28/a-brief-history-of-existential-terror/"
+    status: "ok"
+    minutes: 14
+    moods: [reflective]
+    topic: "life"
+    format: "essay"
+    gist: "Modern safety breeds boredom; deliberately facing mild existential risk can restore meaning"
+    list: "Apr 23, 2017"
+  - id: 261
+    title: "The Different Approaches Firms Use to Set Strategy"
+    url: "https://hbr.org/2017/04/the-different-approaches-firms-use-to-set-strategy"
+    status: "unverified"
+    minutes: 5
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Research on how company leaders actually go about forming strategy, and why the process matters"
+    list: "Apr 16, 2017"
+  - id: 262
+    title: "The hidden psychology of menu design"
+    url: "http://www.wired.co.uk/article/the-hidden-psychology-of-menu-design"
+    status: "unverified"
+    minutes: 6
+    moods: [curious, light]
+    topic: "business"
+    format: "article"
+    gist: "How restaurant menus use layout, pricing and wording to steer what diners order"
+    list: "Apr 16, 2017"
+  - id: 263
+    title: "How to be clumsy"
+    url: "http://www.thebookoflife.org/how-to-be-clumsy/"
+    status: "ok"
+    minutes: 4
+    moods: [reflective, light]
+    topic: "life"
+    format: "essay"
+    gist: "Treats clumsiness as a shared human trait deserving self-compassion rather than shame"
+    list: "Apr 16, 2017"
+  - id: 264
+    title: "How to shuffle songs"
+    url: "https://engineering.atspotify.com/2014/02/how-to-shuffle-songs"
+    old_url: "https://labs.spotify.com/2014/02/28/how-to-shuffle-songs/"
+    status: "ok"
+    minutes: 5
+    moods: [curious, nerdy]
+    topic: "tech"
+    format: "article"
+    gist: "Why true random shuffle feels wrong to listeners and how Spotify spreads artists out instead"
+    list: "Apr 16, 2017"
+  - id: 265
+    title: "Surprising Uses of the Pythagorean Theorem"
+    url: "https://betterexplained.com/articles/surprising-uses-of-the-pythagorean-theorem/"
+    status: "ok"
+    minutes: 7
+    moods: [curious]
+    topic: "science"
+    format: "article"
+    gist: "Shows the theorem applies to any squared quantity, from areas to physics and data"
+    list: "Apr 16, 2017"
+  - id: 266
+    title: "Who cut down the last tree?"
+    url: "https://seths.blog/2017/04/who-cut-down-the-last-tree/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/04/who-cut-down-the-last-tree.html"
+    status: "ok"
+    minutes: 1
+    moods: [sharp]
+    topic: "society"
+    format: "article"
+    gist: "Uses Easter Island's collapse to ask how groups should handle depletion of shared resources"
+    note: "Seth"
+    list: "Apr 16, 2017"
+    recovered: true
+  - id: 267
+    title: "What do blind people actually see?"
+    url: "https://nautil.us/what-do-blind-people-actually-see-235048"
+    old_url: "http://nautil.us/blog/-what-do-blind-people-actually-see"
+    status: "ok"
+    minutes: 4
+    moods: [curious]
+    topic: "science"
+    format: "article"
+    gist: "Blind people do not see blackness; other senses build their sense of surroundings"
+    list: "Apr 16, 2017"
+  - id: 268
+    title: "This is the Jeff Bezos playbook for preventing Amazon’s demise"
+    url: "https://www.recode.net/2017/4/12/15274220/jeff-bezos-amazon-shareholders-letter-day-2-disagree-and-commit"
+    status: "unverified"
+    minutes: 4
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Key management ideas from Bezos's 2016 shareholder letter on staying a Day 1 company"
+    list: "Apr 16, 2017"
+  - id: 269
+    title: "Looking for a business idea? Focus on the meta problems"
+    url: "https://medium.com/startup-grind/meta-problems-and-the-problem-stack-ceadb9b26546"
+    status: "ok"
+    minutes: 4
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Find startup ideas by solving higher-level systemic problems rather than narrow ones"
+    list: "Apr 16, 2017"
+  - id: 270
+    title: "“Flinching away from truth” is often about *protecting* the epistemology"
+    url: "http://lesswrong.com/lw/o2k/flinching_away_from_truth_is_often_about/"
+    status: "ok"
+    minutes: 8
+    moods: [sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "Why people avoid painful truths and how separating tangled beliefs helps think clearly"
+    list: "Apr 16, 2017"
+  - id: 271
+    title: "Attractor Theory: A Model of Minds and Motivation"
+    url: "http://lesswrong.com/lw/or4/attractor_theory_a_model_of_minds_and_motivation/"
+    status: "ok"
+    minutes: 9
+    moods: [sharp, push]
+    topic: "mind"
+    format: "essay"
+    gist: "A model where actions pull future preferences, favouring precommitment and lowering start costs"
+    list: "Apr 16, 2017"
+  - id: 272
+    title: "Speed of Implementation and The Law of Shitty Click Throughs"
+    url: "https://taylorpearson.me/ctr/"
+    status: "ok"
+    minutes: 6
+    moods: [nerdy]
+    topic: "business"
+    format: "essay"
+    gist: "Early adopters of marketing channels win big because click-through rates decay over time"
+    list: "Apr 16, 2017"
+  - id: 273
+    title: "PARADE Method"
+    url: "http://www.caseinterview.com/parade-method"
+    status: "ok"
+    minutes: 8
+    moods: [push]
+    topic: "work"
+    format: "article"
+    gist: "A six-step framework for structuring answers about past experience in job interviews"
+    list: "Apr 16, 2017"
+  - id: 274
+    title: "How to get lucky: Focus on the fat tails"
+    url: "https://taylorpearson.me/luck/"
+    status: "ok"
+    minutes: 9
+    moods: [sharp, push]
+    topic: "mind"
+    format: "essay"
+    gist: "Focusing effort on rare high-impact outliers produces outcomes others call luck"
+    list: "Apr 16, 2017"
+  - id: 275
+    title: "What if there was no British Raj?"
+    url: "http://www.livemint.com/Leisure/K41KQkpMFhJLNUZ8tiPNSP/What-if-there-was-no-British-Raj.html"
+    status: "unverified"
+    minutes: 7
+    moods: [curious]
+    topic: "culture"
+    format: "article"
+    gist: "A counterfactual look at how India might have developed without British colonial rule"
+    list: "Apr 16, 2017"
+  - id: 276
+    title: "Not Leadership Material? Good. The World Needs Followers."
+    url: "https://www.nytimes.com/2017/03/24/opinion/sunday/not-leadership-material-good-the-world-needs-followers.html"
+    status: "unverified"
+    minutes: 6
+    moods: [reflective]
+    topic: "work"
+    format: "essay"
+    gist: "Argues the obsession with leadership in admissions and culture undervalues followers and collaborators"
+    list: "Apr 9, 2017"
+  - id: 277
+    title: "Why Should a Melon Cost As Much As a Car?"
+    url: "http://www.slate.com/articles/news_and_politics/roads/2017/03/japan_s_high_end_fruit_market_elevates_produce_to_works_of_art.html"
+    status: "ok"
+    minutes: 10
+    moods: [curious, light]
+    topic: "culture"
+    format: "article"
+    gist: "Inside Japan's luxury fruit market, where premium melons are prized gifts and status symbols"
+    list: "Apr 9, 2017"
+  - id: 278
+    title: "Fear, failure and shame, oh my"
+    url: "https://seths.blog/2017/03/fear-failure-and-shame-oh-my/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/03/fear-failure-and-shame-oh-my.html"
+    status: "ok"
+    minutes: 1
+    moods: [push]
+    topic: "life"
+    format: "article"
+    gist: "Fear of shame, more than failure itself, holds people back; naming it helps"
+    note: "Seth"
+    list: "Apr 9, 2017"
+    recovered: true
+  - id: 279
+    title: "10 tricks to appear smart during meetings"
+    url: "https://medium.com/conquering-corporate-america/10-tricks-to-appear-smart-during-meetings-27b489a39d1a"
+    status: "unverified"
+    minutes: 3
+    moods: [light]
+    topic: "work"
+    format: "comic"
+    gist: "Satirical illustrated list of ways people try to look clever in office meetings"
+    note: "Humor"
+    list: "Apr 9, 2017"
+  - id: 280
+    title: "How Uber uses psychological tricks to push its drivers’ buttons"
+    url: "https://www.nytimes.com/interactive/2017/04/02/technology/uber-drivers-psychological-tricks.html"
+    status: "unverified"
+    minutes: 22
+    moods: [nerdy, curious]
+    topic: "tech"
+    format: "interactive"
+    gist: "Investigation into how Uber uses behavioural-science nudges and game-like features to steer drivers"
+    list: "Apr 9, 2017"
+  - id: 281
+    title: "Do Things that Don’t Scale"
+    url: "http://paulgraham.com/ds.html"
+    status: "ok"
+    minutes: 17
+    moods: [nerdy, push]
+    topic: "business"
+    format: "essay"
+    gist: "Early founders should recruit users by hand and delight them through unscalable effort"
+    note: "Paul Graham"
+    list: "Apr 9, 2017"
+  - id: 282
+    title: "Seriously vs. personally"
+    url: "https://seths.blog/2017/03/seriously-vs-personally/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/03/seriously-vs-personally.html"
+    status: "ok"
+    minutes: 1
+    moods: [push]
+    topic: "work"
+    format: "article"
+    gist: "Take your work seriously but rejection not personally; it reflects strategy, not worth"
+    note: "Seth"
+    list: "Apr 9, 2017"
+    recovered: true
+  - id: 283
+    title: "The Two Friends Who Changed How We Think About How We Think"
+    url: "http://www.newyorker.com/books/page-turner/the-two-friends-who-changed-how-we-think-about-how-we-think"
+    status: "unverified"
+    minutes: 8
+    moods: [curious, sharp]
+    topic: "mind"
+    format: "article"
+    gist: "Review of a book on the Kahneman and Tversky partnership behind behavioural economics"
+    list: "Apr 9, 2017"
+  - id: 284
+    title: "Want to make America’s roads safer? Give undocumented immigrants driver’s licenses"
+    url: "https://qz.com/948916/want-to-make-americas-road-safer-give-undocumented-immigrants-drivers-licenses/"
+    status: "ok"
+    minutes: 4
+    moods: [curious]
+    topic: "society"
+    format: "article"
+    gist: "A Stanford study links California's licences for undocumented immigrants to fewer hit-and-runs"
+    list: "Apr 9, 2017"
+  - id: 285
+    title: "Life is a Video Game – Here Are the Cheat Codes"
+    url: "https://markmanson.net/life-cheat-codes"
+    status: "ok"
+    minutes: 14
+    moods: [push, light]
+    topic: "life"
+    format: "article"
+    gist: "Frames life as a video game with levels and offers strategies for progressing"
+    list: "Apr 9, 2017"
+  - id: 286
+    title: "On pacing and credibly signalling empathy"
+    url: "https://cognitiveengineer.blogspot.com/2015/06/on-pacing-and-credibly-signalling.html"
+    old_url: "http://cognitiveengineer.blogspot.in/2015/06/on-pacing-and-credibly-signalling.html"
+    status: "ok"
+    minutes: 10
+    moods: [sharp]
+    topic: "life"
+    format: "article"
+    gist: "Explains pacing, restating someone's experience back, as a way to build rapport and show empathy"
+    list: "Apr 9, 2017"
+  - id: 287
+    title: "Bias from liking / loving"
+    url: "https://fs.blog/mental-model-bias-from-liking-loving/"
+    old_url: "https://www.farnamstreetblog.com/2016/09/mental-model-bias-from-liking-loving/"
+    status: "ok"
+    minutes: 9
+    moods: [sharp]
+    topic: "mind"
+    format: "article"
+    gist: "How liking someone distorts judgment through looks, similarity, flattery and familiarity"
+    list: "Apr 9, 2017"
+  - id: 288
+    title: "Learning languages very quickly — with the help of some very basic Data Science"
+    url: "https://hackernoon.com/learning-languages-very-quickly-with-the-help-of-some-very-basic-data-science-cdbf95288333"
+    status: "ok"
+    minutes: 9
+    moods: [curious, push]
+    topic: "science"
+    format: "article"
+    gist: "Using word-frequency analysis of TV subtitles to prioritise vocabulary when learning a language"
+    note: "Pareto application"
+    list: "Apr 9, 2017"
+  - id: 289
+    title: "Until we treat rapists as ordinary criminals we won’t stop them"
+    url: "https://aeon.co/essays/until-we-treat-rapists-as-ordinary-criminals-we-wont-stop-them"
+    status: "ok"
+    minutes: 14
+    moods: [reflective]
+    topic: "society"
+    format: "essay"
+    gist: "Argues rape is deterrable and should be prosecuted and punished like other crimes"
+    note: "Listed as “Why men rape?”"
+    list: "Apr 9, 2017"
+    heavy: true
+  - id: 290
+    title: "Your brain does not process information and it is not a computer"
+    url: "https://aeon.co/essays/your-brain-does-not-process-information-and-it-is-not-a-computer"
+    status: "ok"
+    minutes: 18
+    moods: [curious]
+    topic: "science"
+    format: "essay"
+    gist: "Challenges the metaphor of the brain as an information-processing computer"
+    list: "Apr 9, 2017"
+  - id: 291
+    title: "Unselling"
+    url: "https://seths.blog/2017/03/unselling/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/03/unselling.html"
+    status: "ok"
+    minutes: 2
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Why switching customers is hard: it means admitting error and shedding an identity"
+    note: "Seth"
+    list: "Mar 31, 2017"
+    recovered: true
+  - id: 292
+    title: "15 essential skills they didn’t teach you in college"
+    url: "https://archive.jamesaltucher.com/blog/essential-skills-college/"
+    old_url: "http://www.jamesaltucher.com/2017/03/essential-skills-college/"
+    status: "ok"
+    minutes: 3
+    moods: [push]
+    topic: "life"
+    format: "article"
+    gist: "A list of fifteen practical life skills the author says schools leave out"
+    list: "Mar 31, 2017"
+    recovered: true
+  - id: 293
+    title: "How to Win with Automation (Hint: It’s Not Chasing Efficiency)"
+    url: "https://hbr.org/2017/03/how-to-win-with-automation-hint-its-not-chasing-efficiency"
+    status: "unverified"
+    minutes: 6
+    moods: [nerdy]
+    topic: "tech"
+    format: "article"
+    gist: "Argues automation pays off most when used for flexibility and new capabilities, not cost cutting"
+    list: "Mar 31, 2017"
+  - id: 294
+    title: "Why You Feel the Urge to Jump"
+    url: "http://nautil.us/issue/46/balance/why-you-feel-the-urge-to-jump"
+    status: "ok"
+    minutes: 9
+    moods: [curious]
+    topic: "mind"
+    format: "article"
+    gist: "Why heights spark a sudden impulse to leap, and what research says about it"
+    list: "Mar 31, 2017"
+  - id: 295
+    title: "Cars and second order consequences"
+    url: "http://ben-evans.com/benedictevans/2017/3/20/cars-and-second-order-consequences"
+    status: "ok"
+    minutes: 16
+    moods: [nerdy]
+    topic: "tech"
+    format: "essay"
+    gist: "How electric and self-driving cars ripple out into fuel, parking, cities and more"
+    list: "Mar 31, 2017"
+  - id: 296
+    title: "The dark side of transparency"
+    url: "http://www.mckinsey.com/business-functions/organization/our-insights/the-dark-side-of-transparency"
+    status: "ok"
+    minutes: 9
+    moods: [nerdy]
+    topic: "work"
+    format: "article"
+    gist: "Workplace transparency has hidden costs; leaders should choose carefully what to share"
+    list: "Mar 31, 2017"
+  - id: 297
+    title: "Machine intelligence will let us all work like CEOs"
+    url: "https://hbr.org/2016/06/machine-intelligence-will-let-us-all-work-like-ceos"
+    status: "ok"
+    minutes: 4
+    moods: [nerdy]
+    topic: "tech"
+    format: "essay"
+    gist: "AI assistants and on-demand tools could give every worker an executive-style support team"
+    list: "Mar 31, 2017"
+  - id: 298
+    title: "Mental Model: Bias from Conjunction Fallacy"
+    url: "https://fs.blog/bias-conjunction-fallacy/"
+    old_url: "https://www.farnamstreetblog.com/2016/09/bias-conjunction-fallacy/"
+    status: "ok"
+    minutes: 9
+    moods: [sharp]
+    topic: "mind"
+    format: "article"
+    gist: "The conjunction fallacy, the Linda problem, and how to reason about combined probabilities"
+    list: "Mar 31, 2017"
+  - id: 299
+    title: "Who watches?"
+    url: "https://meteuphoric.com/2017/03/26/who-watches/"
+    old_url: "https://meteuphoric.wordpress.com/2017/03/26/who-watches/"
+    status: "ok"
+    minutes: 3
+    moods: [reflective]
+    topic: "mind"
+    format: "essay"
+    gist: "How choosing which imagined observers we picture changes how we judge ourselves"
+    list: "Mar 31, 2017"
+  - id: 300
+    title: "Amazon’s Ambitions Unboxed: Stores for Furniture, Appliances and More"
+    url: "https://www.nytimes.com/2017/03/25/technology/amazon-wants-to-crush-your-store-with-its-technology-might.html"
+    status: "unverified"
+    minutes: 7
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Amazon plans physical stores for furniture, appliances and other categories"
+    list: "Mar 31, 2017"
+  - id: 301
+    title: "Why predicting behavior is so hard"
+    url: "https://fs.blog/fundamental-attribution-error/"
+    old_url: "https://www.farnamstreetblog.com/2016/08/fundamental-attribution-error/"
+    status: "ok"
+    minutes: 6
+    moods: [sharp]
+    topic: "mind"
+    format: "article"
+    gist: "We blame character for others' mistakes and circumstance for our own"
+    list: "Mar 31, 2017"
+  - id: 302
+    title: "8 classic storytelling techniques for engaging presentations"
+    url: "http://www.sparkol.com/engage/8-classic-storytelling-techniques-for-engaging-presentations/"
+    status: "ok"
+    minutes: 7
+    moods: [push]
+    topic: "work"
+    format: "article"
+    gist: "Eight story structures to make talks and presentations more engaging"
+    list: "Mar 31, 2017"
+  - id: 303
+    title: "Does Doing the Same Work Over and Over Again Make You Less Ethical?"
+    url: "https://hbr.org/2017/03/does-doing-the-same-work-over-and-over-again-make-you-less-ethical"
+    status: "ok"
+    minutes: 5
+    moods: [curious]
+    topic: "work"
+    format: "article"
+    gist: "Research links repetitive tasks to more rule-breaking; variety may reduce it"
+    list: "Mar 31, 2017"
+  - id: 304
+    title: "What happens if Uber fails?"
+    url: "https://www.theatlantic.com/technology/archive/2017/03/uber/520302/"
+    status: "unverified"
+    minutes: 7
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "What a collapse of Uber could mean for riders, drivers and the gig economy"
+    list: "Mar 31, 2017"
+  - id: 305
+    title: "The $99 Billion Idea"
+    url: "https://www.bloomberg.com/features/2017-uber-airbnb-99-billion-idea/"
+    status: "ok"
+    minutes: 21
+    moods: [nerdy]
+    topic: "business"
+    format: "essay"
+    gist: "Book excerpt on how Airbnb and Uber grew fast through tactics and political fights"
+    list: "Mar 31, 2017"
+  - id: 306
+    title: "The timeless parable of Mr. Market"
+    url: "https://fs.blog/mr-market/"
+    old_url: "https://www.farnamstreetblog.com/2013/11/mr-market/"
+    status: "ok"
+    minutes: 3
+    moods: [sharp]
+    topic: "business"
+    format: "article"
+    gist: "Buffett's Mr. Market parable: exploit price swings, never follow market moods"
+    list: "Mar 25, 2017"
+  - id: 307
+    title: "Israeli model holds the answers to China’s quest for technology and innovation"
+    url: "https://www.scmp.com/comment/insight-opinion/article/1919673/israeli-model-holds-answers-chinas-quest-technology-and"
+    old_url: "http://www.scmp.com/comment/insight-opinion/article/1919673/israeli-model-holds-answers-chinas-quest-technology-and"
+    status: "unverified"
+    minutes: 4
+    moods: [nerdy]
+    topic: "tech"
+    format: "article"
+    gist: "Op-ed on what China can learn from Israel's approach to tech innovation"
+    list: "Mar 25, 2017"
+  - id: 308
+    title: "Counting beans"
+    url: "https://seths.blog/2017/03/counting-beans/"
+    old_url: "http://sethgodin.typepad.com/seths_blog/2017/03/counting-beans.html"
+    status: "ok"
+    minutes: 1
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "Tiny cost cuts add hidden losses; steady small improvements beat subtraction"
+    note: "Seth"
+    list: "Mar 25, 2017"
+    recovered: true
+  - id: 309
+    title: "Average is over: Why the skills required for great jobs are changing"
+    url: "https://fs.blog/average-is-over/"
+    old_url: "https://www.farnamstreetblog.com/2014/04/average-is-over/"
+    status: "ok"
+    minutes: 8
+    moods: [nerdy]
+    topic: "work"
+    format: "article"
+    gist: "Tyler Cowen's case that workers must complement machines to thrive"
+    list: "Mar 25, 2017"
+  - id: 310
+    title: "How foreign aid helps Americans"
+    url: "https://www.gatesnotes.com/Development/How-Foreign-Aid-Helps-Americans"
+    status: "dead"
+    minutes: 7
+    moods: [curious]
+    topic: "society"
+    format: "article"
+    gist: "Bill Gates on how US foreign aid also benefits Americans"
+    list: "Mar 25, 2017"
+  - id: 311
+    title: "The real Casanova"
+    url: "https://aeon.co/essays/is-there-more-to-the-legendary-lover-than-his-reputation"
+    status: "ok"
+    minutes: 14
+    moods: [curious]
+    topic: "culture"
+    format: "essay"
+    gist: "A biographer shows Casanova as a complex self-made figure beyond the seducer myth"
+    list: "Mar 25, 2017"
+  - id: 312
+    title: "The Patriot missile failure"
+    url: "https://www-users.cse.umn.edu/~arnold/disasters/patriot.html"
+    old_url: "http://www-users.math.umn.edu/~arnold/disasters/patriot.html"
+    status: "ok"
+    minutes: 3
+    moods: [curious, light]
+    topic: "tech"
+    format: "article"
+    gist: "How a clock rounding error in a 1991 Patriot battery let a Scud get through"
+    note: "The concept of overflow in computer science"
+    list: "Mar 25, 2017"
+  - id: 313
+    title: "Why Mahatma Gandhi is so evil in Civilization (the game)"
+    url: "https://qz.com/india/292240/this-is-why-mahatma-gandhi-is-so-evil-in-civilization"
+    old_url: "https://qz.com/292240/this-is-why-mahatma-gandhi-is-so-evil-in-civilization/"
+    status: "ok"
+    minutes: 1
+    moods: [light]
+    topic: "tech"
+    format: "article"
+    gist: "How a low aggression score and a game quirk made Gandhi nuke-happy in Civilization"
+    note: "The concept of overflow in computer science"
+    list: "Mar 25, 2017"
+    recovered: true
+  - id: 314
+    title: "Do algorithms beat us at complex decision making?"
+    url: "https://fs.blog/algorithms-complex-decision-making/"
+    old_url: "https://www.farnamstreetblog.com/2017/03/algorithms-complex-decision-making/"
+    status: "ok"
+    minutes: 7
+    moods: [sharp]
+    topic: "mind"
+    format: "article"
+    gist: "Simple formulas often beat expert judgment in noisy, low-validity fields"
+    list: "Mar 25, 2017"
+  - id: 315
+    title: "Searching for the algorithms underlying life"
+    url: "https://www.quantamagazine.org/20160128-ecorithm-computers-and-life/"
+    status: "ok"
+    minutes: 9
+    moods: [curious]
+    topic: "science"
+    format: "article"
+    gist: "Interview with Leslie Valiant on ecorithms linking learning and evolution"
+    list: "Mar 25, 2017"
+  - id: 316
+    title: "6 algorithms to improve your life"
+    url: "http://www.wnyc.org/story/algorithms-practical-efficiency/"
+    status: "ok"
+    minutes: 3
+    moods: [push, sharp]
+    topic: "mind"
+    format: "article"
+    gist: "Six everyday tips from computer science algorithms, with a podcast episode"
+    list: "Mar 25, 2017"
+  - id: 317
+    title: "This Googler explains how to design your time rather than manage it"
+    url: "https://www.fastcompany.com/3057847/this-googler-explains-how-to-design-your-time-rather-than-"
+    status: "ok"
+    minutes: 5
+    moods: [push]
+    topic: "work"
+    format: "article"
+    gist: "A Google coach on sorting work into four types to design your time"
+    note: "Link was cut short on the old blog"
+    list: "Mar 25, 2017"
+  - id: 318
+    title: "How arrogance can make even an obnoxious person popular"
+    url: "https://aeon.co/ideas/how-arrogance-can-make-even-an-obnoxious-person-popular"
+    status: "ok"
+    minutes: 5
+    moods: [curious, light]
+    topic: "culture"
+    format: "essay"
+    gist: "An anthropologist on why a boastful Papua New Guinea villager was well liked"
+    list: "Mar 25, 2017"
+  - id: 319
+    title: "The productivity paradox"
+    url: "https://medium.com/@ryanavent_93844/the-productivity-paradox-aaf05e5e4aad"
+    status: "ok"
+    minutes: 7
+    moods: [nerdy]
+    topic: "business"
+    format: "essay"
+    gist: "Cheap abundant labour, not weak tech, explains slow productivity and pay growth"
+    list: "Mar 25, 2017"
+  - id: 320
+    title: "Flipkart, Ola & Government Protection: An Alternate View"
+    url: "https://yourstory.com/2016/12/flipkart-ola-and-government-protection"
+    old_url: "https://foundersfirst.in/flipkart-ola-government-protection-an-alternate-view-7600f5945b52"
+    status: "ok"
+    minutes: 7
+    moods: [nerdy]
+    topic: "business"
+    format: "essay"
+    gist: "An Ola investor argues Indian startups want a level field, not protection"
+    note: "Republished copy on another site, same author"
+    list: "Mar 25, 2017"
+    recovered: true
+  - id: 321
+    title: "Competition, Cooperation and the Selfish Gene"
+    url: "https://fs.blog/richard-dawkins-selfish-gene/"
+    old_url: "https://www.farnamstreetblog.com/2017/03/richard-dawkins-selfish-gene/"
+    status: "ok"
+    minutes: 6
+    moods: [sharp]
+    topic: "science"
+    format: "article"
+    gist: "Cooperation and competition coexist at every level of living systems and teams"
+    list: "Mar 18, 2017"
+  - id: 322
+    title: "Multiplicative Systems"
+    url: "https://www.farnamstreetblog.com/2016/08/mental-model-multiplicative-systems/"
+    status: "ok"
+    minutes: 5
+    moods: [sharp]
+    topic: "mind"
+    format: "article"
+    gist: "In multiplicative systems one zero wipes out everything, unlike additive ones"
+    list: "Mar 18, 2017"
+  - id: 323
+    title: "Why you should move fast and break things"
+    url: "https://taylorpearson.me/fast/"
+    status: "ok"
+    minutes: 9
+    moods: [sharp, push]
+    topic: "mind"
+    format: "essay"
+    gist: "Act at about 70% confidence; speed beats perfection when mistakes are reversible"
+    list: "Mar 18, 2017"
+  - id: 324
+    title: "Amazon using the same concept to beat Google"
+    url: "http://www.vox.com/new-money/2016/12/28/13889840/amazon-innovation-google-apple"
+    status: "unverified"
+    minutes: 9
+    moods: [nerdy]
+    topic: "business"
+    format: "article"
+    gist: "How Amazon's approach to experimenting and new bets lets it outpace Google and Apple"
+    list: "Mar 18, 2017"
+  - id: 325
+    title: "Must know scientific concepts"
+    url: "https://fs.blog/scientific-concepts-know/"
+    old_url: "https://www.farnamstreetblog.com/2017/03/scientific-concepts-know/"
+    status: "ok"
+    minutes: 13
+    moods: [curious]
+    topic: "science"
+    format: "article"
+    gist: "Favourite answers from Edge.org on scientific ideas everyone should know"
+    list: "Mar 18, 2017"
+  - id: 326
+    title: "Fact posts: How and Why"
+    url: "http://lesswrong.com/lw/o7a/fact_posts_how_and_why/"
+    status: "ok"
+    minutes: 5
+    moods: [sharp]
+    topic: "mind"
+    format: "essay"
+    gist: "Building opinions by gathering raw data from reliable sources and writing it up"
+    list: "Mar 18, 2017"
+  - id: 327
+    title: "Machiavelli’s advice for nice guys"
+    url: "https://www.theschooloflife.com/article/machiavellis-advice-for-nice-guys/"
+    old_url: "http://www.thebookoflife.org/machiavellis-advice-for-nice-guys/"
+    status: "ok"
+    minutes: 3
+    moods: [sharp]
+    topic: "life"
+    format: "essay"
+    gist: "Why good people need some of the hard-nosed effectiveness Machiavelli described"
+    list: "Mar 18, 2017"
+    recovered: true
+  - id: 328
+    title: "I was a stressed-out workaholic. Then I realized one fear was at the root of my problems"
+    url: "https://qz.com/918140/i-was-a-stressed-out-workaholic-then-i-realized-that-one-fear-was-at-the-root-of-my-problems/"
+    status: "ok"
+    minutes: 10
+    moods: [reflective]
+    topic: "work"
+    format: "essay"
+    gist: "A finance worker traces his overwork and stress back to a fear of death"
+    list: "Mar 18, 2017"
+  - id: 329
+    title: "The good wife"
+    url: "http://torontolife.com/city/life/forced-marriage-samra-zafar/"
+    status: "ok"
+    minutes: 17
+    moods: [reflective]
+    topic: "life"
+    format: "essay"
+    gist: "A forced-marriage survivor in Canada recounts abuse and escaping through education"
+    list: "Mar 18, 2017"
+    heavy: true
+  - id: 330
+    title: "Self-driving cars can’t cure traffic, but economics can"
+    url: "https://www.nytimes.com/2017/03/08/upshot/self-driving-cars-cant-cure-traffic-but-economics-can.html"
+    status: "unverified"
+    minutes: 6
+    moods: [nerdy]
+    topic: "society"
+    format: "article"
+    gist: "Why autonomous cars alone won't end congestion and how road pricing could"
+    list: "Mar 18, 2017"
+  - id: 331
+    title: "The body is the missing link for truly intelligent machines"
+    url: "https://aeon.co/ideas/the-body-is-the-missing-link-for-truly-intelligent-machines"
+    status: "ok"
+    minutes: 7
+    moods: [curious]
+    topic: "tech"
+    format: "essay"
+    gist: "True machine intelligence may need a body, since cognition is rooted in biology"
+    list: "Mar 18, 2017"
+  - id: 332
+    title: "Dark genius: how programmers at Uber, Volkswagen and Zenefits helped their employers break the law"
+    url: "https://www.freecodecamp.org/news/dark-genius-how-programmers-at-uber-volkswagen-and-zenefits-helped-their-employers-break-the-law-b7a7939c6591"
+    old_url: "https://medium.freecodecamp.com/dark-genius-how-programmers-at-uber-volkswagen-and-zenefits-helped-their-employers-break-the-law-b7a7939c6591"
+    status: "ok"
+    minutes: 4
+    moods: [nerdy]
+    topic: "tech"
+    format: "article"
+    gist: "How Uber, Zenefits and Volkswagen used hidden code to evade regulators"
+    list: "Mar 18, 2017"
+  - id: 333
+    title: "The future of not working"
+    url: "https://www.nytimes.com/2017/02/23/magazine/universal-income-global-inequality.html"
+    status: "unverified"
+    minutes: 27
+    moods: [curious]
+    topic: "society"
+    format: "article"
+    gist: "Long magazine feature on a universal basic income trial with villagers in Kenya"
+    list: "Mar 18, 2017"

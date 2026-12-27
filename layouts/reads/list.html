@@ -1,0 +1,230 @@
+{{ define "main" }}
+{{- $all := .Site.Data.reads.reads -}}
+{{- $live := where $all "status" "!=" "dead" -}}
+{{- $dead := where $all "status" "dead" -}}
+{{- $moods := slice "curious" "sharp" "nerdy" "light" "reflective" "push" -}}
+{{- $moodLabels := dict "curious" "curious" "sharp" "want to think sharper" "nerdy" "nerding out on tech & business" "light" "something light" "reflective" "reflective" "push" "need a push" -}}
+{{- $topics := slice "mind" "tech" "business" "life" "science" "society" "work" "culture" "sport" -}}
+{{- $topicLabels := dict "mind" "mind & decisions" "tech" "tech" "business" "business & money" "life" "life & love" "science" "science & maths" "society" "society" "work" "work & productivity" "culture" "culture & history" "sport" "sport" -}}
+
+<article class="reads">
+
+  <header class="reads-hero">
+    <p class="reads-kicker">a reading diet, revived</p>
+    <h1 class="reads-title">what should i read?</h1>
+    <p class="reads-lede">In 2017 I sent out a weekly reading list called Reading Diet. These are all the links from it, checked and tagged. Tell me your mood and how much time you have, and I'll hand you a few.</p>
+    <ul class="reads-stats">
+      <li><strong>{{ len $live }}</strong> reads</li>
+      <li><strong>{{ len $topics }}</strong> topics</li>
+      <li><strong>22</strong> old lists</li>
+    </ul>
+  </header>
+
+  <section class="reads-pick" aria-labelledby="pick-heading">
+    <h2 id="pick-heading" class="reads-h2">i'm feeling</h2>
+    <div class="chip-row" role="group" aria-label="Mood" id="mood-row">
+      <button type="button" class="chip is-on" data-mood="any" aria-pressed="true">anything</button>
+      {{ range $moods }}<button type="button" class="chip" data-mood="{{ . }}" aria-pressed="false">{{ index $moodLabels . }}</button>{{ end }}
+    </div>
+    <h2 class="reads-h2 reads-h2-tight">and i have</h2>
+    <div class="chip-row" role="group" aria-label="Time" id="time-row">
+      <button type="button" class="chip" data-time="5" aria-pressed="false">5 minutes</button>
+      <button type="button" class="chip is-on" data-time="15" aria-pressed="true">15 minutes</button>
+      <button type="button" class="chip" data-time="30" aria-pressed="false">half an hour</button>
+      <button type="button" class="chip" data-time="90" aria-pressed="false">a long sit</button>
+    </div>
+    <div class="pick-actions">
+      <button type="button" id="pick-go" class="pick-go">give me something to read</button>
+      <button type="button" id="pick-again" class="pick-again" hidden>shuffle</button>
+    </div>
+    <ol id="picks" class="picks" aria-live="polite"></ol>
+    <p id="picks-empty" class="reads-empty" hidden>Nothing fits that yet. Try more time or another mood.</p>
+    <p class="reads-small"><span id="done-count">0</span> marked as read on this device. <button type="button" id="done-reset" class="linkish">clear</button></p>
+  </section>
+
+  <section class="reads-browse" aria-labelledby="browse-heading">
+    <h2 id="browse-heading" class="reads-h2">the whole pantry</h2>
+    <div class="reads-filters">
+      <div class="chip-row" role="group" aria-label="Filter by topic">
+        <button type="button" class="chip is-on" data-topic="all" aria-pressed="true">every topic</button>
+        {{ range $topics }}
+        <button type="button" class="chip" data-topic="{{ . }}" aria-pressed="false">{{ index $topicLabels . }} <span class="chip-count">{{ len (where $live "topic" .) }}</span></button>
+        {{ end }}
+      </div>
+      <input type="search" id="reads-search" class="reads-search" placeholder="search a title or idea" aria-label="Search reads">
+    </div>
+    <ul class="read-list" id="read-list">
+      {{ range sort $live "minutes" }}
+      <li class="read-row" data-topic="{{ .topic }}" data-text="{{ lower (printf "%s %s" .title .gist) }}">
+        <a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a>
+        <span class="read-meta">{{ .minutes }} min · {{ index $topicLabels .topic }}{{ if eq .status "unverified" }} · <span title="This site blocks automated checks or has a paywall">may be paywalled</span>{{ end }}</span>
+      </li>
+      {{ end }}
+    </ul>
+    <p id="reads-empty" class="reads-empty" hidden>Nothing matches that.</p>
+
+    <details class="reads-gone">
+      <summary>{{ len $dead }} reads that have disappeared since 2017</summary>
+      <p class="reads-small">These pages are gone and I couldn't find a new home for them. An old copy may still be on the Wayback Machine.</p>
+      <ul>
+        {{ range $dead }}
+        <li>{{ .title }} <a class="reads-small" href="https://web.archive.org/web/2017*/{{ .url }}" target="_blank" rel="noopener">look for an old copy</a></li>
+        {{ end }}
+      </ul>
+    </details>
+  </section>
+
+  <script id="reads-data" type="application/json">{{ $live | jsonify | safeJS }}</script>
+</article>
+
+<style>
+.reads [hidden] { display: none !important; }
+.reads { --ink:#383838; --accent:#2bbc8a; --paper:#fffdf7; }
+.reads-hero { margin: 1.5rem 0 2rem; }
+.reads-kicker { text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; color: #8c8c8c; margin: 0; }
+.reads-title { font-size: 2.4rem; line-height: 1.1; margin: .3rem 0 .6rem; }
+.reads-title::after { content: ""; display: block; width: 3.5rem; height: 4px; background: var(--accent); margin-top: .6rem; border-radius: 2px; }
+.reads-lede { margin: 0 0 1rem; max-width: 36rem; }
+.reads-stats { list-style: none; padding: 0; margin: 0; display: flex; gap: 1.25rem; flex-wrap: wrap; font-size: .85rem; color: #666; }
+.reads-stats strong { font-size: 1.3rem; color: var(--ink); margin-right: .2rem; }
+.reads-h2 { font-size: 1.1rem; margin: 2.5rem 0 .8rem; }
+.reads-h2-tight { margin-top: 1.2rem; }
+.reads-pick { border: 1px dashed #bbb; border-radius: 10px; padding: 1rem 1.1rem 1.2rem; background: #fafafa; }
+.reads-pick .reads-h2:first-child { margin-top: 0; }
+.chip-row { display: flex; flex-wrap: wrap; gap: .4rem; }
+.chip { font: inherit; font-size: .82rem; cursor: pointer; border: 1px solid #ccc; background: #fff; color: var(--ink); border-radius: 999px; padding: .3rem .75rem; display: inline-flex; align-items: center; gap: .35rem; }
+.chip:hover { border-color: #888; }
+.chip.is-on { background: var(--ink); color: #fff; border-color: var(--ink); }
+.chip-count { opacity: .6; }
+.pick-actions { display: flex; gap: .6rem; margin-top: 1.2rem; flex-wrap: wrap; }
+.pick-go, .pick-again { font: inherit; cursor: pointer; border-radius: 6px; padding: .5rem .95rem; }
+.pick-go { background: var(--ink); color: #fff; border: 1px solid var(--ink); }
+.pick-go:hover { background: var(--accent); border-color: var(--accent); }
+.pick-again { background: transparent; border: 1px solid #ccc; color: var(--ink); }
+.picks { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; gap: .8rem; }
+.pick-card { background: var(--paper); border: 1px solid #ececec; border-left: 4px solid var(--accent); border-radius: 8px; padding: .85rem 1rem; animation: drop .35s ease-out; }
+.pick-card.is-done { opacity: .55; }
+@keyframes drop { from { transform: translateY(-8px); opacity: 0; } to { transform: none; opacity: 1; } }
+.pick-top { display: flex; gap: .5rem; flex-wrap: wrap; font-size: .72rem; color: #777; text-transform: uppercase; letter-spacing: .06em; }
+.pick-title { display: block; font-size: 1.08rem; font-weight: bold; margin: .35rem 0 .25rem; }
+.pick-gist { margin: 0; font-size: .88rem; }
+.pick-foot { display: flex; justify-content: space-between; align-items: center; gap: .6rem; margin-top: .55rem; font-size: .78rem; color: #777; flex-wrap: wrap; }
+.tag { font-size: .7rem; color: #777; border: 1px solid #ddd; border-radius: 4px; padding: .05rem .4rem; text-transform: none; letter-spacing: 0; }
+.tag-warn { color: #b35c00; border-color: #e9c08f; }
+.linkish { font: inherit; background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; cursor: pointer; }
+.reads-filters { display: grid; gap: .6rem; margin-bottom: 1rem; }
+.reads-search { font: inherit; font-size: .85rem; padding: .45rem .6rem; border: 1px solid #ccc; border-radius: 6px; max-width: 22rem; }
+.read-list { list-style: none; padding: 0; margin: 0; }
+.read-row { padding: .45rem 0; border-bottom: 1px solid #eee; display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; }
+.read-meta { font-size: .75rem; color: #888; white-space: nowrap; }
+.reads-gone { margin-top: 1.5rem; font-size: .88rem; }
+.reads-gone summary { cursor: pointer; color: #777; }
+.reads-small { font-size: .78rem; color: #777; }
+.reads-empty { color: #777; font-style: italic; }
+@media (max-width: 480px) { .reads-title { font-size: 1.9rem; } .read-row { flex-direction: column; gap: .1rem; } .read-meta { white-space: normal; } }
+@media (prefers-reduced-motion: reduce) { .pick-card { animation: none; } }
+</style>
+
+<script>
+(function () {
+  var reads = JSON.parse(document.getElementById('reads-data').textContent);
+  var moodLabels = { curious: 'curious', sharp: 'think sharper', nerdy: 'tech & business', light: 'light', reflective: 'reflective', push: 'a push' };
+  var KEY = 'reads-done-v1';
+  var done = {};
+  try { done = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
+  function saveDone() { try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {} updateCount(); }
+  function updateCount() { document.getElementById('done-count').textContent = Object.keys(done).length; }
+  updateCount();
+
+  var state = { mood: 'any', time: 15 };
+  function wire(rowId, attr, cb) {
+    var chips = document.querySelectorAll('#' + rowId + ' .chip');
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        chips.forEach(function (o) { o.classList.remove('is-on'); o.setAttribute('aria-pressed', 'false'); });
+        chip.classList.add('is-on'); chip.setAttribute('aria-pressed', 'true');
+        cb(chip.dataset[attr]);
+      });
+    });
+  }
+  wire('mood-row', 'mood', function (v) { state.mood = v; if (shown.length) pick(); });
+  wire('time-row', 'time', function (v) { state.time = parseInt(v, 10); if (shown.length) pick(); });
+
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  var shown = [];
+  function pick() {
+    var budget = state.time;
+    var pool = reads.filter(function (r) {
+      if (done[r.id]) return false;
+      if (r.minutes > budget) return false;
+      if (state.mood === 'light' && r.heavy) return false;
+      return state.mood === 'any' || r.moods.indexOf(state.mood) !== -1;
+    });
+    // prefer reads that use the time well, then fill up with shorter ones
+    var floor = budget >= 90 ? 12 : Math.ceil(budget * 0.3);
+    var good = shuffle(pool.filter(function (r) { return r.minutes >= floor; }));
+    var rest = shuffle(pool.filter(function (r) { return r.minutes < floor; }));
+    var fresh = function (r) { return shown.indexOf(r.id) === -1; };
+    var ordered = good.filter(fresh).concat(rest.filter(fresh), good.filter(function (r) { return !fresh(r); }), rest.filter(function (r) { return !fresh(r); }));
+    var picks = ordered.slice(0, 3);
+    shown = picks.map(function (r) { return r.id; });
+    render(picks);
+  }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function render(picks) {
+    var list = document.getElementById('picks'); list.innerHTML = '';
+    document.getElementById('picks-empty').hidden = picks.length !== 0;
+    document.getElementById('pick-again').hidden = picks.length === 0;
+    picks.forEach(function (r) {
+      var li = el('li', 'pick-card');
+      var top = el('div', 'pick-top');
+      top.appendChild(el('span', null, r.minutes + ' min'));
+      r.moods.forEach(function (m) { top.appendChild(el('span', 'tag', moodLabels[m])); });
+      if (r.heavy) top.appendChild(el('span', 'tag tag-warn', 'heavy read'));
+      li.appendChild(top);
+      var a = el('a', 'pick-title', r.title); a.href = r.url; a.target = '_blank'; a.rel = 'noopener';
+      li.appendChild(a);
+      li.appendChild(el('p', 'pick-gist', r.gist));
+      var foot = el('div', 'pick-foot');
+      var meta = 'from the list of ' + r.list;
+      if (r.note) meta += ' · ' + r.note;
+      if (r.status === 'unverified') meta += ' · may be paywalled';
+      foot.appendChild(el('span', null, meta));
+      var b = el('button', 'linkish', done[r.id] ? 'read ✓' : 'mark as read');
+      b.type = 'button';
+      b.addEventListener('click', function () {
+        if (done[r.id]) { delete done[r.id]; b.textContent = 'mark as read'; li.classList.remove('is-done'); }
+        else { done[r.id] = 1; b.textContent = 'read ✓'; li.classList.add('is-done'); }
+        saveDone();
+      });
+      foot.appendChild(b);
+      li.appendChild(foot);
+      list.appendChild(li);
+    });
+  }
+  document.getElementById('pick-go').addEventListener('click', pick);
+  document.getElementById('pick-again').addEventListener('click', pick);
+  document.getElementById('done-reset').addEventListener('click', function () { done = {}; saveDone(); });
+
+  var browse = { topic: 'all', q: '' };
+  var rows = Array.prototype.slice.call(document.querySelectorAll('.read-row'));
+  function applyBrowse() {
+    var n = 0;
+    rows.forEach(function (row) {
+      var ok = (browse.topic === 'all' || row.dataset.topic === browse.topic) && (!browse.q || row.dataset.text.indexOf(browse.q) !== -1);
+      row.hidden = !ok; if (ok) n++;
+    });
+    document.getElementById('reads-empty').hidden = n !== 0;
+  }
+  var tchips = document.querySelectorAll('.chip[data-topic]');
+  tchips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      tchips.forEach(function (o) { o.classList.remove('is-on'); o.setAttribute('aria-pressed', 'false'); });
+      chip.classList.add('is-on'); chip.setAttribute('aria-pressed', 'true');
+      browse.topic = chip.dataset.topic; applyBrowse();
+    });
+  });
+  document.getElementById('reads-search').addEventListener('input', function (e) { browse.q = e.target.value.trim().toLowerCase(); applyBrowse(); });
+})();
+</script>
+{{ end }}
