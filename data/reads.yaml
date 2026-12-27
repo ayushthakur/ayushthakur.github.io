@@ -5457,9 +5457,10 @@ more:
     list: "25ftw #6, Oct 29, 2018"
   - id: 1128
     title: "Hemingway, a Lost Suitcase, and the Recipe for Stupidity"
+    url: "https://fs.blog/2018/10/hemingway-suitcase/"
     site: "fs.blog"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [sharp]
     topic: "mind"
@@ -7256,9 +7257,10 @@ more:
     list: "25ftw #12, Dec 10, 2018"
   - id: 1277
     title: "The Glamorous, Sexist History of the Women’s Restroom Lounge"
+    url: "https://www.citylab.com/design/2018/12/history-womens-bathroom-design-lounge/576742/"
     site: "citylab.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [curious]
     topic: "culture"
@@ -7483,9 +7485,10 @@ more:
     list: "25ftw #13, Dec 17, 2018"
   - id: 1296
     title: "Notes on Hard Choices, Fredkin's Paradox and understanding if Ethics is a Waste of Time?"
+    url: "https://blog.uehiro.ox.ac.uk/2018/12/hard-choices-fredkins-paradox-and-is-ethics-a-waste-of-time/"
     site: "blog.practicalethics.ox.ac.uk"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [sharp]
     topic: "mind"
@@ -17195,9 +17198,10 @@ more:
     list: "25ftw #47, Aug 19, 2019"
   - id: 2119
     title: "To End Food Waste, Change Needs To Begin At Home"
+    url: "https://www.npr.org/sections/thesalt/2014/11/17/364172105/to-end-food-waste-change-needs-to-begin-at-home"
     site: "npr.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [curious, push]
     topic: "science"
@@ -17481,9 +17485,10 @@ more:
     heavy: true
   - id: 2143
     title: "Dostoyevsky on Why There Are No Bad People"
+    url: "https://www.themarginalian.org/2014/12/02/dostoyevsky-good-fellows/"
     site: "brainpickings.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [reflective]
     topic: "culture"
@@ -17492,9 +17497,10 @@ more:
     list: "25ftw #48, Aug 26, 2019"
   - id: 2144
     title: "Why sexual desire is objectifying – and hence morally wrong"
+    url: "https://aeon.co/ideas/why-sexual-desire-is-objectifying-and-hence-morally-wrong"
     site: "aeon.co"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 12
     moods: [sharp]
     topic: "life"
@@ -17503,9 +17509,10 @@ more:
     list: "25ftw #48, Aug 26, 2019"
   - id: 2145
     title: "Why Are Some Billionaires Still Greedy for More?"
+    url: "https://www.huffingtonpost.com/allen-frances/why-are-some-billionaires_b_4150344.html"
     site: "huffpost.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [sharp]
     topic: "business"
@@ -17525,9 +17532,10 @@ more:
     list: "25ftw #48, Aug 26, 2019"
   - id: 2147
     title: "Origins of Greed and Fear and their interactions with investing"
+    url: "https://collabfund.com/blog/origins-of-greed-and-fear/"
     site: "collaborativefund.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [nerdy, sharp]
     topic: "business"
@@ -17536,9 +17544,10 @@ more:
     list: "25ftw #48, Aug 26, 2019"
   - id: 2148
     title: "What it is really like to suffer from schizophrenic paranoia"
+    url: "https://aeon.co/essays/what-it-is-really-like-to-suffer-from-schizophrenic-paranoia"
     site: "aeon.co"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 12
     moods: [reflective]
     topic: "mind"
@@ -17547,9 +17556,10 @@ more:
     list: "25ftw #48, Aug 26, 2019"
   - id: 2149
     title: "From the Greeks to Instagram: The Secret History of the Flower Crown"
+    url: "https://pictorial.jezebel.com/from-the-greeks-to-instagram-the-secret-history-of-the-1835094280"
     site: "pictorial.jezebel.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [curious, light]
     topic: "culture"
@@ -17701,9 +17711,10 @@ more:
     list: "25ftw #48, Aug 26, 2019"
   - id: 2163
     title: "How did usury stop being a sin and become respectable finance?"
+    url: "https://aeon.co/essays/how-did-usury-stop-being-a-sin-and-become-respectable-finance"
     site: "aeon.co"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 12
     moods: [curious, nerdy]
     topic: "business"
@@ -17712,9 +17723,10 @@ more:
     list: "25ftw #48, Aug 26, 2019"
   - id: 2164
     title: "The Seven Deadly Sins of AI Predictions"
+    url: "https://medium.com/mit-technology-review/the-seven-deadly-sins-of-ai-predictions-9d14e1f21fc5"
     site: "medium.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 15
     moods: [nerdy, sharp]
     topic: "tech"
@@ -17756,9 +17768,10 @@ more:
     list: "25ftw #49, Sep 2, 2019"
   - id: 2168
     title: "Love of Life: Albert Camus on Happiness, Despair, the Art of Awareness, and Why We Travel"
+    url: "https://www.themarginalian.org/2015/11/30/albert-camus-travel-lyrical-critical-essays/"
     site: "brainpickings.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [reflective]
     topic: "life"
@@ -17778,9 +17791,10 @@ more:
     list: "25ftw #49, Sep 2, 2019"
   - id: 2170
     title: "How to Travel: 21 Contrarian Rules"
+    url: "https://tim.blog/2013/07/14/how-to-travel-21-contrarian-rules/"
     site: "tim.blog"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 10
     moods: [light, push]
     topic: "life"
@@ -17888,9 +17902,10 @@ more:
     list: "25ftw #49, Sep 2, 2019"
   - id: 2180
     title: "Why is airport food so expensive?"
+    url: "https://thehustle.co/airport-food-expensive"
     site: "thehustle.co"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [nerdy, curious]
     topic: "business"
@@ -17899,9 +17914,10 @@ more:
     list: "25ftw #49, Sep 2, 2019"
   - id: 2181
     title: "We have a new word for that feeling when travel makes everything new"
+    url: "https://aeon.co/ideas/we-have-a-new-word-for-that-feeling-when-travel-makes-everything-new"
     site: "aeon.co"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [reflective]
     topic: "life"
@@ -17932,9 +17948,10 @@ more:
     list: "25ftw #49, Sep 2, 2019"
   - id: 2184
     title: "What Long-Distance Trains Teach Us About Public Space in America"
+    url: "https://nextcity.org/urbanist-news/what-long-distance-trains-teach-us-about-public-space-in-america"
     site: "nextcity.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [reflective]
     topic: "society"
@@ -17976,9 +17993,10 @@ more:
     list: "25ftw #49, Sep 2, 2019"
   - id: 2188
     title: "All the Things You're Doing Wrong When You Travel, According to Anthony Bourdain"
+    url: "https://money.com/anthony-bourdain-advice-great-travel/"
     site: "money.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [light]
     topic: "life"
@@ -17987,9 +18005,10 @@ more:
     list: "25ftw #49, Sep 2, 2019"
   - id: 2189
     title: "How Religious Restrictions Have Risen Around the World"
+    url: "https://www.pewresearch.org/religion/2019/07/15/a-closer-look-at-how-religious-restrictions-have-risen-around-the-world.md"
     site: "pewforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [curious]
     topic: "society"
@@ -18075,9 +18094,10 @@ more:
     list: "25ftw #50, Sep 9, 2019"
   - id: 2197
     title: "Terrorists don’t kill for their religion. It’s something else entirely"
+    url: "https://www.weforum.org/stories/2017/07/terrorist-extremists-dont-kill-for-islam-or-christianity/"
     site: "weforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [reflective]
     topic: "society"
@@ -18098,9 +18118,10 @@ more:
     list: "25ftw #50, Sep 9, 2019"
   - id: 2199
     title: "Why do hotels still put a Bible in the nightstand?"
+    url: "https://mic.com/articles/182597/why-do-hotels-still-put-a-bible-in-the-nightstand"
     site: "mic.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 4
     moods: [curious, light]
     topic: "culture"
@@ -18153,9 +18174,10 @@ more:
     list: "25ftw #50, Sep 9, 2019"
   - id: 2204
     title: "The World's Newest Major Religion: No Religion"
+    url: "https://www.nationalgeographic.com/culture/article/160422-atheism-agnostic-secular-nones-rising-religion"
     site: "nationalgeographic.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [curious, reflective]
     topic: "society"
@@ -18175,9 +18197,10 @@ more:
     list: "25ftw #50, Sep 9, 2019"
   - id: 2206
     title: "These are all the world's major religions in one map"
+    url: "https://weforum.org/agenda/2019/03/this-is-the-best-and-simplest-world-map-of-religions"
     site: "weforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 4
     moods: [curious, light]
     topic: "culture"
@@ -18230,9 +18253,10 @@ more:
     list: "25ftw #50, Sep 9, 2019"
   - id: 2211
     title: "Against all odds: Meet India's happy interfaith couples"
+    url: "https://www.aljazeera.com/features/2018/6/25/against-all-odds-meet-indias-happy-interfaith-couples"
     site: "aljazeera.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 10
     moods: [reflective]
     topic: "life"
@@ -18241,9 +18265,10 @@ more:
     list: "25ftw #50, Sep 9, 2019"
   - id: 2212
     title: "The Age Gap in Religion Around the World"
+    url: "https://www.pewresearch.org/religion/2018/06/13/the-age-gap-in-religion-around-the-world/"
     site: "pewforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [curious]
     topic: "society"
@@ -18296,9 +18321,10 @@ more:
     list: "25ftw #51, Sep 16, 2019"
   - id: 2217
     title: "The Fascinating Science of How Trees Communicate, Animated"
+    url: "https://www.themarginalian.org/2019/07/10/trees-ted-ed/"
     site: "brainpickings.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [curious, light]
     topic: "science"
@@ -18329,9 +18355,10 @@ more:
     list: "25ftw #51, Sep 16, 2019"
   - id: 2220
     title: "The Communication We Share with Apes"
+    url: "https://nautil.us/the-communication-we-share-with-apes-237540"
     site: "nautil.us"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 12
     moods: [curious]
     topic: "science"
@@ -18384,9 +18411,10 @@ more:
     list: "25ftw #51, Sep 16, 2019"
   - id: 2225
     title: "Levels of communication"
+    url: "https://www.lesswrong.com/posts/gs8bZCmaWqDaus7Dr/levels-of-communication"
     site: "lesswrong.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [sharp]
     topic: "mind"
@@ -18395,9 +18423,10 @@ more:
     list: "25ftw #51, Sep 16, 2019"
   - id: 2226
     title: "The Pyramid Principle - Lessons from McKinsey"
+    url: "https://medium.com/lessons-from-mckinsey/f0885dd3c5c7"
     site: "medium.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [sharp, nerdy]
     topic: "work"
@@ -18417,9 +18446,10 @@ more:
     list: "25ftw #51, Sep 16, 2019"
   - id: 2228
     title: "Seeming and Being Empathetic"
+    url: "https://slatestarcodex.com/2014/02/08/seeming-and-being-empathetic/"
     site: "slatestarcodex.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 10
     moods: [sharp]
     topic: "mind"
@@ -18461,9 +18491,10 @@ more:
     list: "25ftw #51, Sep 16, 2019"
   - id: 2232
     title: "A Big Data Approach to Public Speaking"
+    url: "https://www.gsb.stanford.edu/insights/big-data-approach-public-speaking"
     site: "gsb.stanford.edu"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [push, sharp]
     topic: "work"
@@ -18561,9 +18592,10 @@ more:
     list: "25ftw #52, Sep 23, 2019"
   - id: 2241
     title: "The importance of being lonely"
+    url: "https://www.newstatesman.com/culture/2014/05/importance-being-lonely"
     site: "newstatesman.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 10
     moods: [reflective]
     topic: "life"
@@ -18583,9 +18615,10 @@ more:
     list: "25ftw #52, Sep 23, 2019"
   - id: 2243
     title: "John Cheever on the Pain of Loneliness and How It Feeds the Beauty and Creative Restlessness of Youth"
+    url: "https://www.themarginalian.org/2017/01/12/john-cheever-loneliness/"
     site: "brainpickings.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [reflective]
     topic: "culture"
@@ -18594,9 +18627,10 @@ more:
     list: "25ftw #52, Sep 23, 2019"
   - id: 2244
     title: "The Adult Guide to Overcome Loneliness and Make Friends"
+    url: "https://www.michaelgregoryii.com/2015/07/adult-guide-overcome-loneliness-and-make-friends/"
     site: "michaelgregoryii.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [push]
     topic: "life"
@@ -18616,9 +18650,10 @@ more:
     list: "25ftw #52, Sep 23, 2019"
   - id: 2246
     title: "Everyone Is Miserable: Here’s What We Can Do About It"
+    url: "https://fastcompany.com/40527184/everyones-miserable-heres-why-and-what-we-can-do-about-it"
     site: "fastcompany.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [reflective]
     topic: "society"
@@ -18649,9 +18684,10 @@ more:
     list: "25ftw #52, Sep 23, 2019"
   - id: 2249
     title: "This Is Why Small Talk Makes Some People So Anxious"
+    url: "https://www.vice.com/en/article/this-is-why-small-talk-makes-some-people-so-anxious/"
     site: "vice.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [push]
     topic: "mind"
@@ -18695,9 +18731,10 @@ more:
     list: "25ftw #52, Sep 23, 2019"
   - id: 2253
     title: "The Legacy Of Blink-182's 'Adam's Song,' An Anthem To Darkness, Loss — And Recovery"
+    url: "https://www.npr.org/2018/10/04/653632962/blink-182-adam-song-american-anthem-darkness-loss-recovery"
     site: "npr.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 10
     moods: [reflective]
     topic: "culture"
@@ -18707,9 +18744,10 @@ more:
     heavy: true
   - id: 2254
     title: "Andy Warhol on Loneliness"
+    url: "https://fs.blog/andy-warhol-on-loneliness/"
     site: "fs.blog"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 3
     moods: [reflective]
     topic: "culture"
@@ -18785,9 +18823,10 @@ more:
     list: "25ftw #52, Sep 23, 2019"
   - id: 2261
     title: "Millennials are the loneliest generation"
+    url: "https://yougov.com/en-us/articles/24577-loneliness-friendship-new-friends-poll-survey"
     site: "today.yougov.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 4
     moods: [reflective]
     topic: "society"
@@ -18796,9 +18835,10 @@ more:
     list: "25ftw #52, Sep 23, 2019"
   - id: 2262
     title: "We Talked to Some of the 11 Percent of Millennials Who 'Always' Feel Lonely"
+    url: "https://www.vice.com/en/article/we-talked-to-people-in-the-11-percent-of-millennials-who-always-feel-lonely/"
     site: "vice.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [reflective]
     topic: "life"
@@ -18818,9 +18858,10 @@ more:
     list: "25ftw #53, Sep 30, 2019"
   - id: 2264
     title: "Uber pitch deck"
+    url: "https://www.slideshare.net/kambosu/uber-pitch-deck"
     site: "slideshare.net"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [nerdy]
     topic: "business"
@@ -18873,9 +18914,10 @@ more:
     list: "25ftw #53, Sep 30, 2019"
   - id: 2270
     title: "Silicon Valley’s Original Sin: The Traitorous Eight"
+    url: "https://medium.com/@gerstenzang/silicon-valleys-original-sin-the-traitorous-eight-b1ba20958cb"
     site: "medium.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [nerdy, curious]
     topic: "culture"
@@ -18918,9 +18960,10 @@ more:
     list: "25ftw #53, Sep 30, 2019"
   - id: 2274
     title: "Silicon Valley Etiquette - Romain Serman"
+    url: "https://medium.com/@romainserman/silicon-valley-etiquette-6934cf6f8f73"
     site: "medium.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [light, nerdy]
     topic: "business"
@@ -18940,9 +18983,10 @@ more:
     list: "25ftw #53, Sep 30, 2019"
   - id: 2276
     title: "Fateful Phone Call Spawned Moore’s Law [Excerpt]"
+    url: "https://www.scientificamerican.com/article/fateful-phone-call-spawned-moore-s-law-excerpt/"
     site: "scientificamerican.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [nerdy, curious]
     topic: "tech"
@@ -18995,9 +19039,10 @@ more:
     list: "25ftw #53, Sep 30, 2019"
   - id: 2281
     title: "Mathematical Model Reveals the Patterns of How Innovations Arise"
+    url: "https://www.technologyreview.com/2017/01/13/154580/mathematical-model-reveals-the-patterns-of-how-innovations-arise/"
     site: "technologyreview.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [curious, nerdy]
     topic: "science"
@@ -19017,9 +19062,10 @@ more:
     list: "25ftw #53, Sep 30, 2019"
   - id: 2283
     title: "How to Be Silicon Valley"
+    url: "https://paulgraham.com/siliconvalley.html"
     site: "paulgraham.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 20
     moods: [nerdy]
     topic: "business"
@@ -19050,9 +19096,10 @@ more:
     list: "25ftw #53, Sep 30, 2019"
   - id: 2286
     title: "How Silicon Valley is evolving and focusing on employees"
+    url: "https://www.nationalgeographic.com/magazine/2019/02/silicon-valley-evolving-focusing-employees"
     site: "nationalgeographic.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 10
     moods: [nerdy]
     topic: "business"
@@ -19116,9 +19163,10 @@ more:
     list: "25ftw #54, Oct 7, 2019"
   - id: 2292
     title: "The Ten Golden Rules of Leadership: Classical Wisdom for Modern Leaders"
+    url: "https://fs.blog/2015/07/golden-rules-of-leadership/"
     site: "fs.blog"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [sharp, push]
     topic: "work"
@@ -19149,9 +19197,10 @@ more:
     list: "25ftw #54, Oct 7, 2019"
   - id: 2295
     title: "Thought Experiment: How Einstein Solved Difficult Problems"
+    url: "https://fs.blog/2017/06/thought-experiment-how-einstein-solved-difficult-problems/"
     site: "fs.blog"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [sharp, curious]
     topic: "mind"
@@ -19171,9 +19220,10 @@ more:
     list: "25ftw #54, Oct 7, 2019"
   - id: 2297
     title: "What Is a ‘Startup Mindset?’ Why We Look For a Bias Toward Action in Our Teammates"
+    url: "https://open.buffer.com/startup-mindset"
     site: "open.buffer.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [push, nerdy]
     topic: "work"
@@ -19193,9 +19243,10 @@ more:
     list: "25ftw #54, Oct 7, 2019"
   - id: 2299
     title: "Isaac Asimov: Integrity over Honesty"
+    url: "https://www.fs.blog/2016/02/integrity-over-honesty/"
     site: "fs.blog"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 3
     moods: [sharp]
     topic: "mind"
@@ -19204,9 +19255,10 @@ more:
     list: "25ftw #54, Oct 7, 2019"
   - id: 2300
     title: "Vegetarian India's secret love affair with chicken"
+    url: "https://qz.com/india/1387151/vegetarian-indias-secret-love-affair-with-chicken/"
     site: "qz.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [curious, light]
     topic: "culture"
@@ -19226,9 +19278,10 @@ more:
     list: "25ftw #54, Oct 7, 2019"
   - id: 2302
     title: "Airplane Etiquette: How to Fly Like a Gentleman"
+    url: "https://www.artofmanliness.com/social/etiquette/how-to-fly-like-a-gentleman/"
     site: "artofmanliness.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [light]
     topic: "life"
@@ -19249,9 +19302,10 @@ more:
     list: "25ftw #54, Oct 7, 2019"
   - id: 2304
     title: "Lesser-Known Trolley Problem Variations"
+    url: "https://www.mcsweeneys.net/articles/lesser-known-trolley-problem-variations"
     site: "mcsweeneys.net"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 3
     moods: [light, sharp]
     topic: "mind"
@@ -19282,9 +19336,10 @@ more:
     list: "25ftw #54, Oct 7, 2019"
   - id: 2307
     title: "The Art of Conversation: Timeless, Timely Do's and Don'ts from 1866"
+    url: "https://www.themarginalian.org/2013/04/17/the-art-of-conversation-martine-etiquette-1866/"
     site: "brainpickings.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [sharp, curious]
     topic: "culture"
@@ -19315,9 +19370,10 @@ more:
     list: "25ftw #54, Oct 7, 2019"
   - id: 2310
     title: "Here's the Philosophy Essay Vox Found Too Upsetting to Publish"
+    url: "https://www.gawkerarchives.com/heres-the-philosophy-essay-vox-found-too-upsetting-to-p-1727243459"
     site: "gawker.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 12
     moods: [sharp]
     topic: "mind"
@@ -19481,9 +19537,10 @@ more:
     list: "25ftw #55, Oct 14, 2019"
   - id: 2325
     title: "The Birth of Breakups"
+    url: "https://newrepublic.com/article/149142/birth-breakups"
     site: "newrepublic.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [reflective, curious]
     topic: "culture"
@@ -19613,9 +19670,10 @@ more:
     list: "25ftw #55, Oct 14, 2019"
   - id: 2337
     title: "Nobody. Understands. Punctuation."
+    url: "https://www.stilldrinking.org/nobody-understands-punctuation"
     site: "stilldrinking.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [light]
     topic: "culture"
@@ -19657,9 +19715,10 @@ more:
     list: "25ftw #56, Oct 21, 2019"
   - id: 2341
     title: "Which countries are best at English as a second language?"
+    url: "https://weforum.org/agenda/2015/11/which-countries-are-best-at-english-as-a-second-language"
     site: "weforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 4
     moods: [curious]
     topic: "society"
@@ -19679,9 +19738,10 @@ more:
     list: "25ftw #56, Oct 21, 2019"
   - id: 2343
     title: "Does the language you speak change your view of the world?"
+    url: "https://weforum.org/agenda/2015/04/how-the-language-you-speak-changes-your-view-of-the-world"
     site: "weforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [curious, sharp]
     topic: "mind"
@@ -19723,9 +19783,10 @@ more:
     list: "25ftw #56, Oct 21, 2019"
   - id: 2347
     title: "English spelling is terrible. Other languages are worse."
+    url: "https://theweek.com/articles/464968/english-spelling-terrible-other-languages-are-worse"
     site: "theweek.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [curious, light]
     topic: "culture"
@@ -19767,9 +19828,10 @@ more:
     list: "25ftw #56, Oct 21, 2019"
   - id: 2351
     title: "These are the most powerful languages in the world"
+    url: "https://weforum.org/agenda/2016/12/these-are-the-most-powerful-languages-in-the-world"
     site: "weforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [curious]
     topic: "culture"
@@ -19789,9 +19851,10 @@ more:
     list: "25ftw #56, Oct 21, 2019"
   - id: 2353
     title: "Are Duolingo Users Actually Learning Anything Useful?"
+    url: "https://www.vice.com/en/article/are-duolingo-users-actually-learning-anything-useful"
     site: "vice.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [curious, nerdy]
     topic: "tech"
@@ -19921,9 +19984,10 @@ more:
     list: "25ftw #57, Oct 28, 2019"
   - id: 2365
     title: "The First Thanksgiving Parades Were Riots"
+    url: "https://www.smithsonianmag.com/smart-news/first-thanksgiving-parades-were-riots-180967256/"
     site: "smithsonianmag.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [curious, light]
     topic: "culture"
@@ -19932,9 +19996,10 @@ more:
     list: "25ftw #57, Oct 28, 2019"
   - id: 2366
     title: "Amazon, Walmart confront India’s slowing economy as holiday season growth stalls"
+    url: "https://techcrunch.com/2019/10/09/amazon-walmart-confront-indias-slowing-economy-as-holiday-season-growth-slows/"
     site: "techcrunch.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [nerdy]
     topic: "business"
@@ -19943,9 +20008,10 @@ more:
     list: "25ftw #57, Oct 28, 2019"
   - id: 2367
     title: "The Lesser-Known Stories about Diwali"
+    url: "https://tell-a-tale.com/the-lesser-known-stories-about-diwali/amp"
     site: "tell-a-tale.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [curious]
     topic: "culture"
@@ -19965,9 +20031,10 @@ more:
     list: "25ftw #57, Oct 28, 2019"
   - id: 2369
     title: "What Singles Day can tell us about how retail is changing in China"
+    url: "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/what-singles-day-can-tell-us-about-how-retail-is-changing-in-china"
     site: "mckinsey.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [nerdy]
     topic: "business"
@@ -19987,9 +20054,10 @@ more:
     list: "25ftw #57, Oct 28, 2019"
   - id: 2371
     title: "China's Singles Day Is About Sexism and Shame"
+    url: "https://www.racked.com/2015/11/10/9705442/singles-day-china-shopping-sexism"
     site: "racked.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [reflective]
     topic: "society"
@@ -20009,9 +20077,10 @@ more:
     list: "25ftw #57, Oct 28, 2019"
   - id: 2373
     title: "Partition Changed India's Food Cultures Forever"
+    url: "https://thewire.in/food/partition-food-punjab-mughlai-bengal"
     site: "thewire.in"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [curious]
     topic: "culture"
@@ -20020,9 +20089,10 @@ more:
     list: "25ftw #57, Oct 28, 2019"
   - id: 2374
     title: "Your Thanksgiving Turkey Is a Quintessentially American Bird"
+    url: "https://www.smithsonianmag.com/science-nature/thanksgiving-turkey-quintessentially-american-bird-immigrant-180957382/"
     site: "smithsonianmag.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [curious]
     topic: "culture"
@@ -20053,9 +20123,10 @@ more:
     list: "25ftw #57, Oct 28, 2019"
   - id: 2377
     title: "What Americans can learn from other food cultures"
+    url: "https://ideas.ted.com/what-americans-can-learn-from-other-food-cultures/"
     site: "ideas.ted.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [curious, reflective]
     topic: "culture"
@@ -20064,9 +20135,10 @@ more:
     list: "25ftw #57, Oct 28, 2019"
   - id: 2378
     title: "Why do we choose to serve our dinner on social media?"
+    url: "https://aeon.co/essays/why-do-we-choose-to-serve-our-dinner-on-social-media"
     site: "aeon.co"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 12
     moods: [reflective]
     topic: "culture"
@@ -20075,9 +20147,10 @@ more:
     list: "25ftw #57, Oct 28, 2019"
   - id: 2379
     title: "How the Formerly Ubiquitous Pumpkin Became a Thanksgiving Treat"
+    url: "https://www.smithsonianmag.com/history/how-formerly-ubiquitous-pumpkin-became-once-year-treat-180970860/"
     site: "smithsonianmag.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [curious]
     topic: "culture"
@@ -20152,9 +20225,10 @@ more:
     list: "25ftw #57, Oct 28, 2019"
   - id: 2386
     title: "How an Unremarkable 'Brunch in the Forest' Turned Into the Thanksgiving We Know"
+    url: "https://www.smithsonianmag.com/smithsonian-institution/how-unremarkable-brunch-forest-turned-thanksgiving-we-know-180970811/"
     site: "smithsonianmag.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [curious]
     topic: "culture"
@@ -20163,9 +20237,10 @@ more:
     list: "25ftw #57, Oct 28, 2019"
   - id: 2387
     title: "Moving up the income ladder takes generations. How many depends on where you live"
+    url: "https://www.weforum.org/stories/2018/08/moving-up-the-income-ladder-takes-generations-how-many-depends-on-where-you-live/"
     site: "weforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [nerdy]
     topic: "society"
@@ -20196,9 +20271,10 @@ more:
     list: "25ftw #58, Nov 4, 2019"
   - id: 2390
     title: "Why Do So Few People Pay Income Tax In India?"
+    url: "https://www.npr.org/sections/parallels/2017/03/22/517965630/why-do-so-few-people-pay-income-tax-in-india"
     site: "npr.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [nerdy]
     topic: "society"
@@ -20207,9 +20283,10 @@ more:
     list: "25ftw #58, Nov 4, 2019"
   - id: 2391
     title: "What Would Happen If We Just Gave People Money?"
+    url: "https://fivethirtyeight.com/features/universal-basic-income"
     site: "fivethirtyeight.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 20
     moods: [nerdy]
     topic: "society"
@@ -20240,9 +20317,10 @@ more:
     list: "25ftw #58, Nov 4, 2019"
   - id: 2394
     title: "Think your week was hard? Tokyo salary man’s insane work diary goes viral"
+    url: "https://qz.com/357606/think-your-week-was-hard-tokyo-salary-mans-insane-work-diary-goes-viral"
     site: "qz.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 3
     moods: [light]
     topic: "work"
@@ -20296,9 +20374,10 @@ more:
     list: "25ftw #58, Nov 4, 2019"
   - id: 2399
     title: "These degrees have the highest salaries in the US"
+    url: "https://weforum.org/agenda/2018/07/which-college-degrees-get-the-highest-salaries"
     site: "weforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 4
     moods: [nerdy]
     topic: "work"
@@ -20307,9 +20386,10 @@ more:
     list: "25ftw #58, Nov 4, 2019"
   - id: 2400
     title: "All hail the rise of India’s urban stupid"
+    url: "https://qz.com/india/677777/all-hail-the-rise-of-indias-urban-stupid"
     site: "qz.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [light]
     topic: "society"
@@ -20318,9 +20398,10 @@ more:
     list: "25ftw #58, Nov 4, 2019"
   - id: 2401
     title: "Why do large companies pay higher salaries?"
+    url: "https://www.weforum.org/stories/2018/07/why-do-large-companies-pay-higher-salaries/"
     site: "weforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [nerdy]
     topic: "business"
@@ -20351,9 +20432,10 @@ more:
     list: "25ftw #58, Nov 4, 2019"
   - id: 2404
     title: "What interns and new grads really get paid at top tech companies"
+    url: "https://techcrunch.com/2016/12/02/what-interns-and-new-grads-really-get-paid-at-top-tech-companies/"
     site: "techcrunch.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [nerdy]
     topic: "tech"
@@ -20373,9 +20455,10 @@ more:
     list: "25ftw #58, Nov 4, 2019"
   - id: 2406
     title: "How to Pay Programmers Less"
+    url: "https://www.yegor256.com/2016/12/06/how-to-pay-programmers-less.html"
     site: "yegor256.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [nerdy, light]
     topic: "tech"
@@ -20384,9 +20467,10 @@ more:
     list: "25ftw #58, Nov 4, 2019"
   - id: 2407
     title: "How to answer “what was your last salary?”"
+    url: "https://weforum.org/agenda/2019/02/how-to-answer-what-was-your-last-salary"
     site: "weforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 4
     moods: [sharp, push]
     topic: "work"
@@ -20428,9 +20512,10 @@ more:
     list: "25ftw #58, Nov 4, 2019"
   - id: 2411
     title: "These are the best countries for expats to live and work in"
+    url: "https://www.weforum.org/stories/2018/10/these-are-the-best-countries-for-expats-to-live-and-work-in/"
     site: "weforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [nerdy]
     topic: "work"
@@ -20439,9 +20524,10 @@ more:
     list: "25ftw #58, Nov 4, 2019"
   - id: 2412
     title: "Why religion is not going away and science will not destroy it"
+    url: "https://aeon.co/ideas/why-religion-is-not-going-away-and-science-will-not-destroy-it"
     site: "aeon.co"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 15
     moods: [reflective, curious]
     topic: "society"
@@ -20461,9 +20547,10 @@ more:
     list: "25ftw #59, Nov 11, 2019"
   - id: 2414
     title: "Richard Feynman on Science vs. Religion and Why Uncertainty Is Central to Morality"
+    url: "https://www.themarginalian.org/2015/05/11/richard-feynman-science-religion/"
     site: "brainpickings.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [reflective, sharp]
     topic: "mind"
@@ -20494,9 +20581,10 @@ more:
     list: "25ftw #59, Nov 11, 2019"
   - id: 2417
     title: "What Makes Humans Different? Fiction and Cooperation"
+    url: "https://www.smithsonianmag.com/arts-culture/what-makes-humans-different-fiction-andcooperation-180953986/"
     site: "smithsonianmag.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [curious]
     topic: "culture"
@@ -20516,9 +20604,10 @@ more:
     list: "25ftw #59, Nov 11, 2019"
   - id: 2419
     title: "The Gita Press and Hindu Nationalism [PODCAST]"
+    url: "https://seenunseen.in/episodes/2019/9/23/episode-139-the-gita-press-and-hindu-nationalism"
     site: "seenunseen.in"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 60
     moods: [curious, reflective]
     topic: "society"
@@ -20715,9 +20804,10 @@ more:
     list: "25ftw #59, Nov 11, 2019"
   - id: 2437
     title: "Why your nation’s IQ matters more than your own"
+    url: "https://www.weforum.org/stories/2015/12/why-your-nations-iq-matters-more-than-your-own/"
     site: "weforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [curious]
     topic: "society"
@@ -20748,9 +20838,10 @@ more:
     list: "25ftw #60, Nov 18, 2019"
   - id: 2440
     title: "The Turing Test Measures Something, But It's Not \"Intelligence\""
+    url: "https://www.smithsonianmag.com/innovation/turing-test-measures-something-but-not-intelligence-180951702/"
     site: "smithsonianmag.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [curious, nerdy]
     topic: "tech"
@@ -20759,9 +20850,10 @@ more:
     list: "25ftw #60, Nov 18, 2019"
   - id: 2441
     title: "How Is a Genius Different From a Really Smart Person?"
+    url: "https://nautil.us/how-is-a-genius-different-from-a-really-smart-person-235139"
     site: "nautil.us"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 12
     moods: [curious, sharp]
     topic: "mind"
@@ -20770,9 +20862,10 @@ more:
     list: "25ftw #60, Nov 18, 2019"
   - id: 2442
     title: "Why do CEOs have such low scores in emotional intelligence?"
+    url: "https://www.weforum.org/stories/2019/07/ceo-have-low-emotional-intelligence-why/"
     site: "weforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 4
     moods: [sharp]
     topic: "work"
@@ -20792,9 +20885,10 @@ more:
     list: "25ftw #60, Nov 18, 2019"
   - id: 2444
     title: "Here's why intelligent people are happiest alone"
+    url: "https://www.weforum.org/stories/2018/11/why-very-smart-people-are-happiest-alone/"
     site: "weforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 4
     moods: [curious, light]
     topic: "mind"
@@ -20847,9 +20941,10 @@ more:
     list: "25ftw #60, Nov 18, 2019"
   - id: 2449
     title: "Here's why your attitude is more important than your intelligence"
+    url: "https://www.weforum.org/stories/2017/08/heres-why-your-attitude-is-more-important-than-your-intelligence/"
     site: "weforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 4
     moods: [push]
     topic: "mind"
@@ -20891,9 +20986,10 @@ more:
     list: "25ftw #60, Nov 18, 2019"
   - id: 2453
     title: "If you could design your child, how would you dole out IQ, EQ, and grit?"
+    url: "https://waitbutwhy.com/table/iq-eq-grit"
     site: "waitbutwhy.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [reflective, light]
     topic: "mind"
@@ -20913,9 +21009,10 @@ more:
     list: "25ftw #60, Nov 18, 2019"
   - id: 2455
     title: "IQ rates are dropping in many developed countries and that doesn't bode well for humanity"
+    url: "https://www.nbcnews.com/think/opinion/iq-rates-are-dropping-many-developed-countries-doesn-t-bode-ncna1008576"
     site: "nbcnews.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [curious]
     topic: "science"
@@ -20957,9 +21054,10 @@ more:
     list: "25ftw #60, Nov 18, 2019"
   - id: 2459
     title: "How has intelligence testing changed throughout history?"
+    url: "https://www.weforum.org/stories/2015/10/how-has-intelligence-testing-changed-throughout-history/"
     site: "weforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [curious]
     topic: "culture"
@@ -20968,9 +21066,10 @@ more:
     list: "25ftw #60, Nov 18, 2019"
   - id: 2460
     title: "Your IQ Matters Less Than You Think"
+    url: "https://nautil.us/your-iq-matters-less-than-you-think-237214"
     site: "nautil.us"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 10
     moods: [curious, sharp]
     topic: "mind"
@@ -20979,9 +21078,10 @@ more:
     list: "25ftw #60, Nov 18, 2019"
   - id: 2461
     title: "Rational and Irrational Thought: The Thinking That IQ Tests Miss"
+    url: "https://www.scientificamerican.com/article/rational-and-irrational-thought/"
     site: "scientificamerican.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [sharp]
     topic: "mind"
@@ -21023,9 +21123,10 @@ more:
     list: "25ftw #61, Nov 25, 2019"
   - id: 2465
     title: "Wealth Is a Strong Predictor of Whether an Individual Pursues a Creative Profession"
+    url: "https://www.smithsonianmag.com/smart-news/wealth-strong-predictor-whether-individual-pursues-creative-profession-180972072/"
     site: "smithsonianmag.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 4
     moods: [curious]
     topic: "culture"
@@ -21034,9 +21135,10 @@ more:
     list: "25ftw #61, Nov 25, 2019"
   - id: 2466
     title: "What History Teaches us about The Concentration of Wealth"
+    url: "https://fs.blog/2016/03/history-concentration-of-wealth/"
     site: "fs.blog"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [curious, sharp]
     topic: "culture"
@@ -21045,9 +21147,10 @@ more:
     list: "25ftw #61, Nov 25, 2019"
   - id: 2467
     title: "The shocking truth about inequality today"
+    url: "https://www.weforum.org/stories/2019/01/the-shocking-truth-about-inequality-today/"
     site: "weforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [nerdy]
     topic: "society"
@@ -21078,9 +21181,10 @@ more:
     list: "25ftw #61, Nov 25, 2019"
   - id: 2470
     title: "Alan Watts on Money vs. Wealth"
+    url: "https://www.themarginalian.org/2014/05/29/alan-watts-on-money-vs-wealth/"
     site: "brainpickings.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [reflective]
     topic: "mind"
@@ -21200,9 +21304,10 @@ more:
     list: "25ftw #61, Nov 25, 2019"
   - id: 2482
     title: "How to Make Wealth"
+    url: "https://paulgraham.com/wealth.html"
     site: "paulgraham.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 25
     moods: [nerdy, push]
     topic: "business"
@@ -21211,9 +21316,10 @@ more:
     list: "25ftw #61, Nov 25, 2019"
   - id: 2483
     title: "The missing economic measure: Wealth"
+    url: "https://www.ourworldindata.org/the-missing-economic-measure-wealth"
     site: "ourworldindata.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 10
     moods: [nerdy]
     topic: "business"
@@ -21222,9 +21328,10 @@ more:
     list: "25ftw #61, Nov 25, 2019"
   - id: 2484
     title: "Global Economic Inequality"
+    url: "https://ourworldindata.org/global-economic-inequality"
     site: "ourworldindata.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 15
     moods: [nerdy]
     topic: "society"
@@ -21244,9 +21351,10 @@ more:
     list: "25ftw #61, Nov 25, 2019"
   - id: 2486
     title: "Panama: The Hidden Trillions"
+    url: "https://www.nybooks.com/articles/2016/10/27/panama-the-hidden-trillions/"
     site: "web.archive.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 15
     moods: [nerdy]
     topic: "society"
@@ -21255,9 +21363,10 @@ more:
     list: "25ftw #61, Nov 25, 2019"
   - id: 2487
     title: "Remote work: For programmers, the ultimate office perk is avoiding the office entirely"
+    url: "https://qz.com/950973/remote-work-for-programmers-the-ultimate-office-perk-is-avoiding-the-office-entirely/"
     site: "qz.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [nerdy]
     topic: "work"
@@ -21266,9 +21375,10 @@ more:
     list: "25ftw #62, Dec 2, 2019"
   - id: 2488
     title: "Work With a Jerk? Here’s How To Survive"
+    url: "https://www.gsb.stanford.edu/insights/work-jerk-heres-how-survive"
     site: "gsb.stanford.edu"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [sharp, push]
     topic: "work"
@@ -21277,9 +21387,10 @@ more:
     list: "25ftw #62, Dec 2, 2019"
   - id: 2489
     title: "My office romance turned into a marriage - here are 13 rules for dating a coworker"
+    url: "https://www.businessinsider.in/my-office-romance-turned-into-a-marriage-here-are-13-rules-for-dating-a-coworker/articleshow/50708262.cms"
     site: "businessinsider.in"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [light]
     topic: "life"
@@ -21311,9 +21422,10 @@ more:
     list: "25ftw #62, Dec 2, 2019"
   - id: 2492
     title: "\"Do what you love\" is bad advice: Work for money, not for passion"
+    url: "https://qz.com/819233/do-what-you-love-is-bad-advice-work-for-money-not-for-passion"
     site: "qz.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 4
     moods: [sharp, push]
     topic: "work"
@@ -21401,9 +21513,10 @@ more:
     list: "25ftw #62, Dec 2, 2019"
   - id: 2500
     title: "A Stanford professor’s advice on surviving the a**hole at your startup – TechCrunch"
+    url: "https://techcrunch.com/2017/09/08/a-stanford-professors-advice-on-surviving-the-ahole-at-your-startup"
     site: "techcrunch.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [sharp, push]
     topic: "work"
@@ -21412,9 +21525,10 @@ more:
     list: "25ftw #62, Dec 2, 2019"
   - id: 2501
     title: "Why I Quit Google to Work for Myself"
+    url: "https://mtlynch.io/why-i-quit-google/"
     site: "mtlynch.io"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 12
     moods: [nerdy, push]
     topic: "work"
@@ -21468,9 +21582,10 @@ more:
     list: "25ftw #62, Dec 2, 2019"
   - id: 2506
     title: "The Most Unexpected Workplace Trend Coming in 2020: the Return of the Liberal Arts Major"
+    url: "https://www.inc.com/jessica-stillman/2020-workplace-trends-liberal-arts-major-hiring.html"
     site: "inc.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 4
     moods: [nerdy]
     topic: "work"
@@ -21479,9 +21594,10 @@ more:
     list: "25ftw #62, Dec 2, 2019"
   - id: 2507
     title: "Work from home people earn more, quit less, and are happier than their office-bound counterparts"
+    url: "https://qz.com/1027484/work-from-home-people-earn-more-quit-less-and-are-happier-than-their-office-bound-counterparts"
     site: "qz.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [nerdy, push]
     topic: "work"
@@ -21534,9 +21650,10 @@ more:
     list: "25ftw #63, Dec 16, 2019"
   - id: 2512
     title: "50 Great Clean Jokes for Funny People Who Don't Swear"
+    url: "https://www.fatherly.com/entertainment/91-great-clean-jokes-for-funny-people-who-dont-swear"
     site: "fatherly.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 4
     moods: [light]
     topic: "culture"
@@ -21765,9 +21882,10 @@ more:
     list: "25ftw #63, Dec 16, 2019"
   - id: 2533
     title: "This Guy Documented His First Week Of Work At Target & It's Hilarious"
+    url: "https://www.refinery29.com/en-gb/2016/09/122067/target-first-work-week-documentation"
     site: "refinery29.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 4
     moods: [light]
     topic: "work"
@@ -21787,9 +21905,10 @@ more:
     list: "25ftw #63, Dec 16, 2019"
   - id: 2535
     title: "The Science of Humor and the Humor of Science: A Brilliant 1969 Reflection on Laughter as Self-Defense Against Automation"
+    url: "https://www.themarginalian.org/2014/04/16/random-walk-in-science-humor/"
     site: "brainpickings.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [curious, reflective]
     topic: "science"
@@ -21798,9 +21917,10 @@ more:
     list: "25ftw #63, Dec 16, 2019"
   - id: 2536
     title: "Why do we make decisions our future selves regret?"
+    url: "https://fs.blog/dan-gilbert-time-powerful-force/"
     site: "fs.blog"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [sharp]
     topic: "mind"
@@ -21886,9 +22006,10 @@ more:
     list: "25ftw #64, Dec 23, 2019"
   - id: 2544
     title: "Regret Test: Should You Manipulate Consumer Behavior"
+    url: "https://www.nirandfar.com/regret-test/"
     site: "nirandfar.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [sharp, nerdy]
     topic: "business"
@@ -21908,9 +22029,10 @@ more:
     list: "25ftw #64, Dec 23, 2019"
   - id: 2546
     title: "Men Share Their Biggest Love Regrets"
+    url: "https://www.huffingtonpost.ca/2017/02/13/biggest-love-regrets_n_14681510.html"
     site: "huffingtonpost.ca"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [reflective]
     topic: "life"
@@ -22040,9 +22162,10 @@ more:
     list: "25ftw #64, Dec 23, 2019"
   - id: 2558
     title: "Why We Can't Shake Life's 'Coulda, Woulda, Shoulda' Moments"
+    url: "https://www.npr.org/2017/09/11/550260750/why-we-can-t-shake-life-s-coulda-woulda-shoulda-moments"
     site: "npr.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [sharp, reflective]
     topic: "mind"
@@ -22051,9 +22174,10 @@ more:
     list: "25ftw #64, Dec 23, 2019"
   - id: 2559
     title: "My boobs, my burden"
+    url: "https://salon.com/2014/02/24/my_boobs_my_burden_partner"
     site: "salon.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [reflective]
     topic: "life"
@@ -22062,9 +22186,10 @@ more:
     list: "25ftw #64, Dec 23, 2019"
   - id: 2560
     title: "What I Wish I Knew at Every Age"
+    url: "https://99u.adobe.com/articles/55667/what-i-wish-i-knew-at-every-age"
     site: "99u.adobe.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [reflective, push]
     topic: "work"
@@ -22073,9 +22198,10 @@ more:
     list: "25ftw #64, Dec 23, 2019"
   - id: 2561
     title: "“It is a pretty nasty world”: Why more Indians choose not to have kids"
+    url: "https://qz.com/india/1342957/many-indians-are-deciding-not-to-bring-children-into-this-overpopulated-unkind-world"
     site: "qz.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [reflective]
     topic: "society"
@@ -22117,9 +22243,10 @@ more:
     list: "25ftw #66, Jan 6, 2020"
   - id: 2565
     title: "Successful Children Who Lost A Parent — Why Are There So Many Of Them?"
+    url: "https://www.npr.org/blogs/krulwich/2013/10/15/234737083/successful-children-who-lost-a-parent-why-are-there-so-many-of-them"
     site: "npr.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [reflective, curious]
     topic: "life"
@@ -22139,9 +22266,10 @@ more:
     list: "25ftw #66, Jan 6, 2020"
   - id: 2567
     title: "Parental Pressure on Students"
+    url: "https://www.pewresearch.org/global/2006/08/24/parental-pressure-on-students/"
     site: "pewresearch.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 4
     moods: [curious]
     topic: "society"
@@ -22206,9 +22334,10 @@ more:
     list: "25ftw #66, Jan 6, 2020"
   - id: 2573
     title: "Should you raise your kids religious? Here's what the science says"
+    url: "https://qz.com/1301084/should-you-raise-your-kids-religious-heres-what-the-science-says"
     site: "qz.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [reflective, curious]
     topic: "life"
@@ -22283,9 +22412,10 @@ more:
     list: "25ftw #66, Jan 6, 2020"
   - id: 2580
     title: "Your Family: Past, Present, and Future"
+    url: "https://waitbutwhy.com/2014/01/your-family-past-present-and-future.html"
     site: "waitbutwhy.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 25
     moods: [reflective, curious]
     topic: "life"
@@ -22317,9 +22447,10 @@ more:
     list: "25ftw #66, Jan 6, 2020"
   - id: 2583
     title: "How Inuit Parents Raise Kids Without Yelling — And Teach Them To Control Anger"
+    url: "https://www.npr.org/sections/goatsandsoda/2019/03/13/685533353/a-playful-way-to-teach-kids-to-control-their-anger"
     site: "npr.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [reflective, curious]
     topic: "life"
@@ -22328,9 +22459,10 @@ more:
     list: "25ftw #66, Jan 6, 2020"
   - id: 2584
     title: "Here’s what Chinese takeout menus can teach us about immigration"
+    url: "https://medium.com/aj-news/heres-what-chinese-takeout-menus-can-teach-us-about-immigration-4b41fcf5c0f7"
     site: "medium.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [curious, light]
     topic: "culture"
@@ -22350,9 +22482,10 @@ more:
     list: "25ftw #67, Jan 13, 2020"
   - id: 2586
     title: "Which countries have the most immigrants?"
+    url: "https://www.weforum.org/stories/geographies-in-depth/which-countries-have-the-most-immigrants-51048ff1f9/"
     site: "weforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 4
     moods: [curious]
     topic: "society"
@@ -22416,9 +22549,10 @@ more:
     list: "25ftw #67, Jan 13, 2020"
   - id: 2592
     title: "We need to get better at integrating migrants into our cities."
+    url: "https://www.weforum.org/stories/2017/10/we-need-to-get-better-at-integrating-migrants-into-our-cities-here-s-how/"
     site: "weforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [curious]
     topic: "society"
@@ -22460,9 +22594,10 @@ more:
     list: "25ftw #67, Jan 13, 2020"
   - id: 2596
     title: "More than just sanctuary, migrants need social citizenship"
+    url: "https://aeon.co/ideas/more-than-just-sanctuary-migrants-need-social-citizenship"
     site: "aeon.co"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 10
     moods: [reflective]
     topic: "society"
@@ -22493,9 +22628,10 @@ more:
     list: "25ftw #67, Jan 13, 2020"
   - id: 2599
     title: "These charts show how migration is changing our cities"
+    url: "https://www.weforum.org/stories/equity-diversity-and-inclusion/how-migration-is-changing-world-cities-charts"
     site: "weforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 4
     moods: [curious]
     topic: "society"
@@ -22526,9 +22662,10 @@ more:
     list: "25ftw #67, Jan 13, 2020"
   - id: 2602
     title: "India is a migration superpower."
+    url: "https://www.weforum.org/stories/geographies-in-depth/5-facts-that-show-india-is-a-migration-superpower/"
     site: "weforum.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 4
     moods: [curious]
     topic: "society"
@@ -22559,9 +22696,10 @@ more:
     list: "25ftw #67, Jan 13, 2020"
   - id: 2605
     title: "Emigration, Immigration, and Diaspora Relations in India"
+    url: "https://www.migrationpolicy.org/article/emigration-immigration-and-diaspora-relations-india"
     site: "migrationpolicy.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 15
     moods: [curious]
     topic: "society"
@@ -22581,9 +22719,10 @@ more:
     list: "25ftw #67, Jan 13, 2020"
   - id: 2607
     title: "Dependent on Remittances, Tajikistan’s Long-Term Prospects for Economic Growth and Poverty Reduction Remain Dim"
+    url: "https://www.migrationpolicy.org/article/dependent-remittances-tajikistan-prospects-dim-economic-growth"
     site: "migrationpolicy.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [nerdy]
     topic: "business"
@@ -22625,9 +22764,10 @@ more:
     list: "25ftw #68, Jan 20, 2020"
   - id: 2611
     title: "Which Early Childhood Experiences Shape Adult Life?"
+    url: "https://www.kqed.org/mindshift/38782/which-early-childhood-experiences-shape-adult-life"
     site: "kqed.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [reflective, curious]
     topic: "life"
@@ -22647,9 +22787,10 @@ more:
     list: "25ftw #68, Jan 20, 2020"
   - id: 2613
     title: "When India's Interfaith Couples Encounter Threats, 'Love Commandos' Come To Their Aid"
+    url: "https://www.npr.org/2018/11/22/661830695/when-indias-interfaith-couples-encounter-threats-love-commandos-come-to-their-ai"
     site: "npr.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [reflective]
     topic: "society"
@@ -22824,9 +22965,10 @@ more:
     list: "25ftw #68, Jan 20, 2020"
   - id: 2629
     title: "I Know Where You've Been: Digital Spying And Divorce In The Smartphone Age"
+    url: "https://www.npr.org/sections/alltechconsidered/2018/01/04/554564010/i-know-where-you-ve-been-digital-spying-and-divorce-in-the-smartphone-age"
     site: "npr.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [reflective, nerdy]
     topic: "life"
@@ -22846,9 +22988,10 @@ more:
     list: "25ftw #68, Jan 20, 2020"
   - id: 2631
     title: "In India, More Women Are Playing Matchmaker For Themselves : Parallels"
+    url: "https://www.npr.org/sections/parallels/2013/05/25/186448949/In-India-More-Women-Are-Playing-Matchmaker-For-Themselves"
     site: "npr.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [reflective]
     topic: "life"
@@ -22879,9 +23022,10 @@ more:
     list: "25ftw #68, Jan 20, 2020"
   - id: 2634
     title: "Want to reduce drug use? Listen to women drug users"
+    url: "https://aeon.co/ideas/want-to-reduce-drug-use-listen-to-women-drug-users"
     site: "aeon.co"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 10
     moods: [curious]
     topic: "society"
@@ -23033,9 +23177,10 @@ more:
     list: "25ftw #69, Jan 27, 2020"
   - id: 2648
     title: "Why Sugar Makes Us Feel So Good"
+    url: "https://www.npr.org/sections/thesalt/2014/01/15/262741403/why-sugar-makes-us-feel-so-good"
     site: "npr.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [curious, light]
     topic: "science"
@@ -23044,9 +23189,10 @@ more:
     list: "25ftw #69, Jan 27, 2020"
   - id: 2649
     title: "Has technology set us free, or shackled us to our screens?"
+    url: "https://aeon.co/essays/has-technology-set-us-free-or-shackled-us-to-our-screens"
     site: "aeon.co"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 10
     moods: [reflective, sharp]
     topic: "tech"
@@ -23100,9 +23246,10 @@ more:
     heavy: true
   - id: 2654
     title: "How Science Is Unlocking the Secrets of Drug Addiction"
+    url: "https://www.nationalgeographic.com/magazine/article/the-addicted-brain"
     site: "nationalgeographic.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 20
     moods: [curious]
     topic: "science"
@@ -23268,9 +23415,10 @@ more:
     list: "25ftw #70, Feb 3, 2020"
   - id: 2669
     title: "The ugly secret of working moms"
+    url: "https://theweek.com/articles/627821/ugly-secret-working-moms"
     site: "theweek.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [reflective]
     topic: "society"
@@ -23412,9 +23560,10 @@ more:
     list: "25ftw #70, Feb 3, 2020"
   - id: 2682
     title: "How not to be a boy: Robert Webb on growing up, and losing a parent"
+    url: "https://www.newstatesman.com/culture/2014/10/how-not-be-boy-robert-webb-growing-and-losing-parent"
     site: "newstatesman.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 10
     moods: [reflective]
     topic: "life"
@@ -23456,9 +23605,10 @@ more:
     list: "25ftw #71, Feb 10, 2020"
   - id: 2686
     title: "How to make a storyboard for film"
+    url: "https://www.masterclass.com/articles/how-to-make-a-storyboard-for-a-film"
     site: "masterclass.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [curious, push]
     topic: "culture"
@@ -23467,9 +23617,10 @@ more:
     list: "25ftw #71, Feb 10, 2020"
   - id: 2687
     title: "Werner Herzog’s No-Nonsense Advice to Aspiring Filmmakers and Creative Entrepreneurs"
+    url: "https://www.themarginalian.org/2014/09/04/werner-herzog-advice-to-filmmakers/"
     site: "brainpickings.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [push]
     topic: "culture"
@@ -23478,9 +23629,10 @@ more:
     list: "25ftw #71, Feb 10, 2020"
   - id: 2688
     title: "Why The Film Industry Hates Netflix Originals (And Why It's Right to be Scared)"
+    url: "https://phoenixmag.co.uk/article/why-the-film-industry-hates-netflix-originals-and-why-its-right-to-be-scared/"
     site: "phoenixmag.co.uk"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [nerdy]
     topic: "business"
@@ -23500,9 +23652,10 @@ more:
     list: "25ftw #71, Feb 10, 2020"
   - id: 2690
     title: "22 Rules of Storytelling by a Pixar Storyboard Artist"
+    url: "https://laughingsquid.com/22-rules-of-storytelling-by-pixar-storyboard-artist/"
     site: "laughingsquid.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 3
     moods: [light, push]
     topic: "culture"
@@ -23533,9 +23686,10 @@ more:
     list: "25ftw #71, Feb 10, 2020"
   - id: 2693
     title: "The Beginner's Guide to the Filmmaking Process"
+    url: "https://www.nyfa.edu/student-resources/the-beginners-guide-to-the-filmmaking-process/"
     site: "nyfa.edu"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [curious, push]
     topic: "culture"
@@ -23544,9 +23698,10 @@ more:
     list: "25ftw #71, Feb 10, 2020"
   - id: 2694
     title: "How Are Oscar Nominees Chosen?"
+    url: "https://www.mentalfloss.com/article/54560/how-are-oscar-nominees-chosen"
     site: "mentalfloss.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 4
     moods: [curious, light]
     topic: "culture"
@@ -23555,9 +23710,10 @@ more:
     list: "25ftw #71, Feb 10, 2020"
   - id: 2695
     title: "How Movie Distribution Works"
+    url: "https://entertainment.howstuffworks.com/movie-distribution.htm"
     site: "entertainment.howstuffworks.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [curious, nerdy]
     topic: "business"
@@ -23577,9 +23733,10 @@ more:
     list: "25ftw #71, Feb 10, 2020"
   - id: 2697
     title: "Why Typography Matters — Especially At The Oscars"
+    url: "https://medium.freecodecamp.org/why-typography-matters-especially-at-the-oscars-f7b00e202f22"
     site: "freecodecamp.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [light, nerdy]
     topic: "tech"
@@ -23588,9 +23745,10 @@ more:
     list: "25ftw #71, Feb 10, 2020"
   - id: 2698
     title: "The top 100 Greatest Films of All Time"
+    url: "https://www.bfi.org.uk/sight-and-sound/polls/greatest-films-all-time-2012"
     site: "bfi.org.uk"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 10
     moods: [curious, light]
     topic: "culture"
@@ -23599,9 +23757,10 @@ more:
     list: "25ftw #71, Feb 10, 2020"
   - id: 2699
     title: "What Makes a Truly Great Sports Movie?"
+    url: "https://bleacherreport.com/articles/2783617-what-makes-a-truly-great-sports-movie"
     site: "bleacherreport.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [light]
     topic: "sport"
@@ -23632,9 +23791,10 @@ more:
     list: "25ftw #71, Feb 10, 2020"
   - id: 2702
     title: "How Hitchcock Used Editing to Turn 'Rear Window' into a Masterpiece of Visual Storytelling"
+    url: "https://nofilmschool.com/2014/07/alfred-hitchcock-editing-rear-window-kuleshov-effect"
     site: "nofilmschool.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [curious]
     topic: "culture"
@@ -23709,9 +23869,10 @@ more:
     list: "25ftw #71, Feb 10, 2020"
   - id: 2709
     title: "The next epidemic is coming. Here’s how we can make sure we’re ready"
+    url: "https://www.gatesnotes.com/Health/Shattuck-Lecture"
     site: "gatesnotes.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [curious, reflective]
     topic: "science"
@@ -23720,9 +23881,10 @@ more:
     list: "25ftw #72, Feb 17, 2020"
   - id: 2710
     title: "Music's Fentanyl epidemic: Inside the Drug That Killed Prince and Tom Petty"
+    url: "https://www.rollingstone.com/music/features/music-fentanyl-opioid-crisis-drug-killed-prince-tom-petty-w521674"
     site: "rollingstone.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 15
     moods: [curious]
     topic: "culture"
@@ -23799,9 +23961,10 @@ more:
     list: "25ftw #72, Feb 17, 2020"
   - id: 2717
     title: "What 11 Billion People Mean for Disease Outbreaks"
+    url: "https://www.scientificamerican.com/article/what-11-billion-people-mean-disease-outbreaks/"
     site: "scientificamerican.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [curious]
     topic: "science"
@@ -23832,9 +23995,10 @@ more:
     list: "25ftw #72, Feb 17, 2020"
   - id: 2720
     title: "What It's Like To Handle The Nastiest Pathogens As Your Day Job"
+    url: "https://www.npr.org/sections/goatsandsoda/2016/12/04/502132637/what-its-like-to-handle-the-nastiest-pathogens-as-your-day-job"
     site: "npr.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [curious, light]
     topic: "science"
@@ -23854,9 +24018,10 @@ more:
     list: "25ftw #72, Feb 17, 2020"
   - id: 2722
     title: "How the internet flips elections and alters our thoughts"
+    url: "https://aeon.co/essays/how-the-internet-flips-elections-and-alters-our-thoughts"
     site: "aeon.co"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 10
     moods: [sharp, nerdy]
     topic: "tech"
@@ -23887,9 +24052,10 @@ more:
     list: "25ftw #72, Feb 17, 2020"
   - id: 2725
     title: "Why Beneficial Epidemics Spread More Quickly than Harmful Ones"
+    url: "https://www.technologyreview.com/2016/04/19/71151/why-beneficial-epidemics-spread-more-quickly-than-harmful-ones/"
     site: "technologyreview.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [curious, sharp]
     topic: "science"
@@ -23965,9 +24131,10 @@ more:
     list: "25ftw #72, Feb 17, 2020"
   - id: 2732
     title: "Why Spotify's fake artists problem is an Epidemic. Literally"
+    url: "https://www.musicbusinessworldwide.com/why-spotifys-fake-artists-problem-is-an-epidemic-literally/"
     site: "musicbusinessworldwide.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [nerdy]
     topic: "business"
@@ -23976,9 +24143,10 @@ more:
     list: "25ftw #72, Feb 17, 2020"
   - id: 2733
     title: "The hidden epidemic of perfectionism in millennials"
+    url: "https://www.cbsnews.com/news/the-hidden-epidemic-of-perfectionism-in-millennials"
     site: "cbsnews.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [reflective, push]
     topic: "mind"
@@ -24011,9 +24179,10 @@ more:
     heavy: true
   - id: 2736
     title: "Turning Trauma into Power: Marina Abramović on How Her Harrowing Childhood Became the Raw Material for Her Art"
+    url: "https://www.themarginalian.org/2015/04/27/getting-there-marina-abramovic-interview/"
     site: "brainpickings.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [reflective, push]
     topic: "culture"
@@ -24079,9 +24248,10 @@ more:
     list: "25ftw #73, Feb 24, 2020"
   - id: 2742
     title: "Rising Strong: Brené Brown on the Physics of Vulnerability and What Resilient People Have in Common"
+    url: "https://www.themarginalian.org/2015/09/02/rising-strong-brene-brown/"
     site: "brainpickings.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 10
     moods: [push, reflective]
     topic: "mind"
@@ -24112,9 +24282,10 @@ more:
     list: "25ftw #73, Feb 24, 2020"
   - id: 2745
     title: "Nassim Taleb: A Definition of Antifragile and its Implications"
+    url: "https://fs.blog/2014/04/antifragile-a-definition/"
     site: "fs.blog"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [sharp]
     topic: "mind"
@@ -24123,9 +24294,10 @@ more:
     list: "25ftw #73, Feb 24, 2020"
   - id: 2746
     title: "How Do You KNOW When You've Hit Bottom - James Altucher"
+    url: "https://archive.jamesaltucher.com/blog/how-do-you-know-when-youve-hit-bottom/"
     site: "jamesaltucher.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [push, reflective]
     topic: "life"
@@ -24134,9 +24306,10 @@ more:
     list: "25ftw #73, Feb 24, 2020"
   - id: 2747
     title: "Reflecting on My Failure to Build a Billion-Dollar Company"
+    url: "https://marker.medium.com/reflecting-on-my-failure-to-build-a-billion-dollar-company-b0c31d7db0e7"
     site: "marker.medium.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 15
     moods: [nerdy, reflective]
     topic: "business"
@@ -24156,9 +24329,10 @@ more:
     list: "25ftw #73, Feb 24, 2020"
   - id: 2749
     title: "To be resilient, face tragedy with humour and flexibility"
+    url: "https://aeon.co/ideas/to-be-resilient-face-tragedy-with-humour-and-flexibility"
     site: "aeon.co"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [reflective, push]
     topic: "mind"
@@ -24167,9 +24341,10 @@ more:
     list: "25ftw #73, Feb 24, 2020"
   - id: 2750
     title: "How Twitter Made The Tech World's Most Unlikely Comeback"
+    url: "https://www.buzzfeed.com/alexkantrowitz/how-twitter-made-the-tech-worlds-most-unlikely-comeback"
     site: "buzzfeednews.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 12
     moods: [nerdy]
     topic: "business"
@@ -24222,9 +24397,10 @@ more:
     list: "25ftw #73, Feb 24, 2020"
   - id: 2755
     title: "The Inside Story Behind the Unlikely Rise of Airbnb"
+    url: "https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/the-inside-story-behind-the-unlikely-rise-of-airbnb/"
     site: "knowledge.wharton.upenn.edu"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [nerdy]
     topic: "business"
@@ -24267,9 +24443,10 @@ more:
     heavy: true
   - id: 2759
     title: "With So Many Startups Growing Into Unicorns, Can They Still Be Magical?"
+    url: "https://www.npr.org/2019/08/12/736643714/with-so-many-startups-growing-into-unicorns-can-they-still-be-magical"
     site: "npr.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [nerdy]
     topic: "business"
@@ -24289,9 +24466,10 @@ more:
     list: "25ftw #74, Mar 2, 2020"
   - id: 2761
     title: "How Do I Know If I Should Take A Job At A Startup?"
+    url: "https://techcrunch.com/2015/05/11/how-do-i-know-if-i-should-take-a-job-at-a-startup"
     site: "techcrunch.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [nerdy, sharp]
     topic: "work"
@@ -24333,9 +24511,10 @@ more:
     list: "25ftw #74, Mar 2, 2020"
   - id: 2765
     title: "Inside Homepolish's Stunning Collapse and How Its CEO Noa Santos Lost Millions"
+    url: "https://marker.medium.com/how-homepolishs-extremely-instagrammable-house-of-cards-came-tumbling-down-d7a7d1780ddc"
     site: "marker.medium.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 15
     moods: [nerdy]
     topic: "business"
@@ -24366,9 +24545,10 @@ more:
     list: "25ftw #74, Mar 2, 2020"
   - id: 2768
     title: "How I got my startup to #1 on both Product Hunt and Hacker News by accident"
+    url: "https://levels.io/product-hunt-hacker-news-number-one"
     site: "levels.io"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [nerdy, push]
     topic: "business"
@@ -24388,9 +24568,10 @@ more:
     list: "25ftw #74, Mar 2, 2020"
   - id: 2770
     title: "The Seven Habits Of Highly Effective Mediocre People"
+    url: "https://therumpus.net/2013/02/13/the-seven-habits-of-highly-effective-mediocre-people/"
     site: "therumpus.net"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 8
     moods: [light, reflective]
     topic: "life"
@@ -24477,9 +24658,10 @@ more:
     list: "25ftw #74, Mar 2, 2020"
   - id: 2778
     title: "The tech world is rallying around a young developer who made a huge, embarrassing mistake"
+    url: "https://qz.com/999495/the-tech-world-is-rallying-around-a-young-developer-who-made-a-huge-embarrassing-mistake"
     site: "qz.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [nerdy, light]
     topic: "tech"
@@ -24510,9 +24692,10 @@ more:
     list: "25ftw #74, Mar 2, 2020"
   - id: 2781
     title: "Abigail Edgecliffe-Johnson Wants To Make It Easier To Shut Down Your Startup"
+    url: "https://www.npr.org/2019/05/12/722459230/the-decelerator-how-do-you-shutdown-a-startup"
     site: "npr.org"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 5
     moods: [nerdy]
     topic: "business"
@@ -24521,9 +24704,10 @@ more:
     list: "25ftw #74, Mar 2, 2020"
   - id: 2782
     title: "What I Think We’re Talking About When We’re Talking About What We Can’t Talk About"
+    url: "https://hunterwalk.com/2017/12/14/what-i-think-were-talking-about-when-were-talking-about-what-we-cant-talk-about/"
     site: "hunterwalk.com"
     source: "25ftw"
-    status: "find"
+    status: "ok"
     minutes: 6
     moods: [sharp, reflective]
     topic: "society"
