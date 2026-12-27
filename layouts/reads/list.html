@@ -1,5 +1,7 @@
 {{ define "main" }}
 {{- $all := .Site.Data.reads.reads -}}
+{{- $all = $all | append .Site.Data.reads.more -}}
+{{- $ftw := .Site.Data.reads.more -}}
 {{- $live := where $all "status" "!=" "dead" -}}
 {{- $dead := where $all "status" "dead" -}}
 {{- $moods := slice "curious" "sharp" "nerdy" "light" "reflective" "push" -}}
@@ -12,11 +14,11 @@
   <header class="reads-hero">
     <p class="reads-kicker">a reading diet, revived</p>
     <h1 class="reads-title">what should i read?</h1>
-    <p class="reads-lede">In 2017 I sent out a weekly reading list called Reading Diet. These are all the links from it, checked and tagged. Tell me your mood and how much time you have, and I'll hand you a few.</p>
+    <p class="reads-lede">Everything from two reading lists I used to send out: Reading Diet (2017) and 25 for the Weekend (2018–2020), tagged by mood, topic and length. Tell me your mood and how much time you have, and I'll hand you a few.</p>
     <ul class="reads-stats">
       <li><strong>{{ len $live }}</strong> reads</li>
       <li><strong>{{ len $topics }}</strong> topics</li>
-      <li><strong>22</strong> old lists</li>
+      <li><strong>95</strong> old issues</li>
     </ul>
   </header>
 
@@ -32,6 +34,12 @@
       <button type="button" class="chip is-on" data-time="15" aria-pressed="true">15 minutes</button>
       <button type="button" class="chip" data-time="30" aria-pressed="false">half an hour</button>
       <button type="button" class="chip" data-time="90" aria-pressed="false">a long sit</button>
+    </div>
+    <h2 class="reads-h2 reads-h2-tight">from</h2>
+    <div class="chip-row" role="group" aria-label="Source" id="src-row">
+      <button type="button" class="chip is-on" data-src="all" aria-pressed="true">both lists</button>
+      <button type="button" class="chip" data-src="reading-diet" aria-pressed="false">Reading Diet (2017)</button>
+      <button type="button" class="chip" data-src="25ftw" aria-pressed="false">25 for the Weekend (2018–20)</button>
     </div>
     <div class="pick-actions">
       <button type="button" id="pick-go" class="pick-go">give me something to read</button>
@@ -51,21 +59,20 @@
         <button type="button" class="chip" data-topic="{{ . }}" aria-pressed="false">{{ index $topicLabels . }} <span class="chip-count">{{ len (where $live "topic" .) }}</span></button>
         {{ end }}
       </div>
+      <div class="chip-row" role="group" aria-label="Filter by source">
+        <button type="button" class="chip is-on" data-bsrc="all" aria-pressed="true">both lists</button>
+        <button type="button" class="chip" data-bsrc="reading-diet" aria-pressed="false">Reading Diet</button>
+        <button type="button" class="chip" data-bsrc="25ftw" aria-pressed="false">25 for the Weekend</button>
+      </div>
       <input type="search" id="reads-search" class="reads-search" placeholder="search a title or idea" aria-label="Search reads">
     </div>
-    <ul class="read-list" id="read-list">
-      {{ range sort $live "minutes" }}
-      <li class="read-row" data-topic="{{ .topic }}" data-text="{{ lower (printf "%s %s" .title .gist) }}">
-        <a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a>
-        <span class="read-meta">{{ .minutes }} min · {{ index $topicLabels .topic }}{{ if eq .status "unverified" }} · <span title="This site blocks automated checks or has a paywall">may be paywalled</span>{{ end }}</span>
-      </li>
-      {{ end }}
-    </ul>
+    <ul class="read-list" id="read-list"></ul>
+    <button type="button" id="more-btn" class="pick-again" hidden>show more</button>
     <p id="reads-empty" class="reads-empty" hidden>Nothing matches that.</p>
 
     <details class="reads-gone">
-      <summary>{{ len $dead }} reads that have disappeared since 2017</summary>
-      <p class="reads-small">These pages are gone and I couldn't find a new home for them. An old copy may still be on the Wayback Machine.</p>
+      <summary>{{ len $dead }} Reading Diet reads that have disappeared since 2017</summary>
+      <p class="reads-small">These Reading Diet pages are gone and I couldn't find a new home for them. An old copy may still be on the Wayback Machine.</p>
       <ul>
         {{ range $dead }}
         <li>{{ .title }} <a class="reads-small" href="https://web.archive.org/web/2017*/{{ .url }}" target="_blank" rel="noopener">look for an old copy</a></li>
@@ -114,7 +121,7 @@
 .linkish { font: inherit; background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; cursor: pointer; }
 .reads-filters { display: grid; gap: .6rem; margin-bottom: 1rem; }
 .reads-search { font: inherit; font-size: .85rem; padding: .45rem .6rem; border: 1px solid #ccc; border-radius: 6px; max-width: 22rem; }
-.read-list { list-style: none; padding: 0; margin: 0; }
+.read-list { list-style: none; padding: 0; margin: 0 0 .8rem; }
 .read-row { padding: .45rem 0; border-bottom: 1px solid #eee; display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; }
 .read-meta { font-size: .75rem; color: #888; white-space: nowrap; }
 .reads-gone { margin-top: 1.5rem; font-size: .88rem; }
@@ -129,6 +136,7 @@
 (function () {
   var reads = JSON.parse(document.getElementById('reads-data').textContent);
   var moodLabels = { curious: 'curious', sharp: 'think sharper', nerdy: 'tech & business', light: 'light', reflective: 'reflective', push: 'a push' };
+  var topicLabels = { mind: 'mind & decisions', tech: 'tech', business: 'business & money', life: 'life & love', science: 'science & maths', society: 'society', work: 'work & productivity', culture: 'culture & history', sport: 'sport' };
   var KEY = 'reads-done-v1';
   var done = {};
   try { done = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
@@ -136,7 +144,17 @@
   function updateCount() { document.getElementById('done-count').textContent = Object.keys(done).length; }
   updateCount();
 
-  var state = { mood: 'any', time: 15 };
+  function href(r) {
+    if (r.url) return r.url;
+    return 'https://duckduckgo.com/?q=' + encodeURIComponent('"' + r.title + '" ' + (r.site || ''));
+  }
+  function linkNote(r) {
+    if (r.status === 'find') return 'opens a web search for it';
+    if (r.status === 'unverified') return 'may be paywalled';
+    return '';
+  }
+
+  var state = { mood: 'any', time: 15, src: 'all' };
   function wire(rowId, attr, cb) {
     var chips = document.querySelectorAll('#' + rowId + ' .chip');
     chips.forEach(function (chip) {
@@ -147,26 +165,35 @@
       });
     });
   }
+  var shown = [];
   wire('mood-row', 'mood', function (v) { state.mood = v; if (shown.length) pick(); });
   wire('time-row', 'time', function (v) { state.time = parseInt(v, 10); if (shown.length) pick(); });
+  wire('src-row', 'src', function (v) { state.src = v; if (shown.length) pick(); });
 
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
-  var shown = [];
   function pick() {
     var budget = state.time;
     var pool = reads.filter(function (r) {
       if (done[r.id]) return false;
       if (r.minutes > budget) return false;
+      if (state.src !== 'all' && r.source !== state.src) return false;
       if (state.mood === 'light' && r.heavy) return false;
       return state.mood === 'any' || r.moods.indexOf(state.mood) !== -1;
     });
-    // prefer reads that use the time well, then fill up with shorter ones
     var floor = budget >= 90 ? 12 : Math.ceil(budget * 0.3);
-    var good = shuffle(pool.filter(function (r) { return r.minutes >= floor; }));
-    var rest = shuffle(pool.filter(function (r) { return r.minutes < floor; }));
     var fresh = function (r) { return shown.indexOf(r.id) === -1; };
-    var ordered = good.filter(fresh).concat(rest.filter(fresh), good.filter(function (r) { return !fresh(r); }), rest.filter(function (r) { return !fresh(r); }));
-    var picks = ordered.slice(0, 3);
+    // reads with a checked link first, then the rest
+    var rank = function (list) {
+      var good = list.filter(function (r) { return r.minutes >= floor; });
+      var rest = list.filter(function (r) { return r.minutes < floor; });
+      return shuffle(good.filter(fresh)).concat(shuffle(rest.filter(fresh)), good.filter(function (r) { return !fresh(r); }), rest.filter(function (r) { return !fresh(r); }));
+    };
+    var linked = rank(pool.filter(function (r) { return r.status !== 'find'; }));
+    var other = rank(pool.filter(function (r) { return r.status === 'find'; }));
+    var picks = linked.slice(0, 2).concat(other.slice(0, 1));
+    if (picks.length < 3) picks = picks.concat(linked.slice(2, 2 + 3 - picks.length));
+    if (picks.length < 3) picks = picks.concat(other.slice(1, 1 + 3 - picks.length));
+    picks = shuffle(picks);
     shown = picks.map(function (r) { return r.id; });
     render(picks);
   }
@@ -176,19 +203,20 @@
     document.getElementById('picks-empty').hidden = picks.length !== 0;
     document.getElementById('pick-again').hidden = picks.length === 0;
     picks.forEach(function (r) {
-      var li = el('li', 'pick-card');
+      var li = el('li', 'pick-card' + (done[r.id] ? ' is-done' : ''));
       var top = el('div', 'pick-top');
       top.appendChild(el('span', null, r.minutes + ' min'));
       r.moods.forEach(function (m) { top.appendChild(el('span', 'tag', moodLabels[m])); });
       if (r.heavy) top.appendChild(el('span', 'tag tag-warn', 'heavy read'));
       li.appendChild(top);
-      var a = el('a', 'pick-title', r.title); a.href = r.url; a.target = '_blank'; a.rel = 'noopener';
+      var a = el('a', 'pick-title', r.title); a.href = href(r); a.target = '_blank'; a.rel = 'noopener';
       li.appendChild(a);
-      li.appendChild(el('p', 'pick-gist', r.gist));
+      if (r.gist) li.appendChild(el('p', 'pick-gist', r.gist));
       var foot = el('div', 'pick-foot');
-      var meta = 'from the list of ' + r.list;
+      var meta = (r.source === '25ftw' ? r.list : 'Reading Diet, ' + r.list);
+      if (r.site) meta += ' · ' + r.site;
       if (r.note) meta += ' · ' + r.note;
-      if (r.status === 'unverified') meta += ' · may be paywalled';
+      var ln = linkNote(r); if (ln) meta += ' · ' + ln;
       foot.appendChild(el('span', null, meta));
       var b = el('button', 'linkish', done[r.id] ? 'read ✓' : 'mark as read');
       b.type = 'button';
@@ -206,25 +234,44 @@
   document.getElementById('pick-again').addEventListener('click', pick);
   document.getElementById('done-reset').addEventListener('click', function () { done = {}; saveDone(); });
 
-  var browse = { topic: 'all', q: '' };
-  var rows = Array.prototype.slice.call(document.querySelectorAll('.read-row'));
-  function applyBrowse() {
-    var n = 0;
-    rows.forEach(function (row) {
-      var ok = (browse.topic === 'all' || row.dataset.topic === browse.topic) && (!browse.q || row.dataset.text.indexOf(browse.q) !== -1);
-      row.hidden = !ok; if (ok) n++;
+  // the whole pantry
+  var browse = { topic: 'all', src: 'all', q: '', limit: 60 };
+  var sorted = reads.slice().sort(function (a, b) { return a.minutes - b.minutes || a.title.localeCompare(b.title); });
+  var listEl = document.getElementById('read-list'), moreBtn = document.getElementById('more-btn');
+  function renderBrowse() {
+    var q = browse.q;
+    var hits = sorted.filter(function (r) {
+      return (browse.topic === 'all' || r.topic === browse.topic) && (browse.src === 'all' || r.source === browse.src) &&
+        (!q || (r.title + ' ' + (r.gist || '') + ' ' + (r.site || '')).toLowerCase().indexOf(q) !== -1);
     });
-    document.getElementById('reads-empty').hidden = n !== 0;
+    listEl.innerHTML = '';
+    hits.slice(0, browse.limit).forEach(function (r) {
+      var li = el('li', 'read-row');
+      var a = el('a', null, r.title); a.href = href(r); a.target = '_blank'; a.rel = 'noopener';
+      li.appendChild(a);
+      var meta = r.minutes + ' min · ' + topicLabels[r.topic];
+      var ln = linkNote(r); if (ln) meta += ' · ' + ln;
+      li.appendChild(el('span', 'read-meta', meta));
+      listEl.appendChild(li);
+    });
+    document.getElementById('reads-empty').hidden = hits.length !== 0;
+    moreBtn.hidden = hits.length <= browse.limit;
+    moreBtn.textContent = 'show more (' + (hits.length - browse.limit) + ' left)';
   }
-  var tchips = document.querySelectorAll('.chip[data-topic]');
-  tchips.forEach(function (chip) {
-    chip.addEventListener('click', function () {
-      tchips.forEach(function (o) { o.classList.remove('is-on'); o.setAttribute('aria-pressed', 'false'); });
-      chip.classList.add('is-on'); chip.setAttribute('aria-pressed', 'true');
-      browse.topic = chip.dataset.topic; applyBrowse();
+  function wireBrowse(attr, key) {
+    var chips = document.querySelectorAll('.chip[data-' + attr + ']');
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        chips.forEach(function (o) { o.classList.remove('is-on'); o.setAttribute('aria-pressed', 'false'); });
+        chip.classList.add('is-on'); chip.setAttribute('aria-pressed', 'true');
+        browse[key] = chip.dataset[attr]; browse.limit = 60; renderBrowse();
+      });
     });
-  });
-  document.getElementById('reads-search').addEventListener('input', function (e) { browse.q = e.target.value.trim().toLowerCase(); applyBrowse(); });
+  }
+  wireBrowse('topic', 'topic'); wireBrowse('bsrc', 'src');
+  document.getElementById('reads-search').addEventListener('input', function (e) { browse.q = e.target.value.trim().toLowerCase(); browse.limit = 60; renderBrowse(); });
+  moreBtn.addEventListener('click', function () { browse.limit += 60; renderBrowse(); });
+  renderBrowse();
 })();
 </script>
 {{ end }}
