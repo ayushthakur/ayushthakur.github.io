@@ -150,6 +150,7 @@
   }
   function linkNote(r) {
     if (r.status === 'find') return 'opens a web search for it';
+    if (r.status === 'original') return 'link from ' + (r.list.match(/(\d{4})$/) || ['', 'then'])[1];
     if (r.status === 'unverified') return 'may be paywalled';
     return '';
   }
@@ -217,7 +218,12 @@
       if (r.site) meta += ' · ' + r.site;
       if (r.note) meta += ' · ' + r.note;
       var ln = linkNote(r); if (ln) meta += ' · ' + ln;
-      foot.appendChild(el('span', null, meta));
+      var metaEl = el('span', null, meta);
+      if (r.status === 'original' || r.status === 'unverified') {
+        var ar = el('a', null, 'archive copy'); ar.href = 'https://web.archive.org/web/2019/' + r.url; ar.target = '_blank'; ar.rel = 'noopener';
+        metaEl.appendChild(document.createTextNode(' · ')); metaEl.appendChild(ar);
+      }
+      foot.appendChild(metaEl);
       var b = el('button', 'linkish', done[r.id] ? 'read ✓' : 'mark as read');
       b.type = 'button';
       b.addEventListener('click', function () {
