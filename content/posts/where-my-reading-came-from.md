@@ -1,7 +1,7 @@
 ---
 title: "where my reading came from"
 kind: life
-date: 2026-12-27
+date: 2026-12-29
 categories:
   - curation
   - reading
